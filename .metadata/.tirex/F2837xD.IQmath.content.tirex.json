@@ -1,0 +1,59 @@
+[
+	{
+		"categories": [ ["$(iqmath_category_C)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","C"],
+		"name": "2837xd",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/2837xd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cpp)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","Cpp"],
+		"name": "2837xd",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/2837xd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","cmd"],
+		"name": "2837xD_RAM_lnk_cpu1.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/2837xD_RAM_lnk_cpu1.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Examples"],
+		"name": "2837xd Example in C",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/2837xd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Examples"],
+		"name": "2837xd Example in CPP",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/2837xd",
+		"description": ""
+	}
+]

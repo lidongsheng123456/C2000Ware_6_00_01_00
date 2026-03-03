@@ -1,0 +1,16 @@
+[
+	{
+		"metadataVersion": "3.1.0",
+		"type": "software",
+		"id": "c2000ware_F280013x_module_software_package",
+		"name": "c2000ware_F280013x_module",
+		"version": "6.00.01.00",
+		"devices": ["F280013x"],
+		"description": "Welcome to C2000Ware! This package is specific to F280013x device and provides device-specific drivers and libraries to device peripheral examples",
+		"moduleOf":
+		{
+			"packageId": "C2000WARE",
+			"semver": "6.0.1"
+		}
+	}
+]

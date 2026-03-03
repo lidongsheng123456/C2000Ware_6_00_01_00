@@ -1,0 +1,28 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml -> targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml",
+            "+../dsp_VectorMath_f28p55x.c -> dsp_VectorMath_f28p55x.c",
+            "+../dsp_VectorMath.syscfg -> dsp_VectorMath.syscfg",
+            "+../data/data_input_vec1.h -> data_input_vec1.h",
+            "+../data/data_input_vec2.h -> data_input_vec2.h",
+            "+../data/data_input_vec3.h -> data_input_vec3.h",
+            "+../data/data_input_vec4.h -> data_input_vec4.h",
+            "+../data/data_input_vec5.h -> data_input_vec5.h",
+            "+../data/data_input_vec6.h -> data_input_vec6.h",
+            "+../data/data_input_vec7.h -> data_input_vec7.h",
+            "+../data/data_input_vec8.h -> data_input_vec8.h",
+            "+../data/data_output_vec1.h -> data_output_vec1.h",
+            "+../data/data_output_vec2.h -> data_output_vec2.h",
+            "+../data/data_output_vec3.h -> data_output_vec3.h",
+            "+../data/data_output_vec4.h -> data_output_vec4.h",
+            "+../data/data_output_vec5.h -> data_output_vec5.h",
+            "+../data/data_output_vec6.h -> data_output_vec6.h",
+            "+../data/data_output_vec7.h -> data_output_vec7.h",
+            "+../data/data_output_vec8.h -> data_output_vec8.h",
+            "+../data/data_output_vec9.h -> data_output_vec9.h",
+            "+../data/data_output_vec10.h -> data_output_vec10.h"
+        ]
+    }
+]

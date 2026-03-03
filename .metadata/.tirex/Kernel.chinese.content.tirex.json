@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(freertos_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["核心","自由人"],
+		"name": "探索C2000支持和培训",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../kernel/docs/html/index.html",
+		"description": ""
+	}
+]

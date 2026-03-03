@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(bootrom_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Boot ROM","Explore Directory"],
+		"name": "f2837xs",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2837xS"],
+		"location": "$(libraries_path)/boot_rom/f2837xs",
+		"description": ""
+	}
+]

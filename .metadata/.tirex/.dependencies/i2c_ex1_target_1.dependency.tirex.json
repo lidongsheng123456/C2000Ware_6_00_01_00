@@ -1,0 +1,22 @@
+[
+    {
+        "files": [
+            "+../../../../common/source/f28p65x_codestartbranch.asm -> f28p65x_codestartbranch.asm",
+            "+../../../../common/source/f28p65x_defaultisr.c -> f28p65x_defaultisr.c",
+            "+../../../../common/source/f28p65x_cputimers.c -> f28p65x_cputimers.c",
+            "+../../../../common/source/f28p65x_dma.c -> f28p65x_dma.c",
+            "+../../../../common/source/f28p65x_epwm.c -> f28p65x_epwm.c",
+            "+../../../../common/source/f28p65x_gpio.c -> f28p65x_gpio.c",
+            "+../../../../common/source/f28p65x_piectrl.c -> f28p65x_piectrl.c",
+            "+../../../../common/source/f28p65x_pievect.c -> f28p65x_pievect.c",
+            "+../../../../common/source/f28p65x_sysctrl.c -> f28p65x_sysctrl.c",
+            "+../../../../common/source/f28p65x_usdelay.asm -> f28p65x_usdelay.asm",
+            "+../../../../headers/cmd/f28p65x_headers_nonBIOS_cpu1.cmd -> f28p65x_headers_nonBIOS_cpu1.cmd",
+            "+../../../../headers/source/f28p65x_globalvariabledefs.c -> f28p65x_globalvariabledefs.c",
+            "+../../../../common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../../../../common/cmd/28p65x_generic_ram_lnk_cpu1.cmd -> 28p65x_generic_ram_lnk_cpu1.cmd",
+            "+../../../../common/cmd/28p65x_generic_flash_lnk_cpu1.cmd -> 28p65x_generic_flash_lnk_cpu1.cmd",
+            "+../i2c_ex1_target.c -> i2c_ex1_target.c"
+        ]
+    }
+]

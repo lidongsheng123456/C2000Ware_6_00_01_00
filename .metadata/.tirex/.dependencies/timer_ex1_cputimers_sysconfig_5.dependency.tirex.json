@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../timer_ex1_cputimers_sysconfig.c -> timer_ex1_cputimers_sysconfig.c",
+            "+../timer_ex1_cputimers_sysconfig.syscfg -> timer_ex1_cputimers_sysconfig.syscfg"
+        ]
+    }
+]

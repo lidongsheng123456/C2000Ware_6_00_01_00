@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(fpu_category_examples_common)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","FPU","Explore Directory","examples","common"],
+		"name": "f280015x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F280015x"],
+		"location": "$(libraries_path)/dsp/FPU/c28/examples/common/f280015x",
+		"description": ""
+	}
+]

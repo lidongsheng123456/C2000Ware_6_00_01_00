@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../../../../../../../device_support/f28002x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../../device_support/f28002x/common/include/device.h -> device/device.h",
+            "+../../../../../../../device_support/f28002x/common/source/device.c -> device/device.c",
+            "+../../../../../../../device_support/f28002x/common/source/f28002x_codestartbranch.asm -> device/f28002x_codestartbranch.asm",
+            "+../../../../../../../device_support/f28002x/common/targetConfigs/TMS320F280025C.ccxml -> targetConfigs/TMS320F280025C.ccxml",
+            "+../../../../../../../driverlib/f28002x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../../driverlib/f28002x/driverlib -> device/driverlib",
+            "+../Example_NLPID.c -> Example_NLPID.c",
+            "+../../../source/DCL_NLPID_C3.asm -> DCL_NLPID_C3.asm",
+            "+../../../source/DCL_error.c -> DCL_error.c",
+            "+../../../cmd/F280025_stdmem.cmd -> F280025_stdmem.cmd",
+            "+../../../cmd/F280025_DCL.cmd -> F280025_DCL.cmd"
+        ]
+    }
+]

@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(tools_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","工具","浏览目录"],
+		"name": "f2837xd",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(utilities_path)/tools/f2837xd",
+		"description": ""
+	}
+]

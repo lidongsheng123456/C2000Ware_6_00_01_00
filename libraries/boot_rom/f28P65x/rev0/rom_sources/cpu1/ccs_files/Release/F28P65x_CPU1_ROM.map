@@ -1,0 +1,1429 @@
+******************************************************************************
+             TMS320C2000 Linker PC v20.2.7                     
+******************************************************************************
+>> Linked Thu Feb 23 16:06:33 2023
+
+OUTPUT FILE NAME:   <F28006x_CPU1_ROM.out>
+ENTRY POINT SYMBOL: "InitBoot"  address: 003feaa2
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+  CPU1_BROM_STATUS      00000002   00000004  00000004  00000000  RWIX
+  CPU1_BROM_BOOTMODE    00000006   00000002  00000002  00000000  RWIX
+  CPU1_PBIST_STATUS     00000008   00000002  00000002  00000000  RWIX
+  BSS                   0000000a   000000d6  000000ac  0000002a  RWIX
+  STACK                 000000e0   000000e0  000000e0  00000000  RWIX
+  RAMLS0_0              00008000   00000800  00000000  00000800  RWIX
+  TEST_RAM_BM0          00008800   00000010  00000000  00000010  RWIX
+  TEST_RAM_BL0          00008810   00000020  00000000  00000020  RWIX
+  TEST_RAM_BH0          00008830   00000020  00000000  00000020  RWIX
+  TEST_RAM_BSS          00008850   00000030  00000000  00000030  RWIX
+  TEST_RAM_BL1          00008880   00000020  00000000  00000020  RWIX
+  CLA1_DATAROM_RESERVED 0000f000   00000070  00000000  00000070  RWIX
+  CLA1_FFT_TABLES_RUN   0000f070   00000800  00000000  00000800  RWIX
+  CLA1_DATAROM_RUN      0000f870   0000078a  00000000  0000078a  RWIX
+  CROM_VERSION_RUN      0000fffa   00000006  00000000  00000006  RWIX
+  TI_OTP1               00072000   000005f0  000005f0  00000000  RWIX
+  TI_OTP1_SECDC         000725f0   00000010  00000010  00000000  RWIX
+  TI_OTP2               00073000   00000600  00000600  00000000  RWIX
+  TI_OTP5               00076000   00000600  00000600  00000000  RWIX
+  USER_OTP1             00078000   00000400  00000400  00000000  RWIX
+  Z1_SCC_ROM_SFW        003f3000   00000800  000003e5  0000041b  RWIX
+  Z1_USBDA_ROM          003f3800   00000800  00000142  000006be  RWIX
+  Z1_SCC_ROM            003f4000   00000800  000004b9  00000347  RWIX
+  Z2_SCC_ROM            003f4800   000007f0  000004b9  00000337  RWIX
+  RESERVED              003f4ff0   00000010  00000000  00000010  RWIX
+  ROM_SIGNATURE         003f5000   00000002  00000002  00000000  RWIX
+  VERSION               003f5002   00000004  00000003  00000001  RWIX
+  IQMATH                003f5006   00001674  0000166d  00000007  RWIX
+  FPU32_FAST_TABLES     003f667a   0000081a  0000081a  00000000  RWIX
+  FPU64_FAST_TABLES     003f6e94   00000d30  00000d30  00000000  RWIX
+  FPU32_TWIDDLE_TABLES  003f7bc4   00000df8  00000df8  00000000  RWIX
+  FPU64_TWIDDLE_TABLES  003f89bc   00001bf0  00001bf0  00000000  RWIX
+  BOOT                  003fa5ac   0000574a  000045a4  000011a6  RWIX
+  INTERRUPT_HANDLERS    003ffcf6   0000020e  00000186  00000088  RWIX
+  RTS_LIB               003fff04   000000b2  0000002a  00000088  RWIX
+  CRCTABLE_ROM          003fffb6   00000008  00000008  00000000  RWIX
+  VECS                  003fffbe   00000042  00000042  00000000  RWIX
+  CLA1_DATAROM_RESERVED 01011000   00000070  00000000  00000070  RWIX
+  CLA1_FFT_TABLES       01011070   00000800  00000800  00000000  RWIX
+  CLA1_DATAROM          01011870   0000078a  00000784  00000006  RWIX
+  CROM_VERSION          01011ffa   00000006  00000002  00000004  RWIX
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+BootStatusVariable 
+*          0    00000002    00000004     UNINITIALIZED
+                  00000002    00000004     cpubrom_boot.obj (BootStatusVariable)
+
+UserBootModeVariable 
+*          0    00000006    00000002     UNINITIALIZED
+                  00000006    00000002     cpubrom_boot.obj (UserBootModeVariable)
+
+PBISTStatusVariable 
+*          0    00000008    00000002     UNINITIALIZED
+                  00000008    00000002     cpubrom_boot.obj (PBISTStatusVariable)
+
+.bss       0    0000000a    000000ac     UNINITIALIZED
+                  0000000a    00000020     bootloader_usb_support_funcs.obj (.bss:rxBuffer)
+                  0000002a    0000000e     cpubrom_boot.obj (.bss)
+                  00000038    00000004     bootloader_sci.obj (.bss)
+                  0000003c    00000004     bootloader_usb.obj (.bss)
+                  00000040    00000060     bootloader_mcan.obj (.bss)
+                  000000a0    0000000a     bootloader_usb_support_funcs.obj (.bss)
+                  000000aa    00000004     cpu1brom_pll.obj (.bss)
+                  000000ae    00000002     bootloader_parallel.obj (.bss)
+                  000000b0    00000002     bootloader_shared_funcs.obj (.bss)
+                  000000b2    00000002     cpu1brom_sram_repair.obj (.bss)
+                  000000b4    00000002     cpubrom_interrupts.obj (.bss)
+
+.stack     0    000000e0    000000e0     UNINITIALIZED
+                  000000e0    000000e0     --HOLE--
+
+TI_OTP_SECTION 
+*          0    00072000    000005f0     
+                  00072000    000005f0     fill_otp.obj (TI_OTP_SECTION:retain)
+
+ti_otp_data_secdc 
+*          0    000725f0    00000010     
+                  000725f0    00000010     fill_otp.obj (ti_otp_data_secdc:retain)
+
+TI_OTP_SECTION1 
+*          0    00073000    00000600     
+                  00073000    00000600     fill_otp.obj (TI_OTP_SECTION1:retain)
+
+TI_OTP_SECTION4 
+*          0    00076000    00000600     
+                  00076000    00000600     fill_otp.obj (TI_OTP_SECTION4:retain)
+
+user_otp_data 
+*          0    00078000    00000400     
+                  00078000    00000400     fill_otp.obj (user_otp_data:retain)
+
+SCCLSFZ1   0    003f3000    000003e5     
+                  003f3000    000003e5     cpu1brom_calculate_cmac.obj (SCCLSFZ1)
+
+SUSBDAZ1   0    003f3800    00000142     
+                  003f3800    00000142     cpu1brom_usbd_algo.obj (SUSBDAZ1)
+
+SCCLZ1     0    003f4000    000004b9     
+                  003f4000    0000048e     ti_internal.obj (SCCLZ1)
+                  003f448e    0000002b     SecureCRCCalc.obj (SCCLZ1)
+
+SCCLZ2     0    003f4800    000004b9     
+                  003f4800    0000048e     ti_internal.obj (SCCLZ2)
+                  003f4c8e    0000002b     SecureCRCCalc.obj (SCCLZ2)
+
+.test_signature1 
+*          0    003f5000    00000002     
+                  003f5000    00000002     cpubrom_init_boot.obj (.test_signature1)
+
+.CPU1Version 
+*          0    003f5002    00000003     
+                  003f5002    00000003     cpu1brom_version.obj (.CPU1Version:retain)
+
+IQmathTables 
+*          0    003f5006    0000166d     
+                  003f5006    00000b50     IQmath_fpu32_eabi.lib : IQmathTables.obj (IQmathTables)
+                  003f5b56    0000009d                           : IQ20log.obj (IQmath)
+                  003f5bf3    0000009d                           : IQ24log.obj (IQmath)
+                  003f5c90    0000008c                           : IQNexpTable.obj (IQmathTablesRam)
+                  003f5d1c    0000007e                           : IQ15atan2.obj (IQmath)
+                  003f5d9a    0000007b                           : IQ20atan2.obj (IQmath)
+                  003f5e15    0000007b                           : IQ24atan2.obj (IQmath)
+                  003f5e90    0000007b                           : IQ29atan2.obj (IQmath)
+                  003f5f0b    00000060                           : IQ15mag.obj (IQmath)
+                  003f5f6b    00000060                           : IQ20mag.obj (IQmath)
+                  003f5fcb    00000060                           : IQ24mag.obj (IQmath)
+                  003f602b    00000060                           : IQ29mag.obj (IQmath)
+                  003f608b    00000047                           : IQ15div.obj (IQmath)
+                  003f60d2    00000047                           : IQ20div.obj (IQmath)
+                  003f6119    00000047                           : IQ24div.obj (IQmath)
+                  003f6160    00000047                           : IQ29div.obj (IQmath)
+                  003f61a7    00000046                           : IQ15isqrt.obj (IQmath)
+                  003f61ed    00000045                           : IQ20isqrt.obj (IQmath)
+                  003f6232    00000045                           : IQ24isqrt.obj (IQmath)
+                  003f6277    00000045                           : IQ29isqrt.obj (IQmath)
+                  003f62bc    00000042                           : IQ15sqrt.obj (IQmath)
+                  003f62fe    00000042                           : IQ20sqrt.obj (IQmath)
+                  003f6340    00000042                           : IQ24sqrt.obj (IQmath)
+                  003f6382    00000042                           : IQ29sqrt.obj (IQmath)
+                  003f63c4    0000003d                           : IQ20exp.obj (IQmath)
+                  003f6401    0000003d                           : IQ24exp.obj (IQmath)
+                  003f643e    00000032                           : IQ29sin.obj (IQmath)
+                  003f6470    00000031                           : IQ15sin.obj (IQmath)
+                  003f64a1    00000031                           : IQ20sin.obj (IQmath)
+                  003f64d2    00000031                           : IQ24sin.obj (IQmath)
+                  003f6503    00000030                           : IQ29cos.obj (IQmath)
+                  003f6533    0000002f                           : IQ15cos.obj (IQmath)
+                  003f6562    0000002f                           : IQ20cos.obj (IQmath)
+                  003f6591    0000002f                           : IQ24cos.obj (IQmath)
+                  003f65c0    00000029                           : IQ24sinPU.obj (IQmath)
+                  003f65e9    00000027                           : IQ24cosPU.obj (IQmath)
+                  003f6610    00000016                           : IQ24toF.obj (IQmath)
+                  003f6626    00000016                           : IQ30toF.obj (IQmath)
+                  003f663c    00000015                           : IQ29rsmpy.obj (IQmath)
+                  003f6651    00000015                           : IQ30rsmpy.obj (IQmath)
+                  003f6666    0000000d                           : IQ24rmpy.obj (IQmath)
+
+FPUmathTables 
+*          0    003f667a    0000081a     
+                  003f667a    0000068c     FPUmathTables.obj (FPUmathTables)
+                  003f6d06    000000d0     logtable_f32.obj (FPUmathTables)
+                  003f6dd6    000000be     exptable_f32.obj (FPUmathTables)
+
+FPU64mathTables 
+*          0    003f6e94    00000d30     
+                  003f6e94    00000a1c     sincostable_f64.obj (FPU64mathTables)
+                  003f78b0    00000314     atan2table_f64.obj (FPU64mathTables)
+
+FPUfftTables 
+*          0    003f7bc4    00000df8     
+                  003f7bc4    000007f8     RFFT_f32_twiddleFactors.obj (FPUfftTables)
+                  003f83bc    00000600     CFFT_f32_twiddleFactors.obj (FPUfftTables)
+
+FPU64fftTables 
+*          0    003f89bc    00001bf0     
+                  003f89bc    00001bf0     fft_tables.obj (FPU64fftTables)
+
+.text      0    003fa5ac    000042d4     
+                  003fa5ac    000011ab     cpubrom_boot.obj (.text)
+                  003fb757    00000544     bootloader_mcan.obj (.text)
+                  003fbc9b    00000409     cpu1brom_pll.obj (.text)
+                  003fc0a4    000003b3     cpu1brom_sram_repair.obj (.text)
+                  003fc457    00000276     cpu1brom_pbist.obj (.text)
+                  003fc6cd    0000025c     bootloader_can.obj (.text)
+                  003fc929    0000022b     cpu1brom_select_bootmode.obj (.text)
+                  003fcb54    00000229     bootloader_parallel.obj (.text)
+                  003fcd7d    00000223     bootloader_i2c.obj (.text)
+                  003fcfa0    00000223     bootloader_spi.obj (.text)
+                  003fd1c3    00000206     bootloader_usb.obj (.text)
+                  003fd3c9    000001dc     bootloader_sci.obj (.text)
+                  003fd5a5    000001cf     mcan.obj (.text:MCAN_msgRAMConfig)
+                  003fd774    000001b6     cpu1brom_ubgpio.obj (.text)
+                  003fd92a    000001aa     cpu1brom_dcsm.obj (.text)
+                  003fdad4    0000019c     bootloader_usb_support_funcs.obj (.text)
+                  003fdc70    00000106     mcan.obj (.text:MCAN_writeMsg)
+                  003fdd76    000000ee     mcan.obj (.text:MCAN_init)
+                  003fde64    000000ed     mcan.obj (.text:MCAN_readMsg)
+                  003fdf51    000000c5     cpu1brom_fwu.obj (.text)
+                  003fe016    000000be     mcan.obj (.text:MCAN_config)
+                  003fe0d4    000000b3     mcan.obj (.text:MCAN_setBitTime)
+                  003fe187    00000094     mcan.obj (.text:MCAN_readMsgRam)
+                  003fe21b    0000007f     interrupt.obj (.text:Interrupt_clearIFR)
+                  003fe29a    00000062     cpu1brom_hw_patch.obj (.text)
+                  003fe2fc    0000005f     bootloader_usb_support_funcs.obj (.text:retain)
+                  003fe35b    00000058     bootloader_usb_structs.obj (.text)
+                  003fe3b3    0000004e     mcan.obj (.text:MCAN_writeMsgRam)
+                  003fe401    0000004e     cpu1brom_crc.obj (.text)
+                  003fe44f    0000004b     i2c.obj (.text:I2C_initController)
+                  003fe49a    0000004b     interrupt.obj (.text:Interrupt_disable)
+                  003fe4e5    00000048     gpio.obj (.text:GPIO_setPadConfig)
+                  003fe52d    00000046     bootloader_shared_funcs.obj (.text)
+                  003fe573    00000001     --HOLE-- [fill = 0]
+                  003fe574    0000003e     cpu1brom_vcrc32_calc.obj (.text)
+                  003fe5b2    0000003d     interrupt.obj (.text:Interrupt_initModule)
+                  003fe5ef    0000003b     cpubrom_interrupts.obj (.text)
+                  003fe62a    00000037     gpio.obj (.text:GPIO_setPinConfig)
+                  003fe661    00000034     interrupt.obj (.text:Interrupt_enable)
+                  003fe695    00000033     mcan.obj (.text:MCAN_addStdMsgIDFilter)
+                  003fe6c8    0000002c     gpio.obj (.text:GPIO_setQualificationMode)
+                  003fe6f4    00000029     spi.obj (.text:SPI_setConfig)
+                  003fe71d    00000028     gpio.obj (.text:GPIO_setAnalogMode)
+                  003fe745    00000027     gpio.obj (.text:GPIO_setDirectionMode)
+                  003fe76c    00000025     spi.obj (.text:SPI_getInterruptStatus)
+                  003fe791    00000024     mcan.obj (.text:MCAN_txBufAddReq)
+                  003fe7b5    00000017     mcan.obj (.text:HW_WR_FIELD32_RAW)
+                  003fe7cc    00000016     mcan.obj (.text:MCAN_isMemInitDone)
+                  003fe7e2    00000014     mcan.obj (.text:MCAN_getDataSize)
+                  003fe7f6    00000014     mcan.obj (.text:MCAN_getMsgObjSize)
+                  003fe80a    00000010     mcan.obj (.text:MCAN_setOpMode)
+                  003fe81a    00000010     mcan.obj (.text:MCAN_writeProtectedRegAccessLock)
+                  003fe82a    00000010     mcan.obj (.text:MCAN_writeProtectedRegAccessUnlock)
+                  003fe83a    0000000e     mcan.obj (.text:MCAN_getOpMode)
+                  003fe848    0000000d     mcan.obj (.text:HW_RD_FIELD32_RAW)
+                  003fe855    0000000d     interrupt.obj (.text:Interrupt_disableMaster)
+                  003fe862    0000000d     interrupt.obj (.text:Interrupt_enableMaster)
+                  003fe86f    00000007     mcan.obj (.text:HW_RD_REG32_RAW)
+                  003fe876    00000007     mcan.obj (.text:HW_WR_REG32_RAW)
+                  003fe87d    00000003     cpubrom_utility_funcs.obj (.text)
+
+.InitBoot 
+*          0    003feaa2    00000072     
+                  003feaa2    00000072     cpubrom_init_boot.obj (.InitBoot)
+
+.switch    0    003feb14    00000018     
+                  003feb14    00000018     cpubrom_boot.obj (.switch:CPU1BROM_startSystemBoot)
+
+CPU1BROM_DEFAULT_HANDLER 
+*          0    003ffcf6    00000031     
+                  003ffcf6    00000031     cpubrom_interrupts.obj (CPU1BROM_DEFAULT_HANDLER:retain)
+
+CPU1BROM_PIE_MISMATCH_HANDLER 
+*          0    003ffd27    0000004c     
+                  003ffd27    0000004c     cpubrom_interrupts.obj (CPU1BROM_PIE_MISMATCH_HANDLER:retain)
+
+CPU1BROM_NMI_HANDLER 
+*          0    003ffd73    000000d8     
+                  003ffd73    000000d8     cpubrom_interrupts.obj (CPU1BROM_NMI_HANDLER:retain)
+
+CPU1BROM_ITRAP_HANDLER 
+*          0    003ffe4b    00000031     
+                  003ffe4b    00000031     cpubrom_interrupts.obj (CPU1BROM_ITRAP_HANDLER:retain)
+
+RTS_LIB    0    003fff04    0000002a     
+                  003fff04    0000001d     rts2800_fpu32_eabi.lib : memcpy.c.obj (.text)
+                  003fff21    0000000d                            : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init_nomemset)
+
+.bootrom_func 
+*          0    003fffb6    00000008     
+                  003fffb6    00000008     SecureCRCCalc.obj (.bootrom_func)
+
+.BootVecs 
+*          0    003fffbe    00000042     
+                  003fffbe    00000042     cpu1brom_vector_table.obj (.BootVecs)
+
+.const     0    003fe880    00000222     
+                  003fe880    000000ca     bootloader_mcan.obj (.const)
+                  003fe94a    0000002d     bootloader_usb_structs.obj (.const)
+                  003fe977    00000028     cpu1brom_version.obj (.const:.string:tiText)
+                  003fe99f    00000001     --HOLE-- [fill = 0]
+                  003fe9a0    00000028     cpu1brom_fwu.obj (.const:FWUEntryAddresses)
+                  003fe9c8    00000020     mcan.obj (.const:$P$T0$1)
+                  003fe9e8    0000001e     bootloader_usb_structs.obj (.const:.string:productString)
+                  003fea06    0000001e     cpu1brom_dcsm.obj (.const:dcsm_default_keys_z1)
+                  003fea24    0000001e     cpu1brom_dcsm.obj (.const:dcsm_default_keys_z2)
+                  003fea42    00000012     bootloader_usb_structs.obj (.const:.string:manufacturerString)
+                  003fea54    00000010     mcan.obj (.const:$P$T1$2)
+                  003fea64    0000000e     cpubrom_boot.obj (.const:$P$T0$1)
+                  003fea72    0000000b     bootloader_usb_structs.obj (.const:.string:loaderString)
+                  003fea7d    00000001     --HOLE-- [fill = 0]
+                  003fea7e    0000000a     cpu1brom_usbd_algo.obj (.const:B$2)
+                  003fea88    0000000a     cpu1brom_usbd_algo.obj (.const:S$1)
+                  003fea92    0000000a     bootloader_usb_structs.obj (.const:stringDescriptors)
+                  003fea9c    00000004     cpu1brom_usbd_algo.obj (.const:$P$T0$3)
+                  003feaa0    00000002     bootloader_usb_structs.obj (.const:.string:serialString)
+
+.cinit     0    003feb2c    00000024     
+                  003feb2c    00000004     (.cinit..bss.load) [load image, compression = zero_init]
+                  003feb30    00000004     (.cinit.BootStatusVariable.load) [load image, compression = zero_init]
+                  003feb34    00000004     (.cinit.PBISTStatusVariable.load) [load image, compression = zero_init]
+                  003feb38    00000004     (.cinit.UserBootModeVariable.load) [load image, compression = zero_init]
+                  003feb3c    00000002     (__TI_handler_table)
+                  003feb3e    00000002     --HOLE-- [fill = 0]
+                  003feb40    00000010     (__TI_cinit_table)
+
+CLA1fftTables 
+*          0    01011070    00000800     
+                  01011070    00000800     fft_twiddle_bit_reverse.obj (CLA1fftTables)
+
+CLA1mathTables 
+*          0    01011870    00000784     
+                  01011870    0000018c     CLAatanTable.obj (CLA1mathTables)
+                  010119fc    0000018a     CLAasineTable.obj (CLA1mathTables)
+                  01011b86    00000184     CLAacosineTable.obj (CLA1mathTables)
+                  01011d0a    00000156     CLASinCosTable.obj (CLA1mathTables)
+                  01011e60    000000d2     CLAlnTable.obj (CLA1mathTables)
+                  01011f32    000000c2     CLAexpTable.obj (CLA1mathTables)
+
+CROMVersion 
+*          0    01011ffa    00000002     
+                  01011ffa    00000002     cla_rom_version.obj (CROMVersion)
+
+MODULE SUMMARY
+
+       Module                             code    ro data   rw data
+       ------                             ----    -------   -------
+    .\ClaROM\source\
+       fft_twiddle_bit_reverse.obj        0       2048      0      
+       cla_rom_version.obj                0       2         0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             0       2050      0      
+                                                                   
+    .\ClaROM\source\tables\
+       CLAatanTable.obj                   0       396       0      
+       CLAasineTable.obj                  0       394       0      
+       CLAacosineTable.obj                0       388       0      
+       CLASinCosTable.obj                 0       342       0      
+       CLAlnTable.obj                     0       210       0      
+       CLAexpTable.obj                    0       194       0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             0       1924      0      
+                                                                   
+    .\bootROM\source\
+       cpubrom_boot.obj                   4523    38        22     
+       bootloader_mcan.obj                1348    202       96     
+       cpu1brom_pll.obj                   1033    0         4      
+       cpu1brom_sram_repair.obj           947     0         2      
+       cpu1brom_pbist.obj                 630     0         0      
+       bootloader_can.obj                 604     0         0      
+       bootloader_parallel.obj            553     0         2      
+       cpu1brom_select_bootmode.obj       555     0         0      
+       bootloader_usb_support_funcs.obj   507     0         42     
+       bootloader_i2c.obj                 547     0         0      
+       bootloader_spi.obj                 547     0         0      
+       bootloader_usb.obj                 518     0         4      
+       cpu1brom_dcsm.obj                  426     60        0      
+       bootloader_sci.obj                 476     0         4      
+       cpubrom_interrupts.obj             449     0         2      
+       cpu1brom_ubgpio.obj                438     0         0      
+       cpu1brom_fwu.obj                   197     40        0      
+       bootloader_usb_structs.obj         88      116       0      
+       cpubrom_init_boot.obj              114     2         0      
+       cpu1brom_hw_patch.obj              98      0         0      
+       cpu1brom_crc.obj                   78      0         0      
+       bootloader_shared_funcs.obj        70      0         2      
+       cpu1brom_vector_table.obj          66      0         0      
+       cpu1brom_vcrc32_calc.obj           62      0         0      
+       cpu1brom_version.obj               0       43        0      
+       cpubrom_utility_funcs.obj          3       0         0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             14877   501       180    
+                                                                   
+    .\bootROM\source\tables\fpu32_math\
+       FPUmathTables.obj                  0       1676      0      
+       logtable_f32.obj                   0       208       0      
+       exptable_f32.obj                   0       190       0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             0       2074      0      
+                                                                   
+    .\bootROM\source\tables\fpu32_twiddle\
+       RFFT_f32_twiddleFactors.obj        0       2040      0      
+       CFFT_f32_twiddleFactors.obj        0       1536      0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             0       3576      0      
+                                                                   
+    .\bootROM\source\tables\fpu64_math\
+       sincostable_f64.obj                0       2588      0      
+       atan2table_f64.obj                 0       788       0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             0       3376      0      
+                                                                   
+    .\bootROM\source\tables\fpu64_twiddle\
+       fft_tables.obj                     0       7152      0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             0       7152      0      
+                                                                   
+    .\driverlib\
+       mcan.obj                           2056    48        0      
+       interrupt.obj                      341     0         0      
+       gpio.obj                           250     0         0      
+       spi.obj                            78      0         0      
+       i2c.obj                            75      0         0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             2800    48        0      
+                                                                   
+    .\otp\
+       fill_otp.obj                       0       5632      0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             0       5632      0      
+                                                                   
+    .\secureROM\source\
+       ti_internal.obj                    2332    0         0      
+       cpu1brom_calculate_cmac.obj        997     0         0      
+       cpu1brom_usbd_algo.obj             322     24        0      
+       SecureCRCCalc.obj                  86      8         0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             3737    32        0      
+                                                                   
+    C:/Projects/Boot_ROM/bootrom_f28006x/F28006x_ROM_dev_PG1.0/cpu1/F28006x_ROM/bootROM/source/IQmath/IQmath_fpu32_eabi.lib
+       IQmathTables.obj                   0       2896      0      
+       IQ20log.obj                        157     0         0      
+       IQ24log.obj                        157     0         0      
+       IQNexpTable.obj                    0       140       0      
+       IQ15atan2.obj                      126     0         0      
+       IQ20atan2.obj                      123     0         0      
+       IQ24atan2.obj                      123     0         0      
+       IQ29atan2.obj                      123     0         0      
+       IQ15mag.obj                        96      0         0      
+       IQ20mag.obj                        96      0         0      
+       IQ24mag.obj                        96      0         0      
+       IQ29mag.obj                        96      0         0      
+       IQ15div.obj                        71      0         0      
+       IQ20div.obj                        71      0         0      
+       IQ24div.obj                        71      0         0      
+       IQ29div.obj                        71      0         0      
+       IQ15isqrt.obj                      70      0         0      
+       IQ20isqrt.obj                      69      0         0      
+       IQ24isqrt.obj                      69      0         0      
+       IQ29isqrt.obj                      69      0         0      
+       IQ15sqrt.obj                       66      0         0      
+       IQ20sqrt.obj                       66      0         0      
+       IQ24sqrt.obj                       66      0         0      
+       IQ29sqrt.obj                       66      0         0      
+       IQ20exp.obj                        61      0         0      
+       IQ24exp.obj                        61      0         0      
+       IQ29sin.obj                        50      0         0      
+       IQ15sin.obj                        49      0         0      
+       IQ20sin.obj                        49      0         0      
+       IQ24sin.obj                        49      0         0      
+       IQ29cos.obj                        48      0         0      
+       IQ15cos.obj                        47      0         0      
+       IQ20cos.obj                        47      0         0      
+       IQ24cos.obj                        47      0         0      
+       IQ24sinPU.obj                      41      0         0      
+       IQ24cosPU.obj                      39      0         0      
+       IQ24toF.obj                        22      0         0      
+       IQ30toF.obj                        22      0         0      
+       IQ29rsmpy.obj                      21      0         0      
+       IQ30rsmpy.obj                      21      0         0      
+       IQ24rmpy.obj                       13      0         0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             2705    3036      0      
+                                                                   
+    C:/ti/ccs1220/ccs/tools/compiler/ti-cgt-c2000_20.2.7.LTS/lib/rts2800_fpu32_eabi.lib
+       memcpy.c.obj                       29      0         0      
+       copy_zero_init.c.obj               13      0         0      
+    +--+----------------------------------+-------+---------+---------+
+       Total:                             42      0         0      
+                                                                   
+       Stack:                             0       0         224    
+       Linker Generated:                  0       34        0      
+    +--+----------------------------------+-------+---------+---------+
+       Grand Total:                       24161   29435     404    
+
+
+LINKER GENERATED COPY TABLES
+
+__TI_cinit_table @ 003feb40 records: 4, size/record: 4, table size: 16
+	.bss: load addr=003feb2c, load size=00000004 bytes, run addr=0000000a, run size=000000ac bytes, compression=zero_init
+	BootStatusVariable: load addr=003feb30, load size=00000004 bytes, run addr=00000002, run size=00000004 bytes, compression=zero_init
+	PBISTStatusVariable: load addr=003feb34, load size=00000004 bytes, run addr=00000008, run size=00000002 bytes, compression=zero_init
+	UserBootModeVariable: load addr=003feb38, load size=00000004 bytes, run addr=00000006, run size=00000002 bytes, compression=zero_init
+
+
+LINKER GENERATED HANDLER TABLE
+
+__TI_handler_table @ 003feb3c records: 1, size/record: 2, table size: 2
+	index: 0, handler: __TI_zero_init
+
+
+GLOBAL DATA SYMBOLS: SORTED BY DATA PAGE
+
+address     data page           name
+--------    ----------------    ----
+00000002       0 (00000000)     CPU1BROM_bootStatus
+00000004       0 (00000000)     CPU1BROM_prevBootStatus
+00000006       0 (00000000)     CPU1BROM_bootMode
+00000008       0 (00000000)     CPU1BROM_pbistStatus
+0000002a       0 (00000000)     CPU1BROM_nmiStatus
+0000002b       0 (00000000)     readNoError
+0000002c       0 (00000000)     CPU1BROM_corrErrorAddr
+0000002e       0 (00000000)     CPU1BROM_eccUcErrStatus
+00000030       0 (00000000)     CPU1BROM_eccCErrStatus
+00000032       0 (00000000)     CPU1BROM_bootConfigureWord
+00000034       0 (00000000)     swPatchKey
+00000036       0 (00000000)     skipCRC
+00000038       0 (00000000)     SCI_gpioTx
+0000003a       0 (00000000)     SCI_gpioTxPinConfig
+0000003c       0 (00000000)     userPIEIERStatus
+0000003e       0 (00000000)     userUSBHandler
+
+000000a3       2 (00000080)     g_UsbRxPacketLength
+000000a4       2 (00000080)     g_UsbRxDataLength
+000000a8       2 (00000080)     g_UsbRxBuffer
+000000aa       2 (00000080)     pllMultiplier
+000000ac       2 (00000080)     pllDivider
+000000b0       2 (00000080)     GetWordData
+000000b4       2 (00000080)     CPU1BROM_itrapAddress
+
+00072000    1c80 (00072000)     TI_OTP_SECTION
+
+000725f0    1c97 (000725c0)     ti_otp_data_secdc
+
+00073000    1cc0 (00073000)     TI_OTP_SECTION1
+
+00076000    1d80 (00076000)     TI_OTP_SECTION4
+
+00078000    1e00 (00078000)     user_otp_data
+
+003f5002    fd40 (003f5000)     cpu1brom_version
+
+003f667a    fd99 (003f6640)     FPU32sinTable
+003f667a    fd99 (003f6640)     FPUsinTable
+
+003f677a    fd9d (003f6740)     FPU32cosTable
+003f677a    fd9d (003f6740)     FPUcosTable
+
+003f6a7a    fda9 (003f6a40)     FPU32sinTableEnd
+003f6a7a    fda9 (003f6a40)     FPUsinTableEnd
+
+003f6b7c    fdad (003f6b40)     FPU32atan2HalfPITable
+003f6b7c    fdad (003f6b40)     FPU32cosTableEnd
+003f6b7c    fdad (003f6b40)     FPUatan2HalfPITable
+003f6b7c    fdad (003f6b40)     FPUcosTableEnd
+
+003f6b80    fdae (003f6b80)     FPU32atan2Table
+003f6b80    fdae (003f6b80)     FPUatan2Table
+
+003f6d06    fdb4 (003f6d00)     FPU32LOG2
+003f6d06    fdb4 (003f6d00)     FPU32atan2TableEnd
+003f6d06    fdb4 (003f6d00)     FPUatan2TableEnd
+003f6d08    fdb4 (003f6d00)     FPU32INVLOG10
+003f6d0a    fdb4 (003f6d00)     FPU32EXPBIAS
+003f6d0c    fdb4 (003f6d00)     FPU32LOG_TABLE_MASK1
+003f6d0e    fdb4 (003f6d00)     FPU32LOG_TABLE_MASK2
+003f6d10    fdb4 (003f6d00)     FPU32logTable
+
+003f6dd6    fdb7 (003f6dc0)     FPU32expTableCoeff
+003f6dd6    fdb7 (003f6dc0)     FPU32logTableEnd
+003f6de2    fdb7 (003f6dc0)     FPU32expTable
+003f6de2    fdb7 (003f6dc0)     FPU32expTableCoeffEnd
+
+003f6e94    fdba (003f6e80)     FPU32expTableEnd
+003f6e94    fdba (003f6e80)     FPU64sincos_TABLE_SIZE_O_TWOPI
+003f6e98    fdba (003f6e80)     FPU64sincos_TWOPI_O_TABLE_SIZE
+003f6e9c    fdba (003f6e80)     FPU64sincos_Coef1
+003f6ea0    fdba (003f6e80)     FPU64sincos_Coef2
+003f6ea4    fdba (003f6e80)     FPU64sincos_Coef3
+003f6ea8    fdba (003f6e80)     FPU64sincos_Coef4
+003f6eac    fdba (003f6e80)     FPU64sinTable
+
+003f70ac    fdc2 (003f7080)     FPU64cosTable
+
+003f76ac    fdda (003f7680)     FPU64sinTableEnd
+
+003f78b0    fde2 (003f7880)     FPU64atan2HalfPITable
+003f78b0    fde2 (003f7880)     FPU64cosTableEnd
+003f78b8    fde2 (003f7880)     FPU64atan2Table
+
+003f7bc4    fdef (003f7bc0)     FPU32RFFTtwiddleFactors
+003f7bc4    fdef (003f7bc0)     FPU64atan2TableEnd
+003f7bc4    fdef (003f7bc0)     RFFT_f32_twiddleFactors
+
+003f83bc    fe0e (003f8380)     CFFT_f32_twiddleFactors
+003f83bc    fe0e (003f8380)     FPU32CFFTtwiddleFactors
+
+003f89bc    fe26 (003f8980)     FPU64CFFTtwiddleFactors
+
+003f95bc    fe56 (003f9580)     FPU64CFFTtwiddleFactorsEnd
+003f95bc    fe56 (003f9580)     FPU64RFFTtwiddleFactors
+
+003fa5ac    fe96 (003fa580)     FPU64RFFTtwiddleFactorsEnd
+
+003fe94a    ffa5 (003fe940)     langID
+003fe94b    ffa5 (003fe940)     loaderEndpointDescriptor
+003fe950    ffa5 (003fe940)     langDescriptor
+003fe954    ffa5 (003fe940)     mfgDescriptor
+003fe958    ffa5 (003fe940)     prodDescriptor
+003fe95c    ffa5 (003fe940)     serialDescriptor
+003fe960    ffa5 (003fe940)     loaderStringDescriptor
+003fe964    ffa5 (003fe940)     loaderConfigDescriptor
+003fe969    ffa5 (003fe940)     loaderInterfaceDescriptor
+003fe96e    ffa5 (003fe940)     loaderDeviceDescriptor
+003fe977    ffa5 (003fe940)     tiText
+
+003fe9e8    ffa7 (003fe9c0)     productString
+
+003fea06    ffa8 (003fea00)     dcsm_default_keys_z1
+003fea24    ffa8 (003fea00)     dcsm_default_keys_z2
+
+003fea42    ffa9 (003fea40)     manufacturerString
+003fea72    ffa9 (003fea40)     loaderString
+
+003fea92    ffaa (003fea80)     stringDescriptors
+003feaa0    ffaa (003fea80)     serialString
+
+01011070    40441 (01011040)     cla_twiddleFactors
+
+01011470    40451 (01011440)     cla_bitReversalTable
+
+01011870    40461 (01011840)     CLAatan2HalfPITable
+01011874    40461 (01011840)     CLAINV2PI
+01011876    40461 (01011840)     CLAatan2Table
+
+010119fc    40467 (010119c0)     CLAasinHalfPITable
+010119fc    40467 (010119c0)     CLAatan2TableEnd
+
+01011a00    40468 (01011a00)     CLAasinTable
+
+01011b86    4046e (01011b80)     CLAacosinHalfPITable
+01011b86    4046e (01011b80)     CLAasinTableEnd
+01011b8a    4046e (01011b80)     CLAacosinTable
+
+01011d0a    40474 (01011d00)     CLAacosinTableEnd
+01011d0a    40474 (01011d00)     CLAsinTable
+01011d0a    40474 (01011d00)     CLAsincosTable
+01011d0a    40474 (01011d00)     CLAsincosTable_Sin0
+
+01011d4a    40475 (01011d40)     CLAcosTable
+01011d4a    40475 (01011d40)     CLAsincosTable_Cos0
+
+01011e0a    40478 (01011e00)     CLAsinTableEnd
+
+01011e4c    40479 (01011e40)     CLAcosTableEnd
+01011e4c    40479 (01011e40)     CLAsincosTable_TABLE_SIZE
+01011e4e    40479 (01011e40)     CLAsincosTable_TABLE_SIZEDivTwoPi
+01011e50    40479 (01011e40)     CLAsincosTable_TwoPiDivTABLE_SIZE
+01011e52    40479 (01011e40)     CLAsincosTable_TABLE_MASK
+01011e54    40479 (01011e40)     CLAsincosTable_Coef0
+01011e56    40479 (01011e40)     CLAsincosTable_Coef1
+01011e58    40479 (01011e40)     CLAsincosTable_Coef1_pos
+01011e5a    40479 (01011e40)     CLAsincosTable_Coef2
+01011e5c    40479 (01011e40)     CLAsincosTable_Coef3
+01011e5e    40479 (01011e40)     CLAsincosTable_Coef3_neg
+01011e60    40479 (01011e40)     CLALNV2
+01011e60    40479 (01011e40)     CLAsincosTableEnd
+01011e62    40479 (01011e40)     CLALNVe
+01011e64    40479 (01011e40)     CLALNV10
+01011e66    40479 (01011e40)     CLABIAS
+01011e68    40479 (01011e40)     CLALN_TABLE_MASK1
+01011e6a    40479 (01011e40)     CLALN_TABLE_MASK2
+01011e6c    40479 (01011e40)     CLALnTable
+
+01011f32    4047c (01011f00)     CLAINV1
+01011f32    4047c (01011f00)     CLALnTableEnd
+01011f34    4047c (01011f00)     CLAINV2
+01011f36    4047c (01011f00)     CLAINV3
+01011f38    4047c (01011f00)     CLAINV4
+01011f3a    4047c (01011f00)     CLAINV5
+01011f3c    4047c (01011f00)     CLAINV6
+01011f3e    4047c (01011f00)     CLAINV7
+
+01011f40    4047d (01011f40)     CLALOG10
+01011f42    4047d (01011f40)     CLAExpTable
+
+01011ff4    4047f (01011fc0)     CLAExpTableEnd
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+page  address   name                                   
+----  -------   ----                                   
+0     003fdc45  AckEp0                                 
+0     003fdc6b  AckEp1                                 
+0     003fbe20  BROMDCC_verifySingleShotClock          
+0     003f83bc  CFFT_f32_twiddleFactors                
+0     01011e66  CLABIAS                                
+0     01011f42  CLAExpTable                            
+0     01011ff4  CLAExpTableEnd                         
+0     01011f32  CLAINV1                                
+0     01011f34  CLAINV2                                
+0     01011874  CLAINV2PI                              
+0     01011f36  CLAINV3                                
+0     01011f38  CLAINV4                                
+0     01011f3a  CLAINV5                                
+0     01011f3c  CLAINV6                                
+0     01011f3e  CLAINV7                                
+0     01011e64  CLALNV10                               
+0     01011e60  CLALNV2                                
+0     01011e62  CLALNVe                                
+0     01011e68  CLALN_TABLE_MASK1                      
+0     01011e6a  CLALN_TABLE_MASK2                      
+0     01011f40  CLALOG10                               
+0     01011e6c  CLALnTable                             
+0     01011f32  CLALnTableEnd                          
+0     01011b86  CLAacosinHalfPITable                   
+0     01011b8a  CLAacosinTable                         
+0     01011d0a  CLAacosinTableEnd                      
+0     010119fc  CLAasinHalfPITable                     
+0     01011a00  CLAasinTable                           
+0     01011b86  CLAasinTableEnd                        
+0     01011870  CLAatan2HalfPITable                    
+0     01011876  CLAatan2Table                          
+0     010119fc  CLAatan2TableEnd                       
+0     01011d4a  CLAcosTable                            
+0     01011e4c  CLAcosTableEnd                         
+0     01011d0a  CLAsinTable                            
+0     01011e0a  CLAsinTableEnd                         
+0     01011d0a  CLAsincosTable                         
+0     01011e60  CLAsincosTableEnd                      
+0     01011e54  CLAsincosTable_Coef0                   
+0     01011e56  CLAsincosTable_Coef1                   
+0     01011e58  CLAsincosTable_Coef1_pos               
+0     01011e5a  CLAsincosTable_Coef2                   
+0     01011e5c  CLAsincosTable_Coef3                   
+0     01011e5e  CLAsincosTable_Coef3_neg               
+0     01011d4a  CLAsincosTable_Cos0                    
+0     01011d0a  CLAsincosTable_Sin0                    
+0     01011e52  CLAsincosTable_TABLE_MASK              
+0     01011e4c  CLAsincosTable_TABLE_SIZE              
+0     01011e4e  CLAsincosTable_TABLE_SIZEDivTwoPi      
+0     01011e50  CLAsincosTable_TwoPiDivTABLE_SIZE      
+0     003f3363  CMAC_generateKey0                      
+0     003f33ab  CMAC_generateKey1                      
+0     003f3317  CMAC_memset                            
+0     003f3333  CMAC_performOneBitLeftshift            
+0     003f32fa  CMAC_readGoldenSignature               
+0     003f32a0  CMAC_readMemoryBlock                   
+0     003f32b5  CMAC_readMemoryBlockWithSigMask        
+0     003fc0f5  CPU1BROM_SRAMRepair                    
+0     003f3847  CPU1BROM_UpdateBootErrAndTestPswdSelReg
+0     00000032  CPU1BROM_bootConfigureWord             
+0     00000006  CPU1BROM_bootMode                      
+0     00000002  CPU1BROM_bootStatus                    
+0     003f302b  CPU1BROM_calculateCMAC                 
+0     003fe29a  CPU1BROM_configureHardwarePatching     
+0     0000002c  CPU1BROM_corrErrorAddr                 
+0     003fe401  CPU1BROM_crcCheck                      
+0     003fc961  CPU1BROM_decodeBootPins                
+0     003ffcf6  CPU1BROM_defaultHandler                
+0     003faae3  CPU1BROM_devcalInit                    
+0     003fbd69  CPU1BROM_disablePLL                    
+0     00000030  CPU1BROM_eccCErrStatus                 
+0     0000002e  CPU1BROM_eccUcErrStatus                
+0     003fbf22  CPU1BROM_enableAuxPLL                  
+0     003fe604  CPU1BROM_enablePIEinBoot               
+0     003fbe6f  CPU1BROM_enableSysPLL                  
+0     003fd7c5  CPU1BROM_enableUnbondedGpioPullups     
+0     003fcac5  CPU1BROM_getEmulationBootMode          
+0     003fca16  CPU1BROM_getStandaloneBootMode         
+0     003fac0a  CPU1BROM_getValidTestInsertion         
+0     003fd92a  CPU1BROM_initDCSM                      
+0     003fcb4a  CPU1BROM_isFlashProgrammed             
+0     000000b4  CPU1BROM_itrapAddress                  
+0     003ffe4b  CPU1BROM_itrapISR                      
+0     003ffd73  CPU1BROM_nmiHandler                    
+0     0000002a  CPU1BROM_nmiStatus                     
+0     00000008  CPU1BROM_pbistStatus                   
+0     003fb00a  CPU1BROM_performDeviceConfiguration    
+0     003ffd27  CPU1BROM_pieVectorMismatchHandler      
+0     00000004  CPU1BROM_prevBootStatus                
+0     003fa794  CPU1BROM_runDFTBoot                    
+0     003fcb19  CPU1BROM_selectBootMode                
+0     003fa95b  CPU1BROM_setAPLLTrims                  
+0     003fa9a6  CPU1BROM_setFlashTrims                 
+0     003fa89f  CPU1BROM_setOscTrims                   
+0     003fa7d1  CPU1BROM_setPMMTrims                   
+0     003fad2b  CPU1BROM_setupDeviceSystems            
+0     003fb13e  CPU1BROM_startSystemBoot               
+0     003fbdce  CPU1BROM_switchToPLL                   
+0     003fbd90  CPU1BROM_triggerSysPLLLock             
+0     003f3859  CPU1BROM_updateTESTPSWDSELReg          
+0     003fb724  CPU1BROM_verifySecureFlash             
+0     003f448e  CRCCalcZ1                              
+0     003f4c8e  CRCCalcZ2                              
+0     003fe5b0  CRC_init32Bit                          
+0     003fe574  CRC_run32BitPoly1                      
+0     003fe35b  CombineUsbDescriptors                  
+0     003fe52d  CopyData                               
+0     003fc6ff  DCAN_Boot                              
+0     003fc00a  Device_verifyXTAL                      
+0     003feafc  ExitBoot                               
+0     003feafa  ExitPBISTLoc                           
+0     003f83bc  FPU32CFFTtwiddleFactors                
+0     003f6d0a  FPU32EXPBIAS                           
+0     003f6d08  FPU32INVLOG10                          
+0     003f6d06  FPU32LOG2                              
+0     003f6d0c  FPU32LOG_TABLE_MASK1                   
+0     003f6d0e  FPU32LOG_TABLE_MASK2                   
+0     003f7bc4  FPU32RFFTtwiddleFactors                
+0     003f6b7c  FPU32atan2HalfPITable                  
+0     003f6b80  FPU32atan2Table                        
+0     003f6d06  FPU32atan2TableEnd                     
+0     003f677a  FPU32cosTable                          
+0     003f6b7c  FPU32cosTableEnd                       
+0     003f6de2  FPU32expTable                          
+0     003f6dd6  FPU32expTableCoeff                     
+0     003f6de2  FPU32expTableCoeffEnd                  
+0     003f6e94  FPU32expTableEnd                       
+0     003f6d10  FPU32logTable                          
+0     003f6dd6  FPU32logTableEnd                       
+0     003f667a  FPU32sinTable                          
+0     003f6a7a  FPU32sinTableEnd                       
+0     003f89bc  FPU64CFFTtwiddleFactors                
+0     003f95bc  FPU64CFFTtwiddleFactorsEnd             
+0     003f95bc  FPU64RFFTtwiddleFactors                
+0     003fa5ac  FPU64RFFTtwiddleFactorsEnd             
+0     003f78b0  FPU64atan2HalfPITable                  
+0     003f78b8  FPU64atan2Table                        
+0     003f7bc4  FPU64atan2TableEnd                     
+0     003f70ac  FPU64cosTable                          
+0     003f78b0  FPU64cosTableEnd                       
+0     003f6eac  FPU64sinTable                          
+0     003f76ac  FPU64sinTableEnd                       
+0     003f6e9c  FPU64sincos_Coef1                      
+0     003f6ea0  FPU64sincos_Coef2                      
+0     003f6ea4  FPU64sincos_Coef3                      
+0     003f6ea8  FPU64sincos_Coef4                      
+0     003f6e94  FPU64sincos_TABLE_SIZE_O_TWOPI         
+0     003f6e98  FPU64sincos_TWOPI_O_TABLE_SIZE         
+0     003f6b7c  FPUatan2HalfPITable                    
+0     003f6b80  FPUatan2Table                          
+0     003f6d06  FPUatan2TableEnd                       
+0     003f677a  FPUcosTable                            
+0     003f6b7c  FPUcosTableEnd                         
+0     003f667a  FPUsinTable                            
+0     003f6a7a  FPUsinTableEnd                         
+0     003fe71d  GPIO_setAnalogMode                     
+0     003fe745  GPIO_setDirectionMode                  
+0     003fe4e5  GPIO_setPadConfig                      
+0     003fe62a  GPIO_setPinConfig                      
+0     003fe6c8  GPIO_setQualificationMode              
+0     003fe551  GetLongData                            
+0     000000b0  GetWordData                            
+0     003fcf30  I2CBOOT_configure_gpio                 
+0     003fce8d  I2C_Boot                               
+0     003fcf03  I2C_GetWord                            
+0     003fe44f  I2C_initController                     
+0     003feaa2  InitBoot                               
+0     003fe49a  Interrupt_disable                      
+0     003fe661  Interrupt_enable                       
+0     003fe5b2  Interrupt_initModule                   
+0     003fb79e  MCAN_Boot                              
+0     003fe695  MCAN_addStdMsgIDFilter                 
+0     003fe016  MCAN_config                            
+0     003fe83a  MCAN_getOpMode                         
+0     003fdd76  MCAN_init                              
+0     003fe7cc  MCAN_isMemInitDone                     
+0     003fd5a5  MCAN_msgRAMConfig                      
+0     003fe187  MCAN_readMsgRam                        
+0     003fe0d4  MCAN_setBitTime                        
+0     003fe80a  MCAN_setOpMode                         
+0     003fe791  MCAN_txBufAddReq                       
+0     003fe3b3  MCAN_writeMsgRam                       
+0     003fc56d  PBIST_PORMemoryTest                    
+0     003fcbaa  Parallel_Boot                          
+0     003fccd0  Parallel_GPIOSelect                    
+0     003fcbe6  Parallel_GetWordData_8bit              
+0     003f7bc4  RFFT_f32_twiddleFactors                
+0     003fe563  ReadReservedFn                         
+0     003fdc09  ResetUsbDriver                         
+0     003fdc30  RxDataEp0                              
+0     003fdc56  RxDataEp1                              
+0     003fd4f4  SCIA_GetWordData                       
+0     003fd464  SCI_Boot                               
+0     00000038  SCI_gpioTx                             
+0     0000003a  SCI_gpioTxPinConfig                    
+0     003fd0d7  SPIA_GetWordData                       
+0     003fd19e  SPIA_Init                              
+0     003fd0b6  SPIA_SetAddress_KeyChk                 
+0     003fd0e5  SPIBOOT_configure_gpio                 
+0     003fd052  SPI_Boot                               
+0     003fe76c  SPI_getInterruptStatus                 
+0     003fe6f4  SPI_setConfig                          
+0     003fd092  SPI_start_Boot                         
+0     003f420b  SecureCRCCalcZ1                        
+0     003f4a0b  SecureCRCCalcZ2                        
+0     003f4000  SecureCopyCodeZ1                       
+0     003f4800  SecureCopyCodeZ2                       
+0     00072000  TI_OTP_SECTION                         
+0     00073000  TI_OTP_SECTION1                        
+0     00076000  TI_OTP_SECTION4                        
+0     003fda22  TSTLBL_DCSMArmedState                  
+0     003fda22  TSTLBL_DCSMRegisterDummyLoadTest       
+0     003fda50  TSTLBL_DCSMUnlockedState               
+0     003fb1fa  TSTLBL_DCSMinitComplete                
+0     003fb406  TSTLBL_WatchdogDisableTest             
+0     003fadf8  TSTLBL_WatchdogEnableTest              
+0     003fdc14  TxDataEp0                              
+0     003fd1f4  USB_Boot                               
+0     003fd2c8  USB_Boot_Init                          
+0     003fd3ad  USB_GetWordData                        
+0     003fe2fc  UsbIntHandler                          
+0     003f5ade  _IQ10mpyRndSatTable                    
+0     003f5ad2  _IQ11mpyRndSatTable                    
+0     003f5ac6  _IQ12mpyRndSatTable                    
+0     003f5aba  _IQ13mpyRndSatTable                    
+0     003f5aae  _IQ14mpyRndSatTable                    
+0     003f5d1c  _IQ15atan2                             
+0     003f6533  _IQ15cos                               
+0     003f608b  _IQ15div                               
+0     003f61a7  _IQ15isqrt                             
+0     003f5f0b  _IQ15mag                               
+0     003f5aa2  _IQ15mpyRndSatTable                    
+0     003f6470  _IQ15sin                               
+0     003f62bc  _IQ15sqrt                              
+0     003f5a96  _IQ16mpyRndSatTable                    
+0     003f5a8a  _IQ17mpyRndSatTable                    
+0     003f5a7e  _IQ18mpyRndSatTable                    
+0     003f5a72  _IQ19mpyRndSatTable                    
+0     003f5b4a  _IQ1mpyRndSatTable                     
+0     003f5d9a  _IQ20atan2                             
+0     003f6562  _IQ20cos                               
+0     003f60d2  _IQ20div                               
+0     003f63c4  _IQ20exp                               
+0     003f61ed  _IQ20isqrt                             
+0     003f5b56  _IQ20log                               
+0     003f5f6b  _IQ20mag                               
+0     003f5a66  _IQ20mpyRndSatTable                    
+0     003f64a1  _IQ20sin                               
+0     003f62fe  _IQ20sqrt                              
+0     003f5a5a  _IQ21mpyRndSatTable                    
+0     003f5a4e  _IQ22mpyRndSatTable                    
+0     003f5a42  _IQ23mpyRndSatTable                    
+0     003f5e15  _IQ24atan2                             
+0     003f6591  _IQ24cos                               
+0     003f65e9  _IQ24cosPU                             
+0     003f6119  _IQ24div                               
+0     003f6401  _IQ24exp                               
+0     003f6232  _IQ24isqrt                             
+0     003f5bf3  _IQ24log                               
+0     003f5fcb  _IQ24mag                               
+0     003f5a36  _IQ24mpyRndSatTable                    
+0     003f6666  _IQ24rmpy                              
+0     003f64d2  _IQ24sin                               
+0     003f65c0  _IQ24sinPU                             
+0     003f6340  _IQ24sqrt                              
+0     003f6610  _IQ24toF                               
+0     003f5a2a  _IQ25mpyRndSatTable                    
+0     003f5a1e  _IQ26mpyRndSatTable                    
+0     003f5a12  _IQ27mpyRndSatTable                    
+0     003f5a06  _IQ28mpyRndSatTable                    
+0     003f5e90  _IQ29atan2                             
+0     003f6503  _IQ29cos                               
+0     003f6160  _IQ29div                               
+0     003f6277  _IQ29isqrt                             
+0     003f602b  _IQ29mag                               
+0     003f59fa  _IQ29mpyRndSatTable                    
+0     003f663c  _IQ29rsmpy                             
+0     003f643e  _IQ29sin                               
+0     003f6382  _IQ29sqrt                              
+0     003f5b3e  _IQ2mpyRndSatTable                     
+0     003f59ee  _IQ30mpyRndSatTable                    
+0     003f6651  _IQ30rsmpy                             
+0     003f6626  _IQ30toF                               
+0     003f5b32  _IQ3mpyRndSatTable                     
+0     003f5b26  _IQ4mpyRndSatTable                     
+0     003f5b1a  _IQ5mpyRndSatTable                     
+0     003f5b0e  _IQ6mpyRndSatTable                     
+0     003f5b02  _IQ7mpyRndSatTable                     
+0     003f5af6  _IQ8mpyRndSatTable                     
+0     003f5aea  _IQ9mpyRndSatTable                     
+0     003f582a  _IQatan2HalfPITable                    
+0     003f5868  _IQatan2Table                          
+0     003f59ee  _IQatan2TableEnd                       
+0     003f5106  _IQcosTable                            
+0     003f5508  _IQcosTableEnd                         
+0     003f5508  _IQdivRoundSatTable                    
+0     003f5516  _IQdivTable                            
+0     003f5718  _IQdivTableEnd                         
+0     003f5c90  _IQexpTable                            
+0     003f5d08  _IQexpTableCoeff                       
+0     003f5d1c  _IQexpTableCoeffEnd                    
+0     003f5c90  _IQexpTableMinMax                      
+0     003f5d08  _IQexpTableMinMaxEnd                   
+0     003f5718  _IQisqrtRoundSatTable                  
+0     003f5728  _IQisqrtTable                          
+0     003f582a  _IQisqrtTableEnd                       
+0     003f59ee  _IQmpyRndSatTable                      
+0     003f5b56  _IQmpyRndSatTableEnd                   
+0     003f5006  _IQsinTable                            
+0     003f5406  _IQsinTableEnd                         
+0     003f5718  _IQsqrtRoundSatTable                   
+0     003f5728  _IQsqrtTable                           
+0     003f582a  _IQsqrtTableEnd                        
+0     003feb40  __TI_CINIT_Base                        
+0     003feb50  __TI_CINIT_Limit                       
+0     003feb3c  __TI_Handler_Table_Base                
+0     003feb3e  __TI_Handler_Table_Limit               
+0     000001c0  __TI_STACK_END                         
+abs   000000e0  __TI_STACK_SIZE                        
+abs   ffffffff  __TI_pprof_out_hndl                    
+abs   ffffffff  __TI_prof_data_size                    
+abs   ffffffff  __TI_prof_data_start                   
+0     003fff21  __TI_zero_init_nomemset                
+0     003fc941  cbrom_GPIO_ReadPin                     
+0     01011470  cla_bitReversalTable                   
+0     01011070  cla_twiddleFactors                     
+0     003fc486  configureClocksForMPOST                
+0     003f5002  cpu1brom_version                       
+0     003fea06  dcsm_default_keys_z1                   
+0     003fea24  dcsm_default_keys_z2                   
+0     000000a8  g_UsbRxBuffer                          
+0     000000a4  g_UsbRxDataLength                      
+0     000000a3  g_UsbRxPacketLength                    
+0     003fe950  langDescriptor                         
+0     003fe94a  langID                                 
+0     003fe87d  load_itrap_address                     
+0     003fe964  loaderConfigDescriptor                 
+0     003fe96e  loaderDeviceDescriptor                 
+0     003fe94b  loaderEndpointDescriptor               
+0     003fe969  loaderInterfaceDescriptor              
+0     003fea72  loaderString                           
+0     003fe960  loaderStringDescriptor                 
+0     003fea42  manufacturerString                     
+0     003fff04  memcpy                                 
+0     003fe954  mfgDescriptor                          
+0     003fdf7b  performFWUBankSelection                
+0     000000ac  pllDivider                             
+0     000000aa  pllMultiplier                          
+0     003fe958  prodDescriptor                         
+0     003fe9e8  productString                          
+0     0000002b  readNoError                            
+0     003fe95c  serialDescriptor                       
+0     003feaa0  serialString                           
+0     00000036  skipCRC                                
+0     003fea92  stringDescriptors                      
+0     00000034  swPatchKey                             
+0     003fe977  tiText                                 
+0     000725f0  ti_otp_data_secdc                      
+0     0000003c  userPIEIERStatus                       
+0     0000003e  userUSBHandler                         
+0     00078000  user_otp_data                          
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+page  address   name                                   
+----  -------   ----                                   
+0     00000002  CPU1BROM_bootStatus                    
+0     00000004  CPU1BROM_prevBootStatus                
+0     00000006  CPU1BROM_bootMode                      
+0     00000008  CPU1BROM_pbistStatus                   
+0     0000002a  CPU1BROM_nmiStatus                     
+0     0000002b  readNoError                            
+0     0000002c  CPU1BROM_corrErrorAddr                 
+0     0000002e  CPU1BROM_eccUcErrStatus                
+0     00000030  CPU1BROM_eccCErrStatus                 
+0     00000032  CPU1BROM_bootConfigureWord             
+0     00000034  swPatchKey                             
+0     00000036  skipCRC                                
+0     00000038  SCI_gpioTx                             
+0     0000003a  SCI_gpioTxPinConfig                    
+0     0000003c  userPIEIERStatus                       
+0     0000003e  userUSBHandler                         
+0     000000a3  g_UsbRxPacketLength                    
+0     000000a4  g_UsbRxDataLength                      
+0     000000a8  g_UsbRxBuffer                          
+0     000000aa  pllMultiplier                          
+0     000000ac  pllDivider                             
+0     000000b0  GetWordData                            
+0     000000b4  CPU1BROM_itrapAddress                  
+0     000001c0  __TI_STACK_END                         
+0     00072000  TI_OTP_SECTION                         
+0     000725f0  ti_otp_data_secdc                      
+0     00073000  TI_OTP_SECTION1                        
+0     00076000  TI_OTP_SECTION4                        
+0     00078000  user_otp_data                          
+0     003f302b  CPU1BROM_calculateCMAC                 
+0     003f32a0  CMAC_readMemoryBlock                   
+0     003f32b5  CMAC_readMemoryBlockWithSigMask        
+0     003f32fa  CMAC_readGoldenSignature               
+0     003f3317  CMAC_memset                            
+0     003f3333  CMAC_performOneBitLeftshift            
+0     003f3363  CMAC_generateKey0                      
+0     003f33ab  CMAC_generateKey1                      
+0     003f3847  CPU1BROM_UpdateBootErrAndTestPswdSelReg
+0     003f3859  CPU1BROM_updateTESTPSWDSELReg          
+0     003f4000  SecureCopyCodeZ1                       
+0     003f420b  SecureCRCCalcZ1                        
+0     003f448e  CRCCalcZ1                              
+0     003f4800  SecureCopyCodeZ2                       
+0     003f4a0b  SecureCRCCalcZ2                        
+0     003f4c8e  CRCCalcZ2                              
+0     003f5002  cpu1brom_version                       
+0     003f5006  _IQsinTable                            
+0     003f5106  _IQcosTable                            
+0     003f5406  _IQsinTableEnd                         
+0     003f5508  _IQcosTableEnd                         
+0     003f5508  _IQdivRoundSatTable                    
+0     003f5516  _IQdivTable                            
+0     003f5718  _IQdivTableEnd                         
+0     003f5718  _IQisqrtRoundSatTable                  
+0     003f5718  _IQsqrtRoundSatTable                   
+0     003f5728  _IQisqrtTable                          
+0     003f5728  _IQsqrtTable                           
+0     003f582a  _IQatan2HalfPITable                    
+0     003f582a  _IQisqrtTableEnd                       
+0     003f582a  _IQsqrtTableEnd                        
+0     003f5868  _IQatan2Table                          
+0     003f59ee  _IQ30mpyRndSatTable                    
+0     003f59ee  _IQatan2TableEnd                       
+0     003f59ee  _IQmpyRndSatTable                      
+0     003f59fa  _IQ29mpyRndSatTable                    
+0     003f5a06  _IQ28mpyRndSatTable                    
+0     003f5a12  _IQ27mpyRndSatTable                    
+0     003f5a1e  _IQ26mpyRndSatTable                    
+0     003f5a2a  _IQ25mpyRndSatTable                    
+0     003f5a36  _IQ24mpyRndSatTable                    
+0     003f5a42  _IQ23mpyRndSatTable                    
+0     003f5a4e  _IQ22mpyRndSatTable                    
+0     003f5a5a  _IQ21mpyRndSatTable                    
+0     003f5a66  _IQ20mpyRndSatTable                    
+0     003f5a72  _IQ19mpyRndSatTable                    
+0     003f5a7e  _IQ18mpyRndSatTable                    
+0     003f5a8a  _IQ17mpyRndSatTable                    
+0     003f5a96  _IQ16mpyRndSatTable                    
+0     003f5aa2  _IQ15mpyRndSatTable                    
+0     003f5aae  _IQ14mpyRndSatTable                    
+0     003f5aba  _IQ13mpyRndSatTable                    
+0     003f5ac6  _IQ12mpyRndSatTable                    
+0     003f5ad2  _IQ11mpyRndSatTable                    
+0     003f5ade  _IQ10mpyRndSatTable                    
+0     003f5aea  _IQ9mpyRndSatTable                     
+0     003f5af6  _IQ8mpyRndSatTable                     
+0     003f5b02  _IQ7mpyRndSatTable                     
+0     003f5b0e  _IQ6mpyRndSatTable                     
+0     003f5b1a  _IQ5mpyRndSatTable                     
+0     003f5b26  _IQ4mpyRndSatTable                     
+0     003f5b32  _IQ3mpyRndSatTable                     
+0     003f5b3e  _IQ2mpyRndSatTable                     
+0     003f5b4a  _IQ1mpyRndSatTable                     
+0     003f5b56  _IQ20log                               
+0     003f5b56  _IQmpyRndSatTableEnd                   
+0     003f5bf3  _IQ24log                               
+0     003f5c90  _IQexpTable                            
+0     003f5c90  _IQexpTableMinMax                      
+0     003f5d08  _IQexpTableCoeff                       
+0     003f5d08  _IQexpTableMinMaxEnd                   
+0     003f5d1c  _IQ15atan2                             
+0     003f5d1c  _IQexpTableCoeffEnd                    
+0     003f5d9a  _IQ20atan2                             
+0     003f5e15  _IQ24atan2                             
+0     003f5e90  _IQ29atan2                             
+0     003f5f0b  _IQ15mag                               
+0     003f5f6b  _IQ20mag                               
+0     003f5fcb  _IQ24mag                               
+0     003f602b  _IQ29mag                               
+0     003f608b  _IQ15div                               
+0     003f60d2  _IQ20div                               
+0     003f6119  _IQ24div                               
+0     003f6160  _IQ29div                               
+0     003f61a7  _IQ15isqrt                             
+0     003f61ed  _IQ20isqrt                             
+0     003f6232  _IQ24isqrt                             
+0     003f6277  _IQ29isqrt                             
+0     003f62bc  _IQ15sqrt                              
+0     003f62fe  _IQ20sqrt                              
+0     003f6340  _IQ24sqrt                              
+0     003f6382  _IQ29sqrt                              
+0     003f63c4  _IQ20exp                               
+0     003f6401  _IQ24exp                               
+0     003f643e  _IQ29sin                               
+0     003f6470  _IQ15sin                               
+0     003f64a1  _IQ20sin                               
+0     003f64d2  _IQ24sin                               
+0     003f6503  _IQ29cos                               
+0     003f6533  _IQ15cos                               
+0     003f6562  _IQ20cos                               
+0     003f6591  _IQ24cos                               
+0     003f65c0  _IQ24sinPU                             
+0     003f65e9  _IQ24cosPU                             
+0     003f6610  _IQ24toF                               
+0     003f6626  _IQ30toF                               
+0     003f663c  _IQ29rsmpy                             
+0     003f6651  _IQ30rsmpy                             
+0     003f6666  _IQ24rmpy                              
+0     003f667a  FPU32sinTable                          
+0     003f667a  FPUsinTable                            
+0     003f677a  FPU32cosTable                          
+0     003f677a  FPUcosTable                            
+0     003f6a7a  FPU32sinTableEnd                       
+0     003f6a7a  FPUsinTableEnd                         
+0     003f6b7c  FPU32atan2HalfPITable                  
+0     003f6b7c  FPU32cosTableEnd                       
+0     003f6b7c  FPUatan2HalfPITable                    
+0     003f6b7c  FPUcosTableEnd                         
+0     003f6b80  FPU32atan2Table                        
+0     003f6b80  FPUatan2Table                          
+0     003f6d06  FPU32LOG2                              
+0     003f6d06  FPU32atan2TableEnd                     
+0     003f6d06  FPUatan2TableEnd                       
+0     003f6d08  FPU32INVLOG10                          
+0     003f6d0a  FPU32EXPBIAS                           
+0     003f6d0c  FPU32LOG_TABLE_MASK1                   
+0     003f6d0e  FPU32LOG_TABLE_MASK2                   
+0     003f6d10  FPU32logTable                          
+0     003f6dd6  FPU32expTableCoeff                     
+0     003f6dd6  FPU32logTableEnd                       
+0     003f6de2  FPU32expTable                          
+0     003f6de2  FPU32expTableCoeffEnd                  
+0     003f6e94  FPU32expTableEnd                       
+0     003f6e94  FPU64sincos_TABLE_SIZE_O_TWOPI         
+0     003f6e98  FPU64sincos_TWOPI_O_TABLE_SIZE         
+0     003f6e9c  FPU64sincos_Coef1                      
+0     003f6ea0  FPU64sincos_Coef2                      
+0     003f6ea4  FPU64sincos_Coef3                      
+0     003f6ea8  FPU64sincos_Coef4                      
+0     003f6eac  FPU64sinTable                          
+0     003f70ac  FPU64cosTable                          
+0     003f76ac  FPU64sinTableEnd                       
+0     003f78b0  FPU64atan2HalfPITable                  
+0     003f78b0  FPU64cosTableEnd                       
+0     003f78b8  FPU64atan2Table                        
+0     003f7bc4  FPU32RFFTtwiddleFactors                
+0     003f7bc4  FPU64atan2TableEnd                     
+0     003f7bc4  RFFT_f32_twiddleFactors                
+0     003f83bc  CFFT_f32_twiddleFactors                
+0     003f83bc  FPU32CFFTtwiddleFactors                
+0     003f89bc  FPU64CFFTtwiddleFactors                
+0     003f95bc  FPU64CFFTtwiddleFactorsEnd             
+0     003f95bc  FPU64RFFTtwiddleFactors                
+0     003fa5ac  FPU64RFFTtwiddleFactorsEnd             
+0     003fa794  CPU1BROM_runDFTBoot                    
+0     003fa7d1  CPU1BROM_setPMMTrims                   
+0     003fa89f  CPU1BROM_setOscTrims                   
+0     003fa95b  CPU1BROM_setAPLLTrims                  
+0     003fa9a6  CPU1BROM_setFlashTrims                 
+0     003faae3  CPU1BROM_devcalInit                    
+0     003fac0a  CPU1BROM_getValidTestInsertion         
+0     003fad2b  CPU1BROM_setupDeviceSystems            
+0     003fadf8  TSTLBL_WatchdogEnableTest              
+0     003fb00a  CPU1BROM_performDeviceConfiguration    
+0     003fb13e  CPU1BROM_startSystemBoot               
+0     003fb1fa  TSTLBL_DCSMinitComplete                
+0     003fb406  TSTLBL_WatchdogDisableTest             
+0     003fb724  CPU1BROM_verifySecureFlash             
+0     003fb79e  MCAN_Boot                              
+0     003fbd69  CPU1BROM_disablePLL                    
+0     003fbd90  CPU1BROM_triggerSysPLLLock             
+0     003fbdce  CPU1BROM_switchToPLL                   
+0     003fbe20  BROMDCC_verifySingleShotClock          
+0     003fbe6f  CPU1BROM_enableSysPLL                  
+0     003fbf22  CPU1BROM_enableAuxPLL                  
+0     003fc00a  Device_verifyXTAL                      
+0     003fc0f5  CPU1BROM_SRAMRepair                    
+0     003fc486  configureClocksForMPOST                
+0     003fc56d  PBIST_PORMemoryTest                    
+0     003fc6ff  DCAN_Boot                              
+0     003fc941  cbrom_GPIO_ReadPin                     
+0     003fc961  CPU1BROM_decodeBootPins                
+0     003fca16  CPU1BROM_getStandaloneBootMode         
+0     003fcac5  CPU1BROM_getEmulationBootMode          
+0     003fcb19  CPU1BROM_selectBootMode                
+0     003fcb4a  CPU1BROM_isFlashProgrammed             
+0     003fcbaa  Parallel_Boot                          
+0     003fcbe6  Parallel_GetWordData_8bit              
+0     003fccd0  Parallel_GPIOSelect                    
+0     003fce8d  I2C_Boot                               
+0     003fcf03  I2C_GetWord                            
+0     003fcf30  I2CBOOT_configure_gpio                 
+0     003fd052  SPI_Boot                               
+0     003fd092  SPI_start_Boot                         
+0     003fd0b6  SPIA_SetAddress_KeyChk                 
+0     003fd0d7  SPIA_GetWordData                       
+0     003fd0e5  SPIBOOT_configure_gpio                 
+0     003fd19e  SPIA_Init                              
+0     003fd1f4  USB_Boot                               
+0     003fd2c8  USB_Boot_Init                          
+0     003fd3ad  USB_GetWordData                        
+0     003fd464  SCI_Boot                               
+0     003fd4f4  SCIA_GetWordData                       
+0     003fd5a5  MCAN_msgRAMConfig                      
+0     003fd7c5  CPU1BROM_enableUnbondedGpioPullups     
+0     003fd92a  CPU1BROM_initDCSM                      
+0     003fda22  TSTLBL_DCSMArmedState                  
+0     003fda22  TSTLBL_DCSMRegisterDummyLoadTest       
+0     003fda50  TSTLBL_DCSMUnlockedState               
+0     003fdc09  ResetUsbDriver                         
+0     003fdc14  TxDataEp0                              
+0     003fdc30  RxDataEp0                              
+0     003fdc45  AckEp0                                 
+0     003fdc56  RxDataEp1                              
+0     003fdc6b  AckEp1                                 
+0     003fdd76  MCAN_init                              
+0     003fdf7b  performFWUBankSelection                
+0     003fe016  MCAN_config                            
+0     003fe0d4  MCAN_setBitTime                        
+0     003fe187  MCAN_readMsgRam                        
+0     003fe29a  CPU1BROM_configureHardwarePatching     
+0     003fe2fc  UsbIntHandler                          
+0     003fe35b  CombineUsbDescriptors                  
+0     003fe3b3  MCAN_writeMsgRam                       
+0     003fe401  CPU1BROM_crcCheck                      
+0     003fe44f  I2C_initController                     
+0     003fe49a  Interrupt_disable                      
+0     003fe4e5  GPIO_setPadConfig                      
+0     003fe52d  CopyData                               
+0     003fe551  GetLongData                            
+0     003fe563  ReadReservedFn                         
+0     003fe574  CRC_run32BitPoly1                      
+0     003fe5b0  CRC_init32Bit                          
+0     003fe5b2  Interrupt_initModule                   
+0     003fe604  CPU1BROM_enablePIEinBoot               
+0     003fe62a  GPIO_setPinConfig                      
+0     003fe661  Interrupt_enable                       
+0     003fe695  MCAN_addStdMsgIDFilter                 
+0     003fe6c8  GPIO_setQualificationMode              
+0     003fe6f4  SPI_setConfig                          
+0     003fe71d  GPIO_setAnalogMode                     
+0     003fe745  GPIO_setDirectionMode                  
+0     003fe76c  SPI_getInterruptStatus                 
+0     003fe791  MCAN_txBufAddReq                       
+0     003fe7cc  MCAN_isMemInitDone                     
+0     003fe80a  MCAN_setOpMode                         
+0     003fe83a  MCAN_getOpMode                         
+0     003fe87d  load_itrap_address                     
+0     003fe94a  langID                                 
+0     003fe94b  loaderEndpointDescriptor               
+0     003fe950  langDescriptor                         
+0     003fe954  mfgDescriptor                          
+0     003fe958  prodDescriptor                         
+0     003fe95c  serialDescriptor                       
+0     003fe960  loaderStringDescriptor                 
+0     003fe964  loaderConfigDescriptor                 
+0     003fe969  loaderInterfaceDescriptor              
+0     003fe96e  loaderDeviceDescriptor                 
+0     003fe977  tiText                                 
+0     003fe9e8  productString                          
+0     003fea06  dcsm_default_keys_z1                   
+0     003fea24  dcsm_default_keys_z2                   
+0     003fea42  manufacturerString                     
+0     003fea72  loaderString                           
+0     003fea92  stringDescriptors                      
+0     003feaa0  serialString                           
+0     003feaa2  InitBoot                               
+0     003feafa  ExitPBISTLoc                           
+0     003feafc  ExitBoot                               
+0     003feb3c  __TI_Handler_Table_Base                
+0     003feb3e  __TI_Handler_Table_Limit               
+0     003feb40  __TI_CINIT_Base                        
+0     003feb50  __TI_CINIT_Limit                       
+0     003ffcf6  CPU1BROM_defaultHandler                
+0     003ffd27  CPU1BROM_pieVectorMismatchHandler      
+0     003ffd73  CPU1BROM_nmiHandler                    
+0     003ffe4b  CPU1BROM_itrapISR                      
+0     003fff04  memcpy                                 
+0     003fff21  __TI_zero_init_nomemset                
+0     01011070  cla_twiddleFactors                     
+0     01011470  cla_bitReversalTable                   
+0     01011870  CLAatan2HalfPITable                    
+0     01011874  CLAINV2PI                              
+0     01011876  CLAatan2Table                          
+0     010119fc  CLAasinHalfPITable                     
+0     010119fc  CLAatan2TableEnd                       
+0     01011a00  CLAasinTable                           
+0     01011b86  CLAacosinHalfPITable                   
+0     01011b86  CLAasinTableEnd                        
+0     01011b8a  CLAacosinTable                         
+0     01011d0a  CLAacosinTableEnd                      
+0     01011d0a  CLAsinTable                            
+0     01011d0a  CLAsincosTable                         
+0     01011d0a  CLAsincosTable_Sin0                    
+0     01011d4a  CLAcosTable                            
+0     01011d4a  CLAsincosTable_Cos0                    
+0     01011e0a  CLAsinTableEnd                         
+0     01011e4c  CLAcosTableEnd                         
+0     01011e4c  CLAsincosTable_TABLE_SIZE              
+0     01011e4e  CLAsincosTable_TABLE_SIZEDivTwoPi      
+0     01011e50  CLAsincosTable_TwoPiDivTABLE_SIZE      
+0     01011e52  CLAsincosTable_TABLE_MASK              
+0     01011e54  CLAsincosTable_Coef0                   
+0     01011e56  CLAsincosTable_Coef1                   
+0     01011e58  CLAsincosTable_Coef1_pos               
+0     01011e5a  CLAsincosTable_Coef2                   
+0     01011e5c  CLAsincosTable_Coef3                   
+0     01011e5e  CLAsincosTable_Coef3_neg               
+0     01011e60  CLALNV2                                
+0     01011e60  CLAsincosTableEnd                      
+0     01011e62  CLALNVe                                
+0     01011e64  CLALNV10                               
+0     01011e66  CLABIAS                                
+0     01011e68  CLALN_TABLE_MASK1                      
+0     01011e6a  CLALN_TABLE_MASK2                      
+0     01011e6c  CLALnTable                             
+0     01011f32  CLAINV1                                
+0     01011f32  CLALnTableEnd                          
+0     01011f34  CLAINV2                                
+0     01011f36  CLAINV3                                
+0     01011f38  CLAINV4                                
+0     01011f3a  CLAINV5                                
+0     01011f3c  CLAINV6                                
+0     01011f3e  CLAINV7                                
+0     01011f40  CLALOG10                               
+0     01011f42  CLAExpTable                            
+0     01011ff4  CLAExpTableEnd                         
+abs   000000e0  __TI_STACK_SIZE                        
+abs   ffffffff  __TI_pprof_out_hndl                    
+abs   ffffffff  __TI_prof_data_size                    
+abs   ffffffff  __TI_prof_data_start                   
+
+[361 symbols]

@@ -1,0 +1,30 @@
+[
+    {
+        "files": [
+            "+../rfft_1024_data_in1.h -> rfft_1024_data_in1.h",
+            "+../rfft_1024_data_in2.h -> rfft_1024_data_in2.h",
+            "+../rfft_1024_data_in3.h -> rfft_1024_data_in3.h",
+            "+../rfft_1024_data_in4.h -> rfft_1024_data_in4.h",
+            "+../rfft_1024_data_out1.h -> rfft_1024_data_out1.h",
+            "+../rfft_1024_data_out2.h -> rfft_1024_data_out2.h",
+            "+../rfft_1024_data_out3.h -> rfft_1024_data_out3.h",
+            "+../rfft_1024_data_out4.h -> rfft_1024_data_out4.h",
+            "+../rfft_1024_shared.h -> rfft_1024_shared.h",
+            "+../rfft_1024.cla -> rfft_1024.cla",
+            "+../main.c -> main.c",
+            "+../../common/f2837x_fft_examples_setup.c -> f2837x_fft_examples_setup.c",
+            "+../../common/f2837x_fft_examples_setup.h -> f2837x_fft_examples_setup.h",
+            "+../../../cmd/f2837x_cla_cfft_lnk.cmd -> f2837x_cla_cfft_lnk.cmd",
+            "+../../../lib/cla1_math_library.lib -> cla1_math_library.lib",
+            "+../../../lib/cla1_math_library_eabi.lib -> cla1_math_library_eabi.lib",
+            "+../../../lib/cla1_math_library_datarom.lib -> cla1_math_library_datarom.lib",
+            "+../../../lib/cla1_math_library_datarom_eabi.lib -> cla1_math_library_datarom_eabi.lib",
+            "+../../../../../../boot_rom/f2837xd/revB/rom_symbol_libs/c2_CLA_Data_ROM/F2837xRevB_c2bootROM_CLADataROMSymbols_fpu32.lib -> F2837xRevB_c2bootROM_CLADataROMSymbols_fpu32.lib",
+            "+../../../../../../boot_rom/f2837xd/revB/rom_symbol_libs/c2_CLA_Data_ROM/F2837xRevB_c2bootROM_CLADataROMSymbols_eabi_fpu32.lib -> F2837xRevB_c2bootROM_CLADataROMSymbols_eabi_fpu32.lib",
+            "+../../../../../../../driverlib/f2837xd/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../../device_support/f2837xd/common/source/F2837xD_CodeStartBranch.asm -> F2837xD_CodeStartBranch.asm",
+            "+../../../../../../../device_support/f2837xd/common/source/device.c -> device.c",
+            "+../../../../../../../device_support/f2837xd/common/targetConfigs/TMS320F28379D.ccxml -> targetConfigs/TMS320F28379D.ccxml"
+        ]
+    }
+]

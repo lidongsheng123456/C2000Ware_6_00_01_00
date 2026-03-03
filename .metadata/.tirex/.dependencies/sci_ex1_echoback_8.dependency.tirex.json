@@ -1,0 +1,9 @@
+[
+    {
+        "files": [
+            "+../../../../driverlib -> device/driverlib",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../sci_ex1_echoback_cpu1.c -> sci_ex1_echoback_cpu1.c"
+        ]
+    }
+]

@@ -1,0 +1,172 @@
+[
+	{
+		"categories": [ ["$(vcu_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","examples","crc"],
+		"name": "28003x_vcrc_config_poly",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_config_poly",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","examples","crc"],
+		"name": "28003x_vcrc_crc_8",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_crc_8",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","examples","crc"],
+		"name": "28003x_vcrc_crc_16",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_crc_16",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","examples","crc"],
+		"name": "28003x_vcrc_crc_24",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_crc_24",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","examples","crc"],
+		"name": "28003x_vcrc_crc_32",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_crc_32",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","cmd"],
+		"name": "28003x_RAM_lnk_cpu1_configpoly.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28003x_RAM_lnk_cpu1_configpoly.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","cmd"],
+		"name": "28003x_RAM_lnk_cpu1_crc8.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28003x_RAM_lnk_cpu1_crc8.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","cmd"],
+		"name": "28003x_RAM_lnk_cpu1_crc16.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28003x_RAM_lnk_cpu1_crc16.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","cmd"],
+		"name": "28003x_RAM_lnk_cpu1_crc24.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28003x_RAM_lnk_cpu1_crc24.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Explore Directory","cmd"],
+		"name": "28003x_RAM_lnk_cpu1_crc32.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28003x_RAM_lnk_cpu1_crc32.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Examples"],
+		"name": "28003x_vcrc_config_poly",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_config_poly",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Examples"],
+		"name": "28003x_vcrc_crc_8",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_crc_8",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Examples"],
+		"name": "28003x_vcrc_crc_16",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_crc_16",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Examples"],
+		"name": "28003x_vcrc_crc_24",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_crc_24",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Examples"],
+		"name": "28003x_vcrc_crc_32",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28003x_vcrc_crc_32",
+		"description": ""
+	}
+]

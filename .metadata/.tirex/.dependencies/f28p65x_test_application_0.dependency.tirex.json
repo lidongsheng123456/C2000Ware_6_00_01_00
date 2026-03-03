@@ -1,0 +1,23 @@
+[
+    {
+        "files": [
+            "+../cmd/f28p65x_sta_ram_lnk_cpu1.cmd -> f28p65x_sta_ram_lnk_cpu1.cmd",
+            "+../cmd/f28p65x_sta_flash_lnk_cpu1.cmd -> f28p65x_sta_flash_lnk_cpu1.cmd",
+            "+../../../../../../driverlib/f28p65x/driverlib/ccs/Release/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f28p65x_diagnostic_stl_debug.lib -> f28p65x_diagnostic_stl_debug.lib",
+            "+../../../lib/f28p65x_diagnostic_stl_release.lib -> f28p65x_diagnostic_stl_release.lib",
+            "+../../../../../calibration/hrpwm/f28p65x/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib -> SFO_v8_fpu_lib_build_c28_driverlib.lib",
+            "+../include -> include",
+            "+../sta_main.c -> sta_main.c",
+            "+../sta_comm.c -> sta_comm.c",
+            "+../sta_tests.c -> sta_tests.c",
+            "+../sta_timer.c -> sta_timer.c",
+            "+../sta_user.c -> sta_user.c",
+            "+../sta_util.c -> sta_util.c",
+            "+../../../../../../device_support/f28p65x/common/source/device.c -> device.c",
+            "+../../../../../../device_support/f28p65x/common/include/device.h -> include/device.h",
+            "+../../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> f28p65x_codestartbranch.asm",
+            "+../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> TMS320F28P650DK9.ccxml"
+        ]
+    }
+]

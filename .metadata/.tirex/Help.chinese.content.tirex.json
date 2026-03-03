@@ -1,0 +1,24 @@
+[
+	{
+		"categories": ["Chinese"],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["帮助"],
+		"name": "帮助",
+		"image": "help/help_image.png",
+		"icon": "node_image/Help.png",
+		"description": "提问、分享知识并和工程师同事共同解决问题。",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": [ ["$(misc_help_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["帮助"],
+		"name": "C2000 E2E 论坛",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://e2e.ti.com/support/microcontrollers/c2000-microcontrollers-group/c2000/f/c2000-microcontrollers-forum",
+		"description": ""
+	}
+]

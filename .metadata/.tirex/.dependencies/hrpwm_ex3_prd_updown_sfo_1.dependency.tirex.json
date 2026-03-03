@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/calibration/hrpwm/f280015x/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib -> SFO_v8_fpu_lib_build_c28_driverlib.lib",
+            "+../../../../../device_support/f280015x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f280015x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f280015x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f280015x/common/source/f280015x_codestartbranch.asm -> device/f280015x_codestartbranch.asm",
+            "+../../../../../device_support/f280015x/common/targetConfigs/TMS320F2800157.ccxml -> targetConfigs/TMS320F2800157.ccxml",
+            "+../../../../../device_support/f280015x/common/cmd/280015x_generic_ram_lnk.cmd -> 280015x_generic_ram_lnk.cmd",
+            "+../../../../../device_support/f280015x/common/cmd/280015x_generic_flash_lnk.cmd -> 280015x_generic_flash_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../hrpwm_ex3_prd_updown_sfo.c -> hrpwm_ex3_prd_updown_sfo.c",
+            "+../hrpwm_ex3_prd_updown_sfo.syscfg -> hrpwm_ex3_prd_updown_sfo.syscfg"
+        ]
+    }
+]

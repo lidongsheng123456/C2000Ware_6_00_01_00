@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../pdi_test_app.c -> pdi_test_app.c",
+            "+../../../source/ethercat_subdevice_cpu1_hal.c -> ethercat_subdevice_cpu1_hal.c",
+            "+../../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> TMS320F28P650DK9.ccxml",
+            "+../../../../../../../device_support/f28p65x/common/cmd/28p65x_generic_ram_lnk_cpu1.cmd -> 28p65x_generic_ram_lnk_cpu1.cmd",
+            "+../../../../../../../device_support/f28p65x/common/cmd/28p65x_generic_flash_lnk_cpu1.cmd -> 28p65x_generic_flash_lnk_cpu1.cmd",
+            "+../../../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> f28p65x_codestartbranch.asm",
+            "+../../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../../driverlib/f28p65x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../../driverlib/f28p65x/driverlib -> device/driverlib"
+        ]
+    }
+]

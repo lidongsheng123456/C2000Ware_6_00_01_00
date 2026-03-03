@@ -1,0 +1,25 @@
+[
+	{
+		"categories": [ ["$(iqmath_category_C)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","C"],
+		"name": "28e12x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/28e12x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Examples"],
+		"name": "28e12x Example in C",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/28e12x",
+		"description": ""
+	}
+]

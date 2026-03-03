@@ -1,0 +1,24 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/calibration/hrpwm/f280013x/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib -> SFO_v8_fpu_lib_build_c28_driverlib.lib",
+            "+../../../common/source/f280013x_codestartbranch.asm -> f280013x_codestartbranch.asm",
+            "+../../../common/source/f280013x_defaultisr.c -> f280013x_defaultisr.c",
+            "+../../../common/source/f280013x_adc.c -> f280013x_adc.c",
+            "+../../../common/source/f280013x_epwm.c -> f280013x_epwm.c",
+            "+../../../common/source/f280013x_cputimers.c -> f280013x_cputimers.c",
+            "+../../../common/source/f280013x_gpio.c -> f280013x_gpio.c",
+            "+../../../common/source/f280013x_piectrl.c -> f280013x_piectrl.c",
+            "+../../../common/source/f280013x_pievect.c -> f280013x_pievect.c",
+            "+../../../common/source/f280013x_sysctrl.c -> f280013x_sysctrl.c",
+            "+../../../common/source/f280013x_usdelay.asm -> f280013x_usdelay.asm",
+            "+../../../common/source/f280013x_tempsensorconv.c -> f280013x_tempsensorconv.c",
+            "+../../../headers/cmd/f280013x_headers_nonBIOS.cmd -> f280013x_headers_nonBIOS.cmd",
+            "+../../../headers/source/f280013x_globalvariabledefs.c -> f280013x_globalvariabledefs.c",
+            "+../../../common/targetConfigs/TMS320F2800137.ccxml -> targetConfigs/TMS320F2800137.ccxml",
+            "+../../../common/cmd/280013x_generic_ram_lnk.cmd -> 280013x_generic_ram_lnk.cmd",
+            "+../../../common/cmd/280013x_generic_flash_lnk.cmd -> 280013x_generic_flash_lnk.cmd",
+            "+../hrpwm_ex2_prdupdown_sfo_v8.c -> hrpwm_ex2_prdupdown_sfo_v8.c"
+        ]
+    }
+]

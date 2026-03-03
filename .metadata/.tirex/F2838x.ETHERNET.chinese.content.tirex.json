@@ -1,0 +1,49 @@
+[
+	{
+		"categories": [ ["$(ethernet_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethernet"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/communications/Ethernet",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ethernet_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethernet","示例"],
+		"name": "enet_lwip_udp",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/communications/Ethernet/third_party/lwip/examples/enet_lwip_udp/cm/ccs",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ethernet_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethernet","示例"],
+		"name": "enet_lwip",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/communications/Ethernet/third_party/lwip/examples/enet_lwip/cm/ccs",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ethernet_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethernet","示例"],
+		"name": "enet_ptpd",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/communications/Ethernet/third_party/ptpd/examples/enet_ptpd/cm/ccs",
+		"description": ""
+	}
+]

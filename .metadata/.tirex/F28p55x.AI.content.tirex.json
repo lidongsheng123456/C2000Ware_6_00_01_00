@@ -1,0 +1,82 @@
+[
+	{
+		"categories": [ ["$(ai_feature_extract_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","AI","FeatureExtract"],
+		"name": "Explore Feature Extract Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/feature_extract/c28",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_feature_extract_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","AI","FeatureExtract","Documents"],
+		"name": "Feature Extract User Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/feature_extract/c28/docs/feature_extract_lib_user_guide.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_feature_extract_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","AI","FeatureExtract","Examples"],
+		"name": "arc_fault_dataset_validation_f28p55x",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/feature_extract/c28/examples/ex_arc_fault_dataset_validation_f28p55x/CCS/ex_arc_fault_dataset_validation_f28p55x.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_feature_extract_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","AI","FeatureExtract","Examples"],
+		"name": "motor_fault_dataset_validation_f28p55x",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/feature_extract/c28/examples/ex_motor_fault_dataset_validation_f28p55x/CCS/ex_motor_fault_dataset_validation_f28p55x.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_target_host_comm_protocol_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","AI","TargetHostCommProtocol"],
+		"name": "Explore Target Host Communication  Protocol",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/target_host_comm_protocol/c28",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_target_host_comm_protocol_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","AI","TargetHostCommProtocol","Documents"],
+		"name": "Target Host Communication Protocol Library User Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/target_host_comm_protocol/c28/docs/target_host_comm_protocol_lib_user_guide.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_target_host_comm_protocol_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","AI","TargetHostCommProtocol","Examples"],
+		"name": "target_host_comm_protocol_f28p55x",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/target_host_comm_protocol/c28/examples/ex_target_host_comm_protocol_f28p55x/CCS/ex_target_host_comm_protocol_f28p55x.projectspec",
+		"description": ""
+	}
+]

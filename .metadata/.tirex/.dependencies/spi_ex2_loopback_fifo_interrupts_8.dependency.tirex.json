@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../spi_ex2_loopback_fifo_interrupts.c -> spi_ex2_loopback_fifo_interrupts.c",
+            "+../spi_ex2_loopback_fifo_interrupts.syscfg -> spi_ex2_loopback_fifo_interrupts.syscfg"
+        ]
+    }
+]

@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f2837xd",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/boot_rom/f2837xd",
+		"description": ""
+	}
+]

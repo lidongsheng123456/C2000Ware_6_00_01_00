@@ -1,0 +1,978 @@
+[
+	{
+		"id": "F2838xD",
+		"name": "F2838xD",
+		"type": "family"	},
+	{
+		"parent": "F2838xD",
+		"type": "device",
+		"id": "F28388D",
+		"name": "F28388D",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28388D"},{"name": "Cortex M", "id": "Cortex M.TMS320F28388D"} ]
+	},
+	{
+		"parent": "F2838xD",
+		"type": "device",
+		"id": "F28386D",
+		"name": "F28386D",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28386D"},{"name": "Cortex M", "id": "Cortex M.TMS320F28386D"} ]
+	},
+	{
+		"parent": "F2838xD",
+		"type": "device",
+		"id": "F28384D",
+		"name": "F28384D",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28384D"},{"name": "Cortex M", "id": "Cortex M.TMS320F28384D"} ]
+	},
+	{
+		"id": "F2838xS",
+		"name": "F2838xS",
+		"type": "family"	},
+	{
+		"parent": "F2838xS",
+		"type": "device",
+		"id": "F28388S",
+		"name": "F28388S",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28388S"},{"name": "Cortex M", "id": "Cortex M.TMS320F28388S"} ]
+	},
+	{
+		"parent": "F2838xS",
+		"type": "device",
+		"id": "F28386S",
+		"name": "F28386S",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28386S"},{"name": "Cortex M", "id": "Cortex M.TMS320F28386S"} ]
+	},
+	{
+		"parent": "F2838xS",
+		"type": "device",
+		"id": "F28384S",
+		"name": "F28384S",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28384S"},{"name": "Cortex M", "id": "Cortex M.TMS320F28384S"} ]
+	},
+	{
+		"id": "F28004x",
+		"name": "F28004x",
+		"type": "family"	},
+	{
+		"parent": "F28004x",
+		"type": "device",
+		"id": "F280049C",
+		"name": "F280049C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280049C"}]
+	},
+	{
+		"parent": "F28004x",
+		"type": "device",
+		"id": "F280049",
+		"name": "F280049",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280049"}]
+	},
+	{
+		"parent": "F28004x",
+		"type": "device",
+		"id": "F280048C",
+		"name": "F280048C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280048C"}]
+	},
+	{
+		"parent": "F28004x",
+		"type": "device",
+		"id": "F280048",
+		"name": "F280048",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280048"}]
+	},
+	{
+		"parent": "F28004x",
+		"type": "device",
+		"id": "F280045",
+		"name": "F280045",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280045"}]
+	},
+	{
+		"parent": "F28004x",
+		"type": "device",
+		"id": "F280041C",
+		"name": "F280041C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280041C"}]
+	},
+	{
+		"parent": "F28004x",
+		"type": "device",
+		"id": "F280041",
+		"name": "F280041",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280041"}]
+	},
+	{
+		"parent": "F28004x",
+		"type": "device",
+		"id": "F280040C",
+		"name": "F280040C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280040C"}]
+	},
+	{
+		"parent": "F28004x",
+		"type": "device",
+		"id": "F280040",
+		"name": "F280040",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280040"}]
+	},
+	{
+		"id": "F2803x",
+		"name": "F2803x",
+		"type": "family"	},
+	{
+		"parent": "F2803x",
+		"type": "device",
+		"id": "F28030",
+		"name": "F28030",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28030"}]
+	},
+	{
+		"parent": "F2803x",
+		"type": "device",
+		"id": "F28031",
+		"name": "F28031",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28031"}]
+	},
+	{
+		"parent": "F2803x",
+		"type": "device",
+		"id": "F28032",
+		"name": "F28032",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28032"}]
+	},
+	{
+		"parent": "F2803x",
+		"type": "device",
+		"id": "F28033",
+		"name": "F28033",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28033"}]
+	},
+	{
+		"parent": "F2803x",
+		"type": "device",
+		"id": "F28034",
+		"name": "F28034",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28034"}]
+	},
+	{
+		"parent": "F2803x",
+		"type": "device",
+		"id": "F28035",
+		"name": "F28035",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28035"}]
+	},
+	{
+		"id": "F2833x",
+		"name": "F2833x",
+		"type": "family"	},
+	{
+		"parent": "F2833x",
+		"type": "device",
+		"id": "F28332",
+		"name": "F28332",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28332"}]
+	},
+	{
+		"parent": "F2833x",
+		"type": "device",
+		"id": "F28333",
+		"name": "F28333",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28333"}]
+	},
+	{
+		"parent": "F2833x",
+		"type": "device",
+		"id": "F28334",
+		"name": "F28334",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28334"}]
+	},
+	{
+		"parent": "F2833x",
+		"type": "device",
+		"id": "F28335",
+		"name": "F28335",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28335"}]
+	},
+	{
+		"id": "F2823x",
+		"name": "F2823x",
+		"type": "family"	},
+	{
+		"parent": "F2823x",
+		"type": "device",
+		"id": "F28235",
+		"name": "F28235",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28235"}]
+	},
+	{
+		"parent": "F2823x",
+		"type": "device",
+		"id": "F28234",
+		"name": "F28234",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28234"}]
+	},
+	{
+		"parent": "F2823x",
+		"type": "device",
+		"id": "F28232",
+		"name": "F28232",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28232"}]
+	},
+	{
+		"id": "F2837xD",
+		"name": "F2837xD",
+		"type": "family"	},
+	{
+		"parent": "F2837xD",
+		"type": "device",
+		"id": "F28374D",
+		"name": "F28374D",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28374D"}]
+	},
+	{
+		"parent": "F2837xD",
+		"type": "device",
+		"id": "F28375D",
+		"name": "F28375D",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28375D"}]
+	},
+	{
+		"parent": "F2837xD",
+		"type": "device",
+		"id": "F28376D",
+		"name": "F28376D",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28376D"}]
+	},
+	{
+		"parent": "F2837xD",
+		"type": "device",
+		"id": "F28377D",
+		"name": "F28377D",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28377D"}]
+	},
+	{
+		"parent": "F2837xD",
+		"type": "device",
+		"id": "F28379D",
+		"name": "F28379D",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28379D"}]
+	},
+	{
+		"id": "F2837xS",
+		"name": "F2837xS",
+		"type": "family"	},
+	{
+		"parent": "F2837xS",
+		"type": "device",
+		"id": "F28374S",
+		"name": "F28374S",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28374S"}]
+	},
+	{
+		"parent": "F2837xS",
+		"type": "device",
+		"id": "F28375S",
+		"name": "F28375S",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28375S"}]
+	},
+	{
+		"parent": "F2837xS",
+		"type": "device",
+		"id": "F28376S",
+		"name": "F28376S",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28376S"}]
+	},
+	{
+		"parent": "F2837xS",
+		"type": "device",
+		"id": "F28377S",
+		"name": "F28377S",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28377S"}]
+	},
+	{
+		"parent": "F2837xS",
+		"type": "device",
+		"id": "F28379S",
+		"name": "F28379S",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28379S"}]
+	},
+	{
+		"id": "F2807x",
+		"name": "F2807x",
+		"type": "family"	},
+	{
+		"parent": "F2807x",
+		"type": "device",
+		"id": "F28075",
+		"name": "F28075",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28075"}]
+	},
+	{
+		"id": "F2802x",
+		"name": "F2802x",
+		"type": "family"	},
+	{
+		"parent": "F2802x",
+		"type": "device",
+		"id": "F28020",
+		"name": "F28020",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28020"}]
+	},
+	{
+		"parent": "F2802x",
+		"type": "device",
+		"id": "F28021",
+		"name": "F28021",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28021"}]
+	},
+	{
+		"parent": "F2802x",
+		"type": "device",
+		"id": "F28022",
+		"name": "F28022",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28022"}]
+	},
+	{
+		"parent": "F2802x",
+		"type": "device",
+		"id": "F28023",
+		"name": "F28023",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28023"}]
+	},
+	{
+		"parent": "F2802x",
+		"type": "device",
+		"id": "F28026",
+		"name": "F28026",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28026"}]
+	},
+	{
+		"parent": "F2802x",
+		"type": "device",
+		"id": "F28027",
+		"name": "F28027",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28027"}]
+	},
+	{
+		"parent": "F2802x",
+		"type": "device",
+		"id": "F28026F",
+		"name": "F28026F",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28026F"}]
+	},
+	{
+		"parent": "F2802x",
+		"type": "device",
+		"id": "F28027F",
+		"name": "F28027F",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28027F"}]
+	},
+	{
+		"id": "F2802x0",
+		"name": "F2802x0",
+		"type": "family"	},
+	{
+		"parent": "F2802x0",
+		"type": "device",
+		"id": "F280220",
+		"name": "F280220",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280220"}]
+	},
+	{
+		"parent": "F2802x0",
+		"type": "device",
+		"id": "F280230",
+		"name": "F280230",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280230"}]
+	},
+	{
+		"parent": "F2802x0",
+		"type": "device",
+		"id": "F280260",
+		"name": "F280260",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280260"}]
+	},
+	{
+		"parent": "F2802x0",
+		"type": "device",
+		"id": "F280270",
+		"name": "F280270",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280270"}]
+	},
+	{
+		"id": "F2805x",
+		"name": "F2805x",
+		"type": "family"	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28050",
+		"name": "F28050",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28050"}]
+	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28051",
+		"name": "F28051",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28051"}]
+	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28052",
+		"name": "F28052",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28052"}]
+	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28052F",
+		"name": "F28052F",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28052F"}]
+	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28052M",
+		"name": "F28052M",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28052M"}]
+	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28053",
+		"name": "F28053",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28053"}]
+	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28054",
+		"name": "F28054",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28054"}]
+	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28054F",
+		"name": "F28054F",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28054F"}]
+	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28054M",
+		"name": "F28054M",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28054M"}]
+	},
+	{
+		"parent": "F2805x",
+		"type": "device",
+		"id": "F28055",
+		"name": "F28055",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28055"}]
+	},
+	{
+		"id": "F2806x",
+		"name": "F2806x",
+		"type": "family"	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28062",
+		"name": "F28062",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28062"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28062F",
+		"name": "F28062F",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28062F"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28063",
+		"name": "F28063",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28063"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28064",
+		"name": "F28064",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28064"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28065",
+		"name": "F28065",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28065"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28066",
+		"name": "F28066",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28066"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28067",
+		"name": "F28067",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28067"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28068",
+		"name": "F28068",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28068"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28068F",
+		"name": "F28068F",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28068F"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28068M",
+		"name": "F28068M",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28068M"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28069",
+		"name": "F28069",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28069"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28069F",
+		"name": "F28069F",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28069F"}]
+	},
+	{
+		"parent": "F2806x",
+		"type": "device",
+		"id": "F28069M",
+		"name": "F28069M",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28069M"}]
+	},
+	{
+		"id": "F28002x",
+		"name": "F28002x",
+		"type": "family"	},
+	{
+		"parent": "F28002x",
+		"type": "device",
+		"id": "F280025",
+		"name": "F280025",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280025"}]
+	},
+	{
+		"parent": "F28002x",
+		"type": "device",
+		"id": "F280025C",
+		"name": "F280025C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280025C"}]
+	},
+	{
+		"parent": "F28002x",
+		"type": "device",
+		"id": "F280024",
+		"name": "F280024",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280024"}]
+	},
+	{
+		"parent": "F28002x",
+		"type": "device",
+		"id": "F280024C",
+		"name": "F280024C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280024C"}]
+	},
+	{
+		"parent": "F28002x",
+		"type": "device",
+		"id": "F280023",
+		"name": "F280023",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280023"}]
+	},
+	{
+		"parent": "F28002x",
+		"type": "device",
+		"id": "F280023C",
+		"name": "F280023C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280023C"}]
+	},
+	{
+		"parent": "F28002x",
+		"type": "device",
+		"id": "F280022",
+		"name": "F280022",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280022"}]
+	},
+	{
+		"parent": "F28002x",
+		"type": "device",
+		"id": "F280021",
+		"name": "F280021",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280021"}]
+	},
+	{
+		"id": "F28003x",
+		"name": "F28003x",
+		"type": "family"	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280039",
+		"name": "F280039",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280039"}]
+	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280039C",
+		"name": "F280039C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280039C"}]
+	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280038",
+		"name": "F280038",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280038"}]
+	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280038C",
+		"name": "F280038C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280038C"}]
+	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280037",
+		"name": "F280037",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280037"}]
+	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280037C",
+		"name": "F280037C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280037C"}]
+	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280036",
+		"name": "F280036",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280036"}]
+	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280036C",
+		"name": "F280036C",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280036C"}]
+	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280034",
+		"name": "F280034",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280034"}]
+	},
+	{
+		"parent": "F28003x",
+		"type": "device",
+		"id": "F280033",
+		"name": "F280033",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F280033"}]
+	},
+	{
+		"id": "F280013x",
+		"name": "F280013x",
+		"type": "family"	},
+	{
+		"parent": "F280013x",
+		"type": "device",
+		"id": "F2800137",
+		"name": "F2800137",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800137"}]
+	},
+	{
+		"parent": "F280013x",
+		"type": "device",
+		"id": "F2800135V",
+		"name": "F2800135V",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800135V"}]
+	},
+	{
+		"parent": "F280013x",
+		"type": "device",
+		"id": "F2800135",
+		"name": "F2800135",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800135"}]
+	},
+	{
+		"parent": "F280013x",
+		"type": "device",
+		"id": "F2800133",
+		"name": "F2800133",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800133"}]
+	},
+	{
+		"parent": "F280013x",
+		"type": "device",
+		"id": "F2800132",
+		"name": "F2800132",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800132"}]
+	},
+	{
+		"id": "F280015x",
+		"name": "F280015x",
+		"type": "family"	},
+	{
+		"parent": "F280015x",
+		"type": "device",
+		"id": "F2800157",
+		"name": "F2800157",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800157"}]
+	},
+	{
+		"parent": "F280015x",
+		"type": "device",
+		"id": "F2800155",
+		"name": "F2800155",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800155"}]
+	},
+	{
+		"parent": "F280015x",
+		"type": "device",
+		"id": "F2800153",
+		"name": "F2800153",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800153"}]
+	},
+	{
+		"parent": "F280015x",
+		"type": "device",
+		"id": "F2800156",
+		"name": "F2800156",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800156"}]
+	},
+	{
+		"parent": "F280015x",
+		"type": "device",
+		"id": "F2800154",
+		"name": "F2800154",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800154"}]
+	},
+	{
+		"parent": "F280015x",
+		"type": "device",
+		"id": "F2800152",
+		"name": "F2800152",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F2800152"}]
+	},
+	{
+		"id": "F28P65x",
+		"name": "F28P65x",
+		"type": "family"	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P650DK9",
+		"name": "F28P650DK9",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P650DK9"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P650SH6",
+		"name": "F28P650SH6",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P650SH6"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P650SH7",
+		"name": "F28P650SH7",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P650SH7"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P650SK6",
+		"name": "F28P650SK6",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P650SK6"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P650SK7",
+		"name": "F28P650SK7",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P650SK7"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P659SH6-Q1",
+		"name": "F28P659SH6-Q1",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P659SH6-Q1"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P659DK8-Q1",
+		"name": "F28P659DK8-Q1",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P659DK8-Q1"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P659DH8-Q1",
+		"name": "F28P659DH8-Q1",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P659DH8-Q1"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P650DK8",
+		"name": "F28P650DK8",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P650DK8"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P650DK7",
+		"name": "F28P650DK7",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P650DK7"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P650DK6",
+		"name": "F28P650DK6",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P650DK6"}]
+	},
+	{
+		"parent": "F28P65x",
+		"type": "device",
+		"id": "F28P650DH6",
+		"name": "F28P650DH6",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P650DH6"}]
+	},
+	{
+		"id": "F28P55x",
+		"name": "F28P55x",
+		"type": "family"	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SJ9-Q1",
+		"name": "F28P559SJ9-Q1",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SJ9-Q1"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SJ2-Q1",
+		"name": "F28P559SJ2-Q1",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SJ2-Q1"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SG9-Q1",
+		"name": "F28P559SG9-Q1",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SG9-Q1"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SG8-Q1",
+		"name": "F28P559SG8-Q1",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SG8-Q1"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SG2-Q1",
+		"name": "F28P559SG2-Q1",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SG2-Q1"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SJ9",
+		"name": "F28P559SJ9",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SJ9"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SG9",
+		"name": "F28P559SG9",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SG9"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SG8",
+		"name": "F28P559SG8",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SG8"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SD7",
+		"name": "F28P559SD7",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SD7"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SD4",
+		"name": "F28P559SD4",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SD4"}]
+	},
+	{
+		"parent": "F28P55x",
+		"type": "device",
+		"id": "F28P559SC4",
+		"name": "F28P559SC4",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28P559SC4"}]
+	},
+	{
+		"id": "F28E12x",
+		"name": "F28E12x",
+		"type": "family"	},
+	{
+		"parent": "F28E12x",
+		"type": "device",
+		"id": "F28E120SBS",
+		"name": "F28E120SBS",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28E120SBS"}]
+	},
+	{
+		"parent": "F28E12x",
+		"type": "device",
+		"id": "F28E120SCS",
+		"name": "F28E120SCS",
+		"coreTypes": [{"name": "C28XX", "id": "TMS320C28XX.TMS320F28E120SCS"}]
+	}
+]

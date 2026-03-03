@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f2838x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f2838x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f2838x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> targetConfigs/TMS320F28388D.ccxml",
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_RAM_lnk_cpu1.cmd -> 2838x_RAM_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_FLASH_lnk_cpu1.cmd -> 2838x_FLASH_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> device/f2838x_codestartbranch.asm",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../driverlib -> device/driverlib",
+            "+../clb_ex19_aoc_release_control.c -> clb_ex19_aoc_release_control.c",
+            "+../clb_ex19_aoc_release_control.syscfg -> clb_ex19_aoc_release_control.syscfg"
+        ]
+    }
+]

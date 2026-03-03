@@ -1,0 +1,126 @@
+[
+	{
+		"categories": [ ["$(pmbus_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples"],
+		"name": "2838x_pmbus_controller",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/2838x_pmbus_controller",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples"],
+		"name": "2838x_pmbus_i2c_eeprom",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/2838x_pmbus_i2c_eeprom",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples"],
+		"name": "2838x_pmbus_over_i2c_controller",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/2838x_pmbus_over_i2c_controller",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples"],
+		"name": "2838x_pmbus_over_i2c_target",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/2838x_pmbus_over_i2c_target",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples"],
+		"name": "2838x_pmbus_target",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/2838x_pmbus_target",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples_common)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples","common"],
+		"name": "f2838x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/common/f2838x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_lib)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","lib"],
+		"name": "F2838x_PMBus_Communications_Stack.lib",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/lib/F2838x_PMBus_Communications_Stack.lib",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_lib)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","lib"],
+		"name": "F2838x_PMBus_Communications_Stack_Over_I2C.lib",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/lib/F2838x_PMBus_Communications_Stack_Over_I2C.lib",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Examples"],
+		"name": "F2838x PMBus Controller CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/2838x_pmbus_controller/f2838x_pmbus_controller_example.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Examples"],
+		"name": "F2838x PMBus Target CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/2838x_pmbus_target/f2838x_pmbus_target_example.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Examples"],
+		"name": "F2838x PMBus I2C EEPROM CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/2838x_pmbus_i2c_eeprom/2838x_pmbus_i2c_eeprom.projectspec",
+		"description": ""
+	}
+]

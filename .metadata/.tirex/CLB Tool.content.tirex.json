@@ -1,0 +1,46 @@
+[
+	{
+		"categories": [ ["$(clb_tool_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","clb_tool"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/clb_tool/clb_syscfg",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(clb_tool_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","clb_tool","Documents"],
+		"name": "CLB Tool Users Guide",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://www.ti.com/lit/pdf/spruir8",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(clb_tool_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","clb_tool","Documents"],
+		"name": "Designing With the C2000 CLB",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://www.ti.com/lit/an/spracl3/spracl3.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(clb_tool_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","clb_tool","Documents"],
+		"name": "Migrate Custom Logic FPGA CPLD",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://www.ti.com/lit/an/spraco2a/spraco2a.pdf",
+		"description": ""
+	}
+]

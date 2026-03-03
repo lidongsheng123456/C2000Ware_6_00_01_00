@@ -1,0 +1,24 @@
+[
+	{
+		"categories": ["English"],
+		"mainCategories": [["English"]],
+		"subCategories": ["Training"],
+		"name": "Training",
+		"image": "training/training_image.png",
+		"icon": "node_image/Training.png",
+		"description": "Between hands-on training courses, self-learning through online courses and videos, and the community E2E forums, C2000 offers a full range of training opportunities for engineers to quickly learn C2000 devices and applications.",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": [ ["$(misc_training_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Training"],
+		"name": "Explore C2000 Support & Training ",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://www.ti.com/microcontrollers-mcus-processors/microcontrollers/c2000-real-time-control-mcus/support-training.html",
+		"description": ""
+	}
+]

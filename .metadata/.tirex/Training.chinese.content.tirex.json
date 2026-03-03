@@ -1,0 +1,24 @@
+[
+	{
+		"categories": ["Chinese"],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["培训"],
+		"name": "培训",
+		"image": "training/training_image.png",
+		"icon": "node_image/Training.png",
+		"description": "在动手培训课程、在线课程和视频自学以及社区 E2E 论坛的间隙，C2000 提供全面培训机会，帮助工程师快速学习 C2000 器件和应用。",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": [ ["$(misc_training_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["培训"],
+		"name": "探索C2000支持和培训",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://www.ti.com/microcontrollers-mcus-processors/microcontrollers/c2000-real-time-control-mcus/support-training.html",
+		"description": ""
+	}
+]

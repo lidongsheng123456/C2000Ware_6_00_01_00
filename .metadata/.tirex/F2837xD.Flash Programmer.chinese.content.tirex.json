@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(usb_flash_programmer_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","闪存编程器","USB闪存编程器"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/flash_programmers/usb_flash_programmer",
+		"description": ""
+	}
+]

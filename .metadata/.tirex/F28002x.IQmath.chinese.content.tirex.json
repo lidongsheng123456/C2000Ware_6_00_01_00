@@ -1,0 +1,70 @@
+[
+	{
+		"categories": [ ["$(iqmath_category_C_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","C"],
+		"name": "28002x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/28002x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cpp_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","Cpp"],
+		"name": "28002x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/28002x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","cmd"],
+		"name": "28002x_IQmath_lnk_CPPProj.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/28002x_IQmath_lnk_CPPProj.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","cmd"],
+		"name": "28002x_IQmath_lnk_CProj.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/28002x_IQmath_lnk_CProj.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","示例"],
+		"name": "28002x C 语言示例",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/28002x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","示例"],
+		"name": "28002x CPP 语言示例",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/28002x",
+		"description": ""
+	}
+]

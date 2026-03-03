@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../gpio_ex2_toggle.c -> gpio_ex2_toggle.c",
+            "+../gpio_ex2_toggle.syscfg -> gpio_ex2_toggle.syscfg"
+        ]
+    }
+]

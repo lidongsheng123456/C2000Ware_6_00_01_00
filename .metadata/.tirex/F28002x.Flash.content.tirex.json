@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F28002x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/flash_api/f28002x/docs/F28002x_Flash_API_Reference_Guide.html",
+		"description": ""
+	}
+]

@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(fpu_category_examples_common_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","FPU","浏览目录","examples","common"],
+		"name": "f280013x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F280013x"],
+		"location": "$(libraries_path)/dsp/FPU/c28/examples/common/f280013x",
+		"description": ""
+	}
+]

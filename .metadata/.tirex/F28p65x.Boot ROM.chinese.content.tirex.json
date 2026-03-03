@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f28P65x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/boot_rom/f28P65x",
+		"description": ""
+	}
+]

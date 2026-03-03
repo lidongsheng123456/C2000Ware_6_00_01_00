@@ -1,0 +1,259 @@
+//###########################################################################
+//
+// FILE:    hw_cmpss.h
+//
+// TITLE:   Definitions for the CMPSS registers.
+//
+//###########################################################################
+// $TI Release:  $
+// $Release Date:  $
+// 
+// C2000Ware v6.00.01.00
+//
+// Copyright (C) 2024 Texas Instruments Incorporated - http://www.ti.com
+//
+// Redistribution and use in source and binary forms, with or without 
+// modification, are permitted provided that the following conditions 
+// are met:
+// 
+//   Redistributions of source code must retain the above copyright 
+//   notice, this list of conditions and the following disclaimer.
+// 
+//   Redistributions in binary form must reproduce the above copyright
+//   notice, this list of conditions and the following disclaimer in the 
+//   documentation and/or other materials provided with the   
+//   distribution.
+// 
+//   Neither the name of Texas Instruments Incorporated nor the names of
+//   its contributors may be used to endorse or promote products derived
+//   from this software without specific prior written permission.
+// 
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS 
+// "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT 
+// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+// A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT 
+// OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, 
+// SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT 
+// LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+// DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+// THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT 
+// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE 
+// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+// $
+//###########################################################################
+
+#ifndef HW_CMPSS_H
+#define HW_CMPSS_H
+
+//*************************************************************************************************
+//
+// The following are defines for the CMPSS register offsets
+//
+//*************************************************************************************************
+#define CMPSS_O_COMPCTL           0x0U    // CMPSS Comparator Control Register
+#define CMPSS_O_COMPHYSCTL        0x1U    // CMPSS Comparator Hysteresis Control Register
+#define CMPSS_O_COMPSTS           0x2U    // CMPSS Comparator Status Register
+#define CMPSS_O_COMPSTSCLR        0x3U    // CMPSS Comparator Status Clear Register
+#define CMPSS_O_COMPDACHCTL       0x4U    // CMPSS High DAC Control Register
+#define CMPSS_O_DACHVALS          0x6U    // CMPSS High DAC Value Shadow Register
+#define CMPSS_O_DACHVALA          0x7U    // CMPSS High DAC Value Active Register
+#define CMPSS_O_RAMPHREFA         0x8U    // CMPSS High Ramp Reference Active Register
+#define CMPSS_O_RAMPHREFS         0xAU    // CMPSS High Ramp Reference Shadow Register
+#define CMPSS_O_RAMPHSTEPVALA     0xCU    // CMPSS High Ramp Step Value Active Register
+#define CMPSS_O_RAMPHSTEPVALS     0xEU    // CMPSS High Ramp Step Value Shadow Register
+#define CMPSS_O_RAMPHSTS          0x10U   // CMPSS High Ramp Status Register
+#define CMPSS_O_TEST              0x11U   // CMPSS Test Register
+#define CMPSS_O_DACLVALS          0x12U   // CMPSS Low DAC Value Shadow Register
+#define CMPSS_O_DACLVALA          0x13U   // CMPSS Low DAC Value Active Register
+#define CMPSS_O_RAMPHDLYA         0x14U   // CMPSS High Ramp Delay Active Register
+#define CMPSS_O_RAMPHDLYS         0x15U   // CMPSS High Ramp Delay Shadow Register
+#define CMPSS_O_CTRIPLFILCTL      0x16U   // CTRIPL Filter Control Register
+#define CMPSS_O_CTRIPLFILCLKCTL   0x17U   // CTRIPL Filter Clock Control Register
+#define CMPSS_O_CTRIPHFILCTL      0x18U   // CTRIPH Filter Control Register
+#define CMPSS_O_CTRIPHFILCLKCTL   0x19U   // CTRIPH Filter Clock Control Register
+#define CMPSS_O_COMPLOCK          0x1AU   // CMPSS Lock Register
+#define CMPSS_O_CONFIG            0x1FU   // CMPSS Config Register
+
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the COMPCTL register
+//
+//*************************************************************************************************
+#define CMPSS_COMPCTL_COMPHSOURCE      0x1U      // High Comparator Source Select
+#define CMPSS_COMPCTL_COMPHINV         0x2U      // High Comparator Invert Select
+#define CMPSS_COMPCTL_CTRIPHSEL_S      2U
+#define CMPSS_COMPCTL_CTRIPHSEL_M      0xCU      // High Comparator Trip Select
+#define CMPSS_COMPCTL_CTRIPOUTHSEL_S   4U
+#define CMPSS_COMPCTL_CTRIPOUTHSEL_M   0x30U     // High Comparator Trip Output Select
+#define CMPSS_COMPCTL_ASYNCHEN         0x40U     // High Comparator Asynchronous Path Enable
+#define CMPSS_COMPCTL_COMPLSOURCE      0x100U    // Low Comparator Source Select
+#define CMPSS_COMPCTL_COMPLINV         0x200U    // Low Comparator Invert Select
+#define CMPSS_COMPCTL_CTRIPLSEL_S      10U
+#define CMPSS_COMPCTL_CTRIPLSEL_M      0xC00U    // Low Comparator Trip Select
+#define CMPSS_COMPCTL_CTRIPOUTLSEL_S   12U
+#define CMPSS_COMPCTL_CTRIPOUTLSEL_M   0x3000U   // Low Comparator Trip Output Select
+#define CMPSS_COMPCTL_ASYNCLEN         0x4000U   // Low Comparator Asynchronous Path Enable
+#define CMPSS_COMPCTL_COMPDACE         0x8000U   // Comparator/DAC Enable
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the COMPHYSCTL register
+//
+//*************************************************************************************************
+#define CMPSS_COMPHYSCTL_COMPHYS_S   0U
+#define CMPSS_COMPHYSCTL_COMPHYS_M   0xFU   // Comparator Hysteresis Trim
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the COMPSTS register
+//
+//*************************************************************************************************
+#define CMPSS_COMPSTS_COMPHSTS     0x1U     // High Comparator Status
+#define CMPSS_COMPSTS_COMPHLATCH   0x2U     // High Comparator Latched Status
+#define CMPSS_COMPSTS_COMPLSTS     0x100U   // Low Comparator Status
+#define CMPSS_COMPSTS_COMPLLATCH   0x200U   // Low Comparator Latched Status
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the COMPSTSCLR register
+//
+//*************************************************************************************************
+#define CMPSS_COMPSTSCLR_HLATCHCLR    0x2U     // High Comparator Latched Status Clear
+#define CMPSS_COMPSTSCLR_HSYNCCLREN   0x4U     // High Comparator EPWMSYNCPER Clear Enable
+#define CMPSS_COMPSTSCLR_LLATCHCLR    0x200U   // Low Comparator Latched Status Clear
+#define CMPSS_COMPSTSCLR_LSYNCCLREN   0x400U   // Low Comparator EPWMSYNCPER Clear Enable
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the COMPDACHCTL register
+//
+//*************************************************************************************************
+#define CMPSS_COMPDACHCTL_DACSOURCE       0x1U      // DAC Source Control
+#define CMPSS_COMPDACHCTL_RAMPSOURCE_S    1U
+#define CMPSS_COMPDACHCTL_RAMPSOURCE_M    0x1EU     // Ramp Generator Source Control
+#define CMPSS_COMPDACHCTL_SELREF          0x20U     // DAC Reference Select
+#define CMPSS_COMPDACHCTL_RAMPLOADSEL     0x40U     // Ramp Load Select
+#define CMPSS_COMPDACHCTL_SWLOADSEL       0x80U     // Software Load Select
+#define CMPSS_COMPDACHCTL_BLANKSOURCE_S   8U
+#define CMPSS_COMPDACHCTL_BLANKSOURCE_M   0xF00U    // EPWMBLANK Source Select
+#define CMPSS_COMPDACHCTL_BLANKEN         0x1000U   // EPWMBLANK Enable
+#define CMPSS_COMPDACHCTL_FREESOFT_S      14U
+#define CMPSS_COMPDACHCTL_FREESOFT_M      0xC000U   // Free/Soft Emulation Bits
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the DACHVALS register
+//
+//*************************************************************************************************
+#define CMPSS_DACHVALS_DACVAL_S   0U
+#define CMPSS_DACHVALS_DACVAL_M   0xFFFU   // DAC Value Control
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the DACHVALA register
+//
+//*************************************************************************************************
+#define CMPSS_DACHVALA_DACVAL_S   0U
+#define CMPSS_DACHVALA_DACVAL_M   0xFFFU   // DAC Value Control
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the TEST register
+//
+//*************************************************************************************************
+#define CMPSS_TEST_DACHTESTE   0x1U   // DAC High Test Enable
+#define CMPSS_TEST_DACLTESTE   0x2U   // DAC Low Test Enable
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the DACLVALS register
+//
+//*************************************************************************************************
+#define CMPSS_DACLVALS_DACVAL_S   0U
+#define CMPSS_DACLVALS_DACVAL_M   0xFFFU   // DAC Value Control
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the DACLVALA register
+//
+//*************************************************************************************************
+#define CMPSS_DACLVALA_DACVAL_S   0U
+#define CMPSS_DACLVALA_DACVAL_M   0xFFFU   // DAC Value Control
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the RAMPHDLYA register
+//
+//*************************************************************************************************
+#define CMPSS_RAMPHDLYA_DELAY_S   0U
+#define CMPSS_RAMPHDLYA_DELAY_M   0x1FFFU   // High Ramp Delay Value Active
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the RAMPHDLYS register
+//
+//*************************************************************************************************
+#define CMPSS_RAMPHDLYS_DELAY_S   0U
+#define CMPSS_RAMPHDLYS_DELAY_M   0x1FFFU   // High Ramp Delay Value Shadow
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the CTRIPLFILCTL register
+//
+//*************************************************************************************************
+#define CMPSS_CTRIPLFILCTL_SAMPWIN_S   3U
+#define CMPSS_CTRIPLFILCTL_SAMPWIN_M   0xF8U     // Sample Window
+#define CMPSS_CTRIPLFILCTL_THRESH_S    9U
+#define CMPSS_CTRIPLFILCTL_THRESH_M    0x3E00U   // Majority Voting Threshold
+#define CMPSS_CTRIPLFILCTL_FILINIT     0x8000U   // Filter Initialization Bit
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the CTRIPHFILCTL register
+//
+//*************************************************************************************************
+#define CMPSS_CTRIPHFILCTL_SAMPWIN_S   3U
+#define CMPSS_CTRIPHFILCTL_SAMPWIN_M   0xF8U     // Sample Window
+#define CMPSS_CTRIPHFILCTL_THRESH_S    9U
+#define CMPSS_CTRIPHFILCTL_THRESH_M    0x3E00U   // Majority Voting Threshold
+#define CMPSS_CTRIPHFILCTL_FILINIT     0x8000U   // Filter Initialization Bit
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the COMPLOCK register
+//
+//*************************************************************************************************
+#define CMPSS_COMPLOCK_COMPCTL      0x1U    // COMPCTL Lock
+#define CMPSS_COMPLOCK_COMPHYSCTL   0x2U    // COMPHYSCTL Lock
+#define CMPSS_COMPLOCK_DACCTL       0x4U    // DACCTL Lock
+#define CMPSS_COMPLOCK_CTRIP        0x8U    // CTRIP Lock
+#define CMPSS_COMPLOCK_TEST         0x10U   // TEST Lock
+
+//*************************************************************************************************
+//
+// The following are defines for the bit fields in the CONFIG register
+//
+//*************************************************************************************************
+#define CMPSS_CONFIG_SYSCLK_BYPASS         0x1U      // SYCLK bypass for DAC*IN
+#define CMPSS_CONFIG_COMP_BYPASS_S         1U
+#define CMPSS_CONFIG_COMP_BYPASS_M         0x6U      // force_comp_out and  val_comp_out
+#define CMPSS_CONFIG_GLITCH_CORR_DIS       0x8U      // disable_glitch_corr
+#define CMPSS_CONFIG_COPMHPOSIN_S          4U
+#define CMPSS_CONFIG_COPMHPOSIN_M          0x30U     // Controls comparator(COMPH) positive
+                                                     // terminal input mux
+#define CMPSS_CONFIG_COMPLPOSIN_S          6U
+#define CMPSS_CONFIG_COMPLPOSIN_M          0xC0U     // Controls comparator(COMPL) positive
+                                                     // terminal input mux
+#define CMPSS_CONFIG_SEL_DACOUT            0x100U    // DACOUT Select
+#define CMPSS_CONFIG_GAIN_TEST             0x200U    // comparator gain testmode
+#define CMPSS_CONFIG_SPARE                 0x400U    // SPARE
+#define CMPSS_CONFIG_COMPHNEGIN            0x800U    // comphnegin from testana1
+#define CMPSS_CONFIG_COMPLNEGIN            0x1000U   // complnegin from testana1
+#define CMPSS_CONFIG_VDAC_TO_COMP          0x2000U   // vdac connection for comp
+#define CMPSS_CONFIG_BYPASS_TEST           0x4000U   // bypass for testmodes
+#define CMPSS_CONFIG_INT_TEST_TO_TESTANA   0x8000U   // connect internaltest to testana0
+
+
+
+#endif

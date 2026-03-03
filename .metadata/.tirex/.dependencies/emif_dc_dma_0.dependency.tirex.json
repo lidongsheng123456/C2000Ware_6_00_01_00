@@ -1,0 +1,19 @@
+[
+    {
+        "files": [
+            "+../../../../../common/targetConfigs/TMS320F28377D.ccxml -> targetConfigs/TMS320F28377D.ccxml",
+            "+../../../../../common/cmd/2837xD_RAM_lnk_cpu1_far.cmd -> 2837xD_RAM_lnk_cpu1_far.cmd",
+            "+../../../../../common/cmd/2837xD_FLASH_lnk_cpu1_far.cmd -> 2837xD_FLASH_lnk_cpu1_far.cmd",
+            "+../../../../../common/source/F2837xD_CodeStartBranch.asm -> F2837xD_CodeStartBranch.asm",
+            "+../../../../../common/source/F2837xD_Dma.c -> F2837xD_Dma.c",
+            "+../../../../../common/source/F2837xD_Gpio.c -> F2837xD_Gpio.c",
+            "+../../../../../common/source/F2837xD_SysCtrl.c -> F2837xD_SysCtrl.c",
+            "+../../../../../common/source/F2837xD_usDelay.asm -> F2837xD_usDelay.asm",
+            "+../../../../../headers/source/F2837xD_GlobalVariableDefs.c -> F2837xD_GlobalVariableDefs.c",
+            "+../../../../../headers/cmd/F2837xD_Headers_nonBIOS_cpu1.cmd -> F2837xD_Headers_nonBIOS_cpu1.cmd",
+            "+../emif_dc/emif_dc.c -> emif_dc.c",
+            "+../emif_dc/emif_dc.h -> emif_dc.h",
+            "+../emif_dc_dma.c -> emif_dc_dma.c"
+        ]
+    }
+]

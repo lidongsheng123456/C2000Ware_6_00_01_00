@@ -1,0 +1,26 @@
+[
+	{
+		"devices": [ "F28020","F28021","F28022","F28023","F28026","F28027","F28026F","F28027F" ],
+		"categories": [ ["$(device_driverlib_examples_category)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib"],
+		"name": "$(f2802x_driverlib_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2802x_driverlib_example_set.location)",
+		"description": "$(f2802x_driverlib_example_set.description)"
+	},
+	{
+		"devices": [ "F28020","F28021","F28022","F28023","F28026","F28027","F28026F","F28027F" ],
+		"categories": [ ["$(device_bitfield_examples_category)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield"],
+		"name": "$(f2802x_bitfield_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2802x_bitfield_example_set.location)",
+		"description": "$(f2802x_bitfield_example_set.description)"
+	}
+]

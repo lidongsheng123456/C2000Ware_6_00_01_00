@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f280013x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f280013x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f280013x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f280013x/common/targetConfigs/TMS320F2800137.ccxml -> targetConfigs/TMS320F2800137.ccxml",
+            "+../linker_cmd/280013x_freertos_ram_lnk.cmd -> 280013x_freertos_ram_lnk.cmd",
+            "+../linker_cmd/280013x_freertos_flash_lnk.cmd -> 280013x_freertos_flash_lnk.cmd",
+            "+../../../../../driverlib/f280013x/driverlib -> device/driverlib",
+            "+../../../../../device_support/f280013x/common/source/f280013x_codestartbranch.asm -> device/f280013x_codestartbranch.asm",
+            "+../../../../../driverlib/f280013x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../freertos_ex2_rov_syscfg.c -> freertos_ex2_rov_syscfg.c",
+            "+../freertos_ex2_rov_syscfg.syscfg -> freertos_ex2_rov_syscfg.syscfg"
+        ]
+    }
+]

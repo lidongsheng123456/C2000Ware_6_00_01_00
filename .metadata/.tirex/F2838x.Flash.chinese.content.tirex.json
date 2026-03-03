@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F2838x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/flash_api/f2838x/docs/F2838x_Flash_API_Reference_Guide.html",
+		"description": ""
+	}
+]

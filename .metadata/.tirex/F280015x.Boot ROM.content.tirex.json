@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(bootrom_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Boot ROM","Explore Directory"],
+		"name": "f280015x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F280015x"],
+		"location": "$(libraries_path)/boot_rom/f280015x",
+		"description": ""
+	}
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../pdi_test_app.c -> pdi_test_app.c",
+            "+../../../source/ethercat_slave_cm_hal.c -> ethercat_slave_cm_hal.c",
+            "+../../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> TMS320F28388D.ccxml",
+            "+../../../../../../../device_support/f2838x/common/cmd/2838x_RAM_lnk_cm.cmd -> 2838x_RAM_lnk_cm.cmd",
+            "+../../../../../../../device_support/f2838x/common/cmd/2838x_FLASH_lnk_cm.cmd -> 2838x_FLASH_lnk_cm.cmd",
+            "+../../../../../../../device_support/f2838x/common/source/startup_cm.c -> startup_cm.c",
+            "+../../../../../../../device_support/f2838x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../../device_support/f2838x/common/include/cm.h -> device/cm.h",
+            "+../../../../../../../device_support/f2838x/common/source/cm.c -> device/cm.c",
+            "+../../../../../../../driverlib/f2838x/driverlib_cm/ccs/Debug/driverlib_cm.lib -> driverlib_cm.lib",
+            "+../../../../../../../driverlib/f2838x/driverlib_cm -> device/driverlib_cm"
+        ]
+    }
+]

@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(fastintdiv_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","FastIntDiv","浏览目录","cmd"],
+		"name": "28002x_RAM_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/cmd/28002x_RAM_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fastintdiv_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","FastIntDiv","浏览目录","examples"],
+		"name": "f28002x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/examples/f28002x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fastintdiv_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","FastIntDiv","示例"],
+		"name": "F28002x FastINTDIV 库 示例 CCS 项目 ",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/examples/f28002x/CCS/fastintdiv_example.projectspec",
+		"description": ""
+	}
+]

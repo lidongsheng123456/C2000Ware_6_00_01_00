@@ -1,0 +1,60 @@
+[
+	{
+		"categories": [ ["$(vcu_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU"],
+		"name": "VCU0 CRC 表格库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/ccs/c28x_vcu0_crctables_lib/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU"],
+		"name": "VCU0 库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/ccs/c28x_vcu0_lib/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU"],
+		"name": "VCU2 库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/ccs/c28x_vcu2_lib/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","文档"],
+		"name": "VCU 库用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/docs/C28X_VCU_LIB_UG.pdf",
+		"description": ""
+	}
+]

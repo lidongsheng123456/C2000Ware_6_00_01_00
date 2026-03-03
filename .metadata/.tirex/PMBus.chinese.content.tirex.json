@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(pmbus_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x", "F28002", "F28003x", "F28004x", "F280015x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus"],
+		"name": "库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x", "F28002", "F28003x", "F28004x", "F280015x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/pmbus_stack_project/pmbus_stack_project.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","文档"],
+		"name": "PMBus 用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x", "F28002", "F28003x", "F28004x", "F280015x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/docs/PMBUS_COMMS_STACK_UG.pdf",
+		"description": ""
+	}
+]

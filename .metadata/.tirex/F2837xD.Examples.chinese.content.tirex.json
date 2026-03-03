@@ -1,0 +1,14 @@
+[
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "aci_motor_benchmark_f2837x",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/benchmark/aci_motor_benchmark/f2837x/ccs/aci_motor_benchmark_f2837x.projectspec",
+		"description": ""
+	}
+]

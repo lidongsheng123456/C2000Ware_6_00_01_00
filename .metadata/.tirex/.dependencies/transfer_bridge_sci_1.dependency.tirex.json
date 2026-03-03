@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../transfer_bridge_sci.c -> transfer_bridge_sci.c",
+            "+../transfer_bridge_sci.syscfg -> transfer_bridge_sci.syscfg"
+        ]
+    }
+]

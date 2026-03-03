@@ -1,0 +1,415 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Software Diagnostic Library &mdash; F28004x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28004x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="next" title="CAN Message RAM API Functions" href="stl_can_ram.html"/>
+        <link rel="prev" title="Introduction" href="../intro.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28004x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Software Diagnostic Library</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#overview-of-the-library">Overview of the Library</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#error-reporting">Error Reporting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#library-files">Library Files</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#using-the-library">Using the Library</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#library-build-options">Library Build Options</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#rebuilding-the-library">Rebuilding the Library</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#library-modules">Library Modules</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="stl_can_ram.html">CAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_cpu_reg.html">CPU Registers Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_march.html">March13N Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_hr.html">Oscillator HRPWM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_pie_ram.html">PIE RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_util.html">Utilities API Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28004x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+      <li>Software Diagnostic Library</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="software-diagnostic-library">
+<span id="library"></span><h1>Software Diagnostic Library<a class="headerlink" href="#software-diagnostic-library" title="Permalink to this headline">¶</a></h1>
+<p>Current and future C2000™ microcontrollers are designed with integrated
+features that can be used in safety-critical systems. Manufacturers
+of end equipment must take steps to ensure safe and reliable operation of their
+systems in order to meet the relevant standards.</p>
+<p>Hardware features such as write-protected registers and supervisory circuits
+have all been integrated in C2000 MCUs. These features, leveraged to the
+diagnostic test and safety mechanism requirements of the targeted safety
+standard, make compliance in the electronic segment of the tests more easily
+achievable.</p>
+<p>The C2000™ Software Diagnostic Library is a collection of optimized
+independent test functions for C2000 MCUs. The library includes C-callable
+optimized test functions that return the status of the test performed.
+In case of a failure returned signifying a detected fault, it is up
+to the user application to determine the appropriate action to take.</p>
+<p>The SDL consists of individual functions that are called and managed by the
+user’s application software. Each function is designed with a specific task to
+verify functionality of a device component using a specific safety mechanism
+consistent with safety standards with minimal impact on the real-time control
+performance of the target MCU. STL functions are provided to support POST,
+PEST, or both.</p>
+<p>In addition to the library modules, the SDL also contains examples to
+demonstrate the use of the library and the configuration of hardware diagnostic
+features.</p>
+<div class="section" id="overview-of-the-library">
+<h2>Overview of the Library<a class="headerlink" href="#overview-of-the-library" title="Permalink to this headline">¶</a></h2>
+<p>The following subsections briefly list and describe the error reporting
+mechanisms, contents, and coverage of the diagnostic library.
+The library is delivered with several example CCS projects. The
+<em>test_application</em> demonstrates the use of all the library modules. See
+the Self-Test Application section of this document for more details on the
+example.</p>
+<div class="figure align-center" id="id1">
+<a class="reference internal image-reference" href="../_images/directory.jpg"><img alt="../_images/directory.jpg" src="../_images/directory.jpg" style="width: 211.0px; height: 240.0px;" /></a>
+<p class="caption"><span class="caption-number">Fig. 1 </span><span class="caption-text">Directory Structure</span><a class="headerlink" href="#id1" title="Permalink to this image">¶</a></p>
+</div>
+<div class="section" id="error-reporting">
+<h3>Error Reporting<a class="headerlink" href="#error-reporting" title="Permalink to this headline">¶</a></h3>
+<p>All the API functions in the diagnostic library return the status of the test.
+If the test fails, the functions set a unique error code to a 32-bit global
+variable, <strong>STL_Util_globalErrorFlags</strong>. All codes are defined in stl_util.h and
+start with <strong>STL_UTIL_</strong> followed by a representation of the test. For example,
+<strong>STL_UTIL_OSC_TIMER2</strong> represents the error code the oscillator frequency test.</p>
+</div>
+<div class="section" id="library-files">
+<h3>Library Files<a class="headerlink" href="#library-files" title="Permalink to this headline">¶</a></h3>
+<p>The diagnostic library consists of the following files. All source files with a
+.c and .asm extension have an associated header file that contains function
+prototypes and data structures. For example for stl_osc_ct.c there is an
+associated stl_osc_ct.h file that declares the function prototypes, data
+types, and #defines.</p>
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 75%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>File Name</p></th>
+<th class="head"><p>Source Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>stl_can_ram.c</p></td>
+<td><p>CAN Message RAM March and parity logic test</p></td>
+</tr>
+<tr class="row-odd"><td><p>stl_cpu_reg.asm</p></td>
+<td><p>C-callable assembly test of CPU, FPU, VCRC registers</p></td>
+</tr>
+<tr class="row-even"><td><p>stl_crc.c</p></td>
+<td><p>CRC code for E2E communications and memory tests</p></td>
+</tr>
+<tr class="row-odd"><td><p>stl_crc_s.asm</p></td>
+<td><p>C-callable assembly CRC code</p></td>
+</tr>
+<tr class="row-even"><td><p>stl_march.c</p></td>
+<td><p>March test</p></td>
+</tr>
+<tr class="row-odd"><td><p>stl_march_s.asm</p></td>
+<td><p>C-callable assembly for March test</p></td>
+</tr>
+<tr class="row-even"><td><p>stl_osc_ct.c</p></td>
+<td><p>Internal OSC Frequency test</p></td>
+</tr>
+<tr class="row-odd"><td><p>stl_osc_hr.c</p></td>
+<td><p>High Resolution OSC (HRPWM) Frequency test</p></td>
+</tr>
+<tr class="row-even"><td><p>stl_pie_ram.c</p></td>
+<td><p>PIE RAM Redundancy test</p></td>
+</tr>
+<tr class="row-odd"><td><p>stl_util.c</p></td>
+<td><p>Utility functions, primarily for managing error flags</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="section" id="using-the-library">
+<h2>Using the Library<a class="headerlink" href="#using-the-library" title="Permalink to this headline">¶</a></h2>
+<p>This section describes all the necessary steps that are required to rebuild and
+use the library in an application.</p>
+<div class="section" id="library-build-options">
+<h3>Library Build Options<a class="headerlink" href="#library-build-options" title="Permalink to this headline">¶</a></h3>
+<p>The current version of the library was built with CCSv12 using C28x Codegen
+Tools 22.6.2.LTS with the following options:</p>
+<ul class="simple">
+<li><p>-v28</p></li>
+<li><p>-ml</p></li>
+<li><p>-mt</p></li>
+<li><p>–vcu_support=vcu0</p></li>
+<li><p>–float_support=fpu32</p></li>
+<li><p>–tmu_support=tmu0</p></li>
+</ul>
+</div>
+<div class="section" id="rebuilding-the-library">
+<h3>Rebuilding the Library<a class="headerlink" href="#rebuilding-the-library" title="Permalink to this headline">¶</a></h3>
+<p>The diagnostic safety library ships with the original CCS projectspec file that
+was used to build the library. This project can be used as a template to modify
+and rebuild the library.</p>
+<ol class="arabic simple">
+<li><p>Create a new workspace.</p></li>
+<li><p>Import the projectspec file found in the <em>ccs</em> folder</p></li>
+<li><p>Make the required changes.</p></li>
+<li><p>Right click project and select Build Configurations -&gt; Clean All and when
+that completes Build Configurations -&gt; Build All.</p></li>
+<li><p>The new library will be placed in the <em>lib</em> folder.</p></li>
+</ol>
+</div>
+</div>
+<div class="section" id="library-modules">
+<h2>Library Modules<a class="headerlink" href="#library-modules" title="Permalink to this headline">¶</a></h2>
+<p>This section provides an API reference guide for the SDL modules.</p>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="stl_can_ram.html">CAN Message RAM API Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stl_cpu_reg.html">CPU Registers Test API Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stl_march.html">March13N Test API Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stl_osc_hr.html">Oscillator HRPWM API Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stl_pie_ram.html">PIE RAM API Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="stl_util.html">Utilities API Functions</a></li>
+</ul>
+</div>
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../intro.html" class="btn btn-neutral float-left" title="Introduction" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="stl_can_ram.html" class="btn btn-neutral float-right" title="CAN Message RAM API Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

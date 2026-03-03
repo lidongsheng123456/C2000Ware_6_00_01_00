@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(clamath_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","CLAMath","Explore Directory","cmd"],
+		"name": "f28004x_cla_c_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/math/CLAmath/c28/cmd/f28004x_cla_c_lnk.cmd",
+		"description": ""
+	}
+]

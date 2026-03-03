@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(dcl_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","控制","DCL"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/control/DCL/c28/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","控制","DCL","文档"],
+		"name": "数字控制器库用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/control/DCL/c28/docs/DCL User's Guide.pdf",
+		"description": ""
+	}
+]

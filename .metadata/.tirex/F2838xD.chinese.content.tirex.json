@@ -1,0 +1,3144 @@
+[
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_driverlib_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["驱动程序库"],
+		"name": "f2838x_driverlib",
+		"resourceType": "project.ccs",
+		"resourceClass": ["other"],
+		"location": "$(driverlib_path)/f2838x/driverlib/ccs/driverlib.projectspec",
+		"description": "F2838xx的Driverlib CCS项目文件"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_driverlib_cm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["驱动程序库","CM"],
+		"name": "f2838x_driverlib_cm",
+		"resourceType": "project.ccs",
+		"resourceClass": ["other"],
+		"location": "$(driverlib_path)/f2838x/driverlib_cm/ccs/driverlib_cm.projectspec",
+		"description": "F2838x的Driverlib CM CCS项目文件"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_adc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","adc"],
+		"name": "$(f2838x_c28x_driverlib_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_adc.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_adc.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_bgcrc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","bgcrc"],
+		"name": "$(f2838x_c28x_driverlib_example_set_bgcrc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_bgcrc.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_bgcrc.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_bgcrc.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_boot_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","boot"],
+		"name": "$(f2838x_c28x_driverlib_example_set_boot.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_boot.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_boot.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_boot.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_can_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","can"],
+		"name": "$(f2838x_c28x_driverlib_example_set_can.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_can.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_can.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_can.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_cla_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","cla"],
+		"name": "$(f2838x_c28x_driverlib_example_set_cla.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_cla.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_cla.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_cla.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_clb_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","clb"],
+		"name": "$(f2838x_c28x_driverlib_example_set_clb.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_clb.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_clb.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_clb.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_cm_common_config_c28x_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","cm_common_config_c28x"],
+		"name": "$(f2838x_c28x_driverlib_example_set_cm_common_config_c28x.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_cm_common_config_c28x.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_cm_common_config_c28x.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_cm_common_config_c28x.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_cmpss_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","cmpss"],
+		"name": "$(f2838x_c28x_driverlib_example_set_cmpss.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_cmpss.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_cmpss.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_cmpss.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dac_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dac"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dac.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dac.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dac.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dac.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dcc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dcc"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dcc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dcc.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dcc.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dcc.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dcsm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dcsm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dcsm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dcsm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dcsm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dcsm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dma"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dma.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dma.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dma.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dsp_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dsp"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dsp.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dsp.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dsp.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dsp.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_ecap_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","ecap"],
+		"name": "$(f2838x_c28x_driverlib_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_ecap.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_ecap.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_emif_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","emif"],
+		"name": "$(f2838x_c28x_driverlib_example_set_emif.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_emif.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_emif.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_emif.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_epwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","epwm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_epwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_epwm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_epwm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_epwm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_eqep_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","eqep"],
+		"name": "$(f2838x_c28x_driverlib_example_set_eqep.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_eqep.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_eqep.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_eqep.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_erad_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","erad"],
+		"name": "$(f2838x_c28x_driverlib_example_set_erad.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_erad.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_erad.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_erad.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_flash_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","flash"],
+		"name": "$(f2838x_c28x_driverlib_example_set_flash.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_flash.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_flash.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_flash.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_fsi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","fsi"],
+		"name": "$(f2838x_c28x_driverlib_example_set_fsi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_fsi.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_fsi.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_fsi.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_gpio_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","gpio"],
+		"name": "$(f2838x_c28x_driverlib_example_set_gpio.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_gpio.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_gpio.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_gpio.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_hrcap_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","hrcap"],
+		"name": "$(f2838x_c28x_driverlib_example_set_hrcap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_hrcap.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_hrcap.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_hrcap.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_hrpwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","hrpwm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_hrpwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_hrpwm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_hrpwm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_hrpwm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_i2c_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","i2c"],
+		"name": "$(f2838x_c28x_driverlib_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_i2c.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_i2c.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_interrupt_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","interrupt"],
+		"name": "$(f2838x_c28x_driverlib_example_set_interrupt.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_interrupt.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_interrupt.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_interrupt.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","led"],
+		"name": "$(f2838x_c28x_driverlib_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_led.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_led.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_lpm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","lpm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_lpm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_lpm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_lpm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_lpm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_mcan_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","mcan"],
+		"name": "$(f2838x_c28x_driverlib_example_set_mcan.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_mcan.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_mcan.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_mcan.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_mcbsp_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","mcbsp"],
+		"name": "$(f2838x_c28x_driverlib_example_set_mcbsp.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_mcbsp.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_mcbsp.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_mcbsp.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_memcfg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","memcfg"],
+		"name": "$(f2838x_c28x_driverlib_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_memcfg.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_memcfg.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_pinmux_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","pinmux"],
+		"name": "$(f2838x_c28x_driverlib_example_set_pinmux.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_pinmux.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_pinmux.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_pinmux.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_sci_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","sci"],
+		"name": "$(f2838x_c28x_driverlib_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_sci.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_sci.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_sdfm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","sdfm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_sdfm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_sdfm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_sdfm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_sdfm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_sdspi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","sdspi"],
+		"name": "$(f2838x_c28x_driverlib_example_set_sdspi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_sdspi.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_sdspi.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_sdspi.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_spi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","spi"],
+		"name": "$(f2838x_c28x_driverlib_example_set_spi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_spi.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_spi.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_spi.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_sysctl_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","sysctl"],
+		"name": "$(f2838x_c28x_driverlib_example_set_sysctl.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_sysctl.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_sysctl.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_sysctl.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_transfer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","transfer"],
+		"name": "$(f2838x_c28x_driverlib_example_set_transfer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_transfer.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_transfer.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_transfer.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_timer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","timer"],
+		"name": "$(f2838x_c28x_driverlib_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_timer.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_timer.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_universal_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","universal"],
+		"name": "$(f2838x_c28x_driverlib_example_set_universal.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_universal.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_universal.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_universal.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_usb_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","usb"],
+		"name": "$(f2838x_c28x_driverlib_example_set_usb.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_usb.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_usb.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_usb.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_watchdog_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","watchdog"],
+		"name": "$(f2838x_c28x_driverlib_example_set_watchdog.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_watchdog.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_watchdog.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_watchdog.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_dcsm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","dcsm"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_dcsm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_dcsm.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_dcsm.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_dcsm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","empty_projects"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_empty_projects.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_ethernet_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","ethernet"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_ethernet.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_ethernet.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_ethernet.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_ethernet.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_flash_kernel_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","flash_kernel"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_flash_kernel.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_flash_kernel.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_flash_kernel.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_flash_kernel.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_ipc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","ipc"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_ipc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_ipc.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_ipc.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_ipc.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","led"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_led.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_led.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_cla_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","cla"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_cla.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_cla.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_cla.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_cla.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_dcsm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","dcsm"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_dcsm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_dcsm.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_dcsm.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_dcsm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_dma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","dma"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_dma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_dma.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_dma.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_dma.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_emif_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","emif"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_emif.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_emif.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_emif.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_emif.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","empty_projects"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_empty_projects.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_flash_kernel_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","flash_kernel"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_flash_kernel.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_flash_kernel.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_flash_kernel.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_flash_kernel.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_fsi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","fsi"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_fsi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_fsi.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_fsi.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_fsi.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_ipc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","ipc"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_ipc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_ipc.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_ipc.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_ipc.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","led"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_led.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_led.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_memcfg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","memcfg"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_memcfg.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_memcfg.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_nmi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","nmi"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_nmi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_nmi.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_nmi.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_nmi.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_sci_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","sci"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_sci.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_sci.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_aes_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","aes"],
+		"name": "$(f2838x_cm_driverlib_example_set_aes.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_aes.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_aes.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_aes.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_can_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","can"],
+		"name": "$(f2838x_cm_driverlib_example_set_can.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_can.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_can.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_can.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_cmmpu_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","cmmpu"],
+		"name": "$(f2838x_cm_driverlib_example_set_cmmpu.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_cmmpu.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_cmmpu.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_cmmpu.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","empty_projects"],
+		"name": "$(f2838x_cm_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_empty_projects.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_ethernet_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","ethernet"],
+		"name": "$(f2838x_cm_driverlib_example_set_ethernet.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_ethernet.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_ethernet.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_ethernet.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_flash_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","flash"],
+		"name": "$(f2838x_cm_driverlib_example_set_flash.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_flash.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_flash.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_flash.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_gcrc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","gcrc"],
+		"name": "$(f2838x_cm_driverlib_example_set_gcrc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_gcrc.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_gcrc.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_gcrc.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_i2c_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","i2c"],
+		"name": "$(f2838x_cm_driverlib_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_i2c.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_i2c.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_mcan_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","mcan"],
+		"name": "$(f2838x_cm_driverlib_example_set_mcan.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_mcan.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_mcan.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_mcan.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_memcfg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","memcfg"],
+		"name": "$(f2838x_cm_driverlib_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_memcfg.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_memcfg.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_mpu_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","mpu"],
+		"name": "$(f2838x_cm_driverlib_example_set_mpu.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_mpu.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_mpu.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_mpu.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_ssi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","ssi"],
+		"name": "$(f2838x_cm_driverlib_example_set_ssi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_ssi.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_ssi.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_ssi.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_systick_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","systick"],
+		"name": "$(f2838x_cm_driverlib_example_set_systick.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_systick.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_systick.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_systick.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_timer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","timer"],
+		"name": "$(f2838x_cm_driverlib_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_timer.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_timer.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_uart_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","uart"],
+		"name": "$(f2838x_cm_driverlib_example_set_uart.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_uart.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_uart.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_uart.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_udma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","udma"],
+		"name": "$(f2838x_cm_driverlib_example_set_udma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_udma.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_udma.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_udma.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_usb_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","usb"],
+		"name": "$(f2838x_cm_driverlib_example_set_usb.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_usb.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_usb.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_usb.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_watchdog_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","watchdog"],
+		"name": "$(f2838x_cm_driverlib_example_set_watchdog.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_watchdog.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_watchdog.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_watchdog.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_adc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","adc"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_adc.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_adc.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_cla_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","cla"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_cla.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_cla.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_cla.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_cla.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_dac_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","dac"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_dac.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_dac.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_dac.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_dac.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_dma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","dma"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_dma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_dma.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_dma.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_dma.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_ecap_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","ecap"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_ecap.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_ecap.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_emif_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","emif"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_emif.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_emif.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_emif.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_emif.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","empty_projects"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_empty_projects.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_empty_projects.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_epwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","epwm"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_epwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_epwm.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_epwm.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_epwm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_gpio_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","gpio"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_gpio.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_gpio.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_gpio.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_gpio.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_hrpwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","hrpwm"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_hrpwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_hrpwm.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_hrpwm.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_hrpwm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_i2c_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","i2c"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_i2c.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_i2c.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_interrupt_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","interrupt"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_interrupt.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_interrupt.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_interrupt.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_interrupt.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","led"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_led.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_led.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_sci_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","sci"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_sci.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_sci.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_sdfm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","sdfm"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_sdfm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_sdfm.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_sdfm.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_sdfm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_spi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","spi"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_spi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_spi.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_spi.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_spi.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_timer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","timer"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_timer.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_timer.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_dual_bitfield_examples_category_adc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","双通道","adc"],
+		"name": "$(f2838x_bitfield_dual_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_dual_example_set_adc.location)",
+		"description": "$(f2838x_bitfield_dual_example_set_adc.description)",
+		"devtools": "$(f2838x_bitfield_dual_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_dual_bitfield_examples_category_dma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","双通道","dma"],
+		"name": "$(f2838x_bitfield_dual_example_set_dma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_dual_example_set_dma.location)",
+		"description": "$(f2838x_bitfield_dual_example_set_dma.description)",
+		"devtools": "$(f2838x_bitfield_dual_example_set_dma.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_dual_bitfield_examples_category_memcfg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","双通道","memcfg"],
+		"name": "$(f2838x_bitfield_dual_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_dual_example_set_memcfg.location)",
+		"description": "$(f2838x_bitfield_dual_example_set_memcfg.description)",
+		"devtools": "$(f2838x_bitfield_dual_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_dual_bitfield_examples_category_sdfm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","双通道","sdfm"],
+		"name": "$(f2838x_bitfield_dual_example_set_sdfm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_dual_example_set_sdfm.location)",
+		"description": "$(f2838x_bitfield_dual_example_set_sdfm.description)",
+		"devtools": "$(f2838x_bitfield_dual_example_set_sdfm.boards)"
+
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib 空 CPU1 示例 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(driverlib_path)/f2838x/examples/c28x/empty_projects/CCS/empty_driverlib_project.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib 空双通道示例 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(driverlib_path)/f2838x/examples/c28x_dual/empty_projects/CCS/empty_c28x_dual_driverlib_project.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib 空 C28x-CM CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(driverlib_path)/f2838x/examples/c28x_cm/empty_projects/CCS/empty_c28x_cm_driverlib_project.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib 空 CM CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(driverlib_path)/f2838x/examples/cm/empty_projects/CCS/empty_driverlib_project_cm.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib + 位域空示例 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(device_support_path)/f2838x/examples/cpu1/empty_projects/CCS/empty_bitfield_driverlib.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "位域空示例 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(device_support_path)/f2838x/examples/cpu1/empty_projects/CCS/empty_bitfield.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_training_set_advance_topics_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","进步_话题"],
+		"name": "$(f2838x_training_example_set_advance_topics.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_advance_topics.location)",
+		"description": "$(f2838x_training_example_set_advance_topics.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_training_set_analog_subsystems_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","模拟_子系统"],
+		"name": "$(f2838x_training_example_set_analog_subsystems.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_analog_subsystems.location)",
+		"description": "$(f2838x_training_example_set_analog_subsystems.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_training_set_communication_peripherals_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","沟通_外围设备"],
+		"name": "$(f2838x_training_example_set_communication_peripherals.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_communication_peripherals.location)",
+		"description": "$(f2838x_training_example_set_communication_peripherals.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_training_set_control_peripherals_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","控制_外围设备"],
+		"name": "$(f2838x_training_example_set_control_peripherals.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_control_peripherals.location)",
+		"description": "$(f2838x_training_example_set_control_peripherals.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_training_set_empty_cla_lab_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","空的_cla_实验室"],
+		"name": "$(f2838x_training_example_set_empty_cla_lab.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_empty_cla_lab.location)",
+		"description": "$(f2838x_training_example_set_empty_cla_lab.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_training_set_empty_ipc_lab_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["Training","device","F2838x","空的_ipc_实验室"],
+		"name": "$(f2838x_training_example_set_empty_ipc_lab.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_empty_ipc_lab.location)",
+		"description": "$(f2838x_training_example_set_empty_ipc_lab.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_training_set_empty_lab_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","空的_实验室"],
+		"name": "$(f2838x_training_example_set_empty_lab.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_empty_lab.location)",
+		"description": "$(f2838x_training_example_set_empty_lab.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_training_set_getting_started_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","得到_开始"],
+		"name": "$(f2838x_training_example_set_getting_started.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_getting_started.location)",
+		"description": "$(f2838x_training_example_set_getting_started.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_training_set_system_design_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","系统_设计"],
+		"name": "$(f2838x_training_example_set_system_design.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_system_design.location)",
+		"description": "$(f2838x_training_example_set_system_design.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_c28x_freertos_demos_set_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["核心","自由人","演示","C2000_F2838x_C28x_CCS"],
+		"name": "$(C2000_F2838x_C28x_CCS.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(C2000_F2838x_C28x_CCS.location)",
+		"description": "$(C2000_F2838x_C28x_CCS.description)"
+	},
+	{
+		"devices": [ "F28384D","F28386D" ],
+		"categories": [ ["$(f2838x_cm_freertos_demos_set_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["核心","自由人","演示","C2000_F2838x_CM_CCS"],
+		"name": "$(C2000_F2838x_CM_CCS.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(C2000_F2838x_CM_CCS.location)",
+		"description": "$(C2000_F2838x_CM_CCS.description)"
+	}
+,	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_driverlib_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["驱动程序库"],
+		"name": "f2838x_driverlib",
+		"resourceType": "project.ccs",
+		"resourceClass": ["other"],
+		"location": "$(driverlib_path)/f2838x/driverlib/ccs/driverlib.projectspec",
+		"description": "F2838xx的Driverlib CCS项目文件"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_driverlib_cm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["驱动程序库","CM"],
+		"name": "f2838x_driverlib_cm",
+		"resourceType": "project.ccs",
+		"resourceClass": ["other"],
+		"location": "$(driverlib_path)/f2838x/driverlib_cm/ccs/driverlib_cm.projectspec",
+		"description": "F2838x的Driverlib CM CCS项目文件"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_adc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","adc"],
+		"name": "$(f2838x_c28x_driverlib_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_adc.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_adc.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_bgcrc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","bgcrc"],
+		"name": "$(f2838x_c28x_driverlib_example_set_bgcrc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_bgcrc.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_bgcrc.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_bgcrc.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_boot_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","boot"],
+		"name": "$(f2838x_c28x_driverlib_example_set_boot.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_boot.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_boot.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_boot.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_can_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","can"],
+		"name": "$(f2838x_c28x_driverlib_example_set_can.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_can.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_can.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_can.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_cla_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","cla"],
+		"name": "$(f2838x_c28x_driverlib_example_set_cla.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_cla.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_cla.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_cla.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_clb_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","clb"],
+		"name": "$(f2838x_c28x_driverlib_example_set_clb.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_clb.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_clb.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_clb.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_cm_common_config_c28x_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","cm_common_config_c28x"],
+		"name": "$(f2838x_c28x_driverlib_example_set_cm_common_config_c28x.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_cm_common_config_c28x.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_cm_common_config_c28x.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_cm_common_config_c28x.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_cmpss_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","cmpss"],
+		"name": "$(f2838x_c28x_driverlib_example_set_cmpss.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_cmpss.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_cmpss.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_cmpss.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dac_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dac"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dac.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dac.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dac.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dac.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dcc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dcc"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dcc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dcc.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dcc.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dcc.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dcsm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dcsm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dcsm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dcsm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dcsm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dcsm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dma"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dma.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dma.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dma.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_dsp_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","dsp"],
+		"name": "$(f2838x_c28x_driverlib_example_set_dsp.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_dsp.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_dsp.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_dsp.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_ecap_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","ecap"],
+		"name": "$(f2838x_c28x_driverlib_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_ecap.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_ecap.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_emif_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","emif"],
+		"name": "$(f2838x_c28x_driverlib_example_set_emif.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_emif.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_emif.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_emif.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","empty_projects"],
+		"name": "$(f2838x_c28x_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_empty_projects.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_epwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","epwm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_epwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_epwm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_epwm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_epwm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_eqep_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","eqep"],
+		"name": "$(f2838x_c28x_driverlib_example_set_eqep.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_eqep.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_eqep.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_eqep.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_erad_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","erad"],
+		"name": "$(f2838x_c28x_driverlib_example_set_erad.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_erad.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_erad.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_erad.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_flash_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","flash"],
+		"name": "$(f2838x_c28x_driverlib_example_set_flash.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_flash.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_flash.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_flash.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_fsi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","fsi"],
+		"name": "$(f2838x_c28x_driverlib_example_set_fsi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_fsi.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_fsi.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_fsi.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_gpio_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","gpio"],
+		"name": "$(f2838x_c28x_driverlib_example_set_gpio.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_gpio.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_gpio.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_gpio.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_hrcap_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","hrcap"],
+		"name": "$(f2838x_c28x_driverlib_example_set_hrcap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_hrcap.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_hrcap.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_hrcap.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_hrpwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","hrpwm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_hrpwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_hrpwm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_hrpwm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_hrpwm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_i2c_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","i2c"],
+		"name": "$(f2838x_c28x_driverlib_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_i2c.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_i2c.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_interrupt_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","interrupt"],
+		"name": "$(f2838x_c28x_driverlib_example_set_interrupt.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_interrupt.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_interrupt.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_interrupt.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","led"],
+		"name": "$(f2838x_c28x_driverlib_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_led.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_led.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_lpm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","lpm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_lpm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_lpm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_lpm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_lpm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_mcan_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","mcan"],
+		"name": "$(f2838x_c28x_driverlib_example_set_mcan.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_mcan.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_mcan.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_mcan.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_mcbsp_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","mcbsp"],
+		"name": "$(f2838x_c28x_driverlib_example_set_mcbsp.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_mcbsp.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_mcbsp.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_mcbsp.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_memcfg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","memcfg"],
+		"name": "$(f2838x_c28x_driverlib_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_memcfg.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_memcfg.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_pinmux_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","pinmux"],
+		"name": "$(f2838x_c28x_driverlib_example_set_pinmux.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_pinmux.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_pinmux.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_pinmux.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_sci_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","sci"],
+		"name": "$(f2838x_c28x_driverlib_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_sci.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_sci.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_sdfm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","sdfm"],
+		"name": "$(f2838x_c28x_driverlib_example_set_sdfm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_sdfm.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_sdfm.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_sdfm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_sdspi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","sdspi"],
+		"name": "$(f2838x_c28x_driverlib_example_set_sdspi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_sdspi.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_sdspi.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_sdspi.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_spi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","spi"],
+		"name": "$(f2838x_c28x_driverlib_example_set_spi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_spi.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_spi.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_spi.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_sysctl_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","sysctl"],
+		"name": "$(f2838x_c28x_driverlib_example_set_sysctl.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_sysctl.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_sysctl.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_sysctl.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_transfer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","transfer"],
+		"name": "$(f2838x_c28x_driverlib_example_set_transfer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_transfer.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_transfer.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_transfer.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_timer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","timer"],
+		"name": "$(f2838x_c28x_driverlib_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_timer.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_timer.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_usb_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","usb"],
+		"name": "$(f2838x_c28x_driverlib_example_set_usb.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_usb.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_usb.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_usb.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_driverlib_examples_category_watchdog_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x","watchdog"],
+		"name": "$(f2838x_c28x_driverlib_example_set_watchdog.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_driverlib_example_set_watchdog.location)",
+		"description": "$(f2838x_c28x_driverlib_example_set_watchdog.description)",
+		"devtools": "$(f2838x_c28x_driverlib_example_set_watchdog.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_dcsm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","dcsm"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_dcsm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_dcsm.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_dcsm.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_dcsm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","empty_projects"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_empty_projects.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_ethernet_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","ethernet"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_ethernet.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_ethernet.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_ethernet.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_ethernet.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_flash_kernel_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","flash_kernel"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_flash_kernel.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_flash_kernel.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_flash_kernel.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_flash_kernel.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_ipc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","ipc"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_ipc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_ipc.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_ipc.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_ipc.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_cm_driverlib_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_cm","led"],
+		"name": "$(f2838x_c28x_cm_driverlib_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_cm_driverlib_example_set_led.location)",
+		"description": "$(f2838x_c28x_cm_driverlib_example_set_led.description)",
+		"devtools": "$(f2838x_c28x_cm_driverlib_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_cla_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","cla"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_cla.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_cla.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_cla.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_cla.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_dcsm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","dcsm"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_dcsm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_dcsm.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_dcsm.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_dcsm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_dma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","dma"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_dma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_dma.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_dma.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_dma.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_flash_kernel_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","flash_kernel"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_flash_kernel.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_flash_kernel.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_flash_kernel.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_flash_kernel.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","empty_projects"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_empty_projects.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_ipc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","ipc"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_ipc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_ipc.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_ipc.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_ipc.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","led"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_led.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_led.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_fsi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","fsi"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_fsi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_fsi.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_fsi.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_fsi.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_memcfg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","memcfg"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_memcfg.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_memcfg.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_nmi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","nmi"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_nmi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_nmi.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_nmi.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_nmi.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_c28x_dual_driverlib_examples_category_emif_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","c28x_dual","emif"],
+		"name": "$(f2838x_c28x_dual_driverlib_example_set_emif.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_c28x_dual_driverlib_example_set_emif.location)",
+		"description": "$(f2838x_c28x_dual_driverlib_example_set_emif.description)",
+		"devtools": "$(f2838x_c28x_dual_driverlib_example_set_emif.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_aes_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","aes"],
+		"name": "$(f2838x_cm_driverlib_example_set_aes.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_aes.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_aes.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_aes.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_can_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","can"],
+		"name": "$(f2838x_cm_driverlib_example_set_can.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_can.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_can.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_can.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_cmmpu_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","cmmpu"],
+		"name": "$(f2838x_cm_driverlib_example_set_cmmpu.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_cmmpu.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_cmmpu.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_cmmpu.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","empty_projects"],
+		"name": "$(f2838x_cm_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_empty_projects.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_ethernet_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","ethernet"],
+		"name": "$(f2838x_cm_driverlib_example_set_ethernet.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_ethernet.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_ethernet.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_ethernet.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_flash_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","flash"],
+		"name": "$(f2838x_cm_driverlib_example_set_flash.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_flash.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_flash.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_flash.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_gcrc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","gcrc"],
+		"name": "$(f2838x_cm_driverlib_example_set_gcrc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_gcrc.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_gcrc.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_gcrc.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_i2c_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","i2c"],
+		"name": "$(f2838x_cm_driverlib_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_i2c.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_i2c.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_mcan_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","mcan"],
+		"name": "$(f2838x_cm_driverlib_example_set_mcan.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_mcan.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_mcan.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_mcan.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_memcfg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","memcfg"],
+		"name": "$(f2838x_cm_driverlib_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_memcfg.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_memcfg.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_mpu_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","mpu"],
+		"name": "$(f2838x_cm_driverlib_example_set_mpu.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_mpu.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_mpu.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_mpu.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_ssi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","ssi"],
+		"name": "$(f2838x_cm_driverlib_example_set_ssi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_ssi.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_ssi.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_ssi.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_systick_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","systick"],
+		"name": "$(f2838x_cm_driverlib_example_set_systick.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_systick.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_systick.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_systick.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_timer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","timer"],
+		"name": "$(f2838x_cm_driverlib_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_timer.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_timer.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_uart_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","uart"],
+		"name": "$(f2838x_cm_driverlib_example_set_uart.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_uart.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_uart.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_uart.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_udma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","udma"],
+		"name": "$(f2838x_cm_driverlib_example_set_udma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_udma.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_udma.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_udma.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_usb_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","usb"],
+		"name": "$(f2838x_cm_driverlib_example_set_usb.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_usb.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_usb.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_usb.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cm_driverlib_examples_category_watchdog_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cm","watchdog"],
+		"name": "$(f2838x_cm_driverlib_example_set_watchdog.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_cm_driverlib_example_set_watchdog.location)",
+		"description": "$(f2838x_cm_driverlib_example_set_watchdog.description)",
+		"devtools": "$(f2838x_cm_driverlib_example_set_watchdog.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_adc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","adc"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_adc.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_adc.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_cla_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","cla"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_cla.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_cla.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_cla.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_cla.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_dac_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","dac"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_dac.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_dac.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_dac.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_dac.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_dma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","dma"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_dma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_dma.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_dma.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_dma.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_ecap_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","ecap"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_ecap.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_ecap.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_emif_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","emif"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_emif.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_emif.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_emif.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_emif.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","empty_projects"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_empty_projects.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_empty_projects.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_epwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","epwm"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_epwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_epwm.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_epwm.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_epwm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_gpio_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","gpio"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_gpio.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_gpio.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_gpio.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_gpio.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_hrpwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","hrpwm"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_hrpwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_hrpwm.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_hrpwm.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_hrpwm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_i2c_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","i2c"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_i2c.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_i2c.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_interrupt_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","interrupt"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_interrupt.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_interrupt.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_interrupt.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_interrupt.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","led"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_led.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_led.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_sci_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","sci"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_sci.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_sci.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category_sdfm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","cpu1","sdfm"],
+		"name": "$(f2838x_bitfield_cpu1_example_set_sdfm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_cpu1_example_set_sdfm.location)",
+		"description": "$(f2838x_bitfield_cpu1_example_set_sdfm.description)",
+		"devtools": "$(f2838x_bitfield_cpu1_example_set_sdfm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_dual_bitfield_examples_category_adc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","双通道","adc"],
+		"name": "$(f2838x_bitfield_dual_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_dual_example_set_adc.location)",
+		"description": "$(f2838x_bitfield_dual_example_set_adc.description)",
+		"devtools": "$(f2838x_bitfield_dual_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_dual_bitfield_examples_category_dma_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","双通道","dma"],
+		"name": "$(f2838x_bitfield_dual_example_set_dma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_dual_example_set_dma.location)",
+		"description": "$(f2838x_bitfield_dual_example_set_dma.description)",
+		"devtools": "$(f2838x_bitfield_dual_example_set_dma.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_dual_bitfield_examples_category_memcfg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","双通道","memcfg"],
+		"name": "$(f2838x_bitfield_dual_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_dual_example_set_memcfg.location)",
+		"description": "$(f2838x_bitfield_dual_example_set_memcfg.description)",
+		"devtools": "$(f2838x_bitfield_dual_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_dual_bitfield_examples_category_sdfm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","双通道","sdfm"],
+		"name": "$(f2838x_bitfield_dual_example_set_sdfm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_bitfield_dual_example_set_sdfm.location)",
+		"description": "$(f2838x_bitfield_dual_example_set_sdfm.description)",
+		"devtools": "$(f2838x_bitfield_dual_example_set_sdfm.boards)"
+
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib 空 CPU1 示例 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(driverlib_path)/f2838x/examples/c28x/empty_projects/CCS/empty_driverlib_project.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib 空双通道示例 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(driverlib_path)/f2838x/examples/c28x_dual/empty_projects/CCS/empty_c28x_dual_driverlib_project.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib 空 C28x-CM CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(driverlib_path)/f2838x/examples/c28x_cm/empty_projects/CCS/empty_c28x_cm_driverlib_project.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib 空 CM CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(driverlib_path)/f2838x/examples/cm/empty_projects/CCS/empty_driverlib_project_cm.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "Driverlib + 位域空示例 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(device_support_path)/f2838x/examples/cpu1/empty_projects/CCS/empty_bitfield_driverlib.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(device_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例"],
+		"name": "位域空示例 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(device_support_path)/f2838x/examples/cpu1/empty_projects/CCS/empty_bitfield.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_training_set_advance_topics_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","进步_话题"],
+		"name": "$(f2838x_training_example_set_advance_topics.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_advance_topics.location)",
+		"description": "$(f2838x_training_example_set_advance_topics.description)"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_training_set_analog_subsystems_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","模拟_子系统"],
+		"name": "$(f2838x_training_example_set_analog_subsystems.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_analog_subsystems.location)",
+		"description": "$(f2838x_training_example_set_analog_subsystems.description)"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_training_set_communication_peripherals_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","沟通_外围设备"],
+		"name": "$(f2838x_training_example_set_communication_peripherals.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_communication_peripherals.location)",
+		"description": "$(f2838x_training_example_set_communication_peripherals.description)"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_training_set_control_peripherals_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","控制_外围设备"],
+		"name": "$(f2838x_training_example_set_control_peripherals.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_control_peripherals.location)",
+		"description": "$(f2838x_training_example_set_control_peripherals.description)"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_training_set_empty_cla_lab_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","空的_cla_实验室"],
+		"name": "$(f2838x_training_example_set_empty_cla_lab.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_empty_cla_lab.location)",
+		"description": "$(f2838x_training_example_set_empty_cla_lab.description)"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_training_set_empty_lab_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","空的_实验室"],
+		"name": "$(f2838x_training_example_set_empty_lab.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_empty_lab.location)",
+		"description": "$(f2838x_training_example_set_empty_lab.description)"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_training_set_getting_started_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","得到_开始"],
+		"name": "$(f2838x_training_example_set_getting_started.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_getting_started.location)",
+		"description": "$(f2838x_training_example_set_getting_started.description)"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_training_set_system_design_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F2838x 的 C2000 培训","系统_设计"],
+		"name": "$(f2838x_training_example_set_system_design.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2838x_training_example_set_system_design.location)",
+		"description": "$(f2838x_training_example_set_system_design.description)"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_c28x_freertos_demos_set_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["核心","自由人","演示","C2000_F2838x_C28x_CCS"],
+		"name": "$(C2000_F2838x_C28x_CCS.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(C2000_F2838x_C28x_CCS.location)",
+		"description": "$(C2000_F2838x_C28x_CCS.description)"
+	},
+	{
+		"devices": [ "F28388D" ],
+		"categories": [ ["$(f2838x_cm_freertos_demos_set_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["核心","自由人","演示","C2000_F2838x_CM_CCS"],
+		"name": "$(C2000_F2838x_CM_CCS.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(C2000_F2838x_CM_CCS.location)",
+		"description": "$(C2000_F2838x_CM_CCS.description)"
+	}
+]

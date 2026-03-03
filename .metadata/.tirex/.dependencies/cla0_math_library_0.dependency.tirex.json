@@ -1,0 +1,38 @@
+[
+    {
+        "files": [
+            "+../../source/CLAacos.asm -> CLAacos.asm",
+            "+../../source/CLAacosineTable.asm -> CLAacosineTable.asm",
+            "+../../source/CLAasin.asm -> CLAasin.asm",
+            "+../../source/CLAasineTable.asm -> CLAasineTable.asm",
+            "+../../source/CLAatan.asm -> CLAatan.asm",
+            "+../../source/CLAatan2.asm -> CLAatan2.asm",
+            "+../../source/CLAatan2PU.asm -> CLAatan2PU.asm",
+            "+../../source/CLAatanTable.asm -> CLAatanTable.asm",
+            "+../../source/CLAcos.asm -> CLAcos.asm",
+            "+../../source/CLAcosPU.asm -> CLAcosPU.asm",
+            "+../../source/CLAdiv.asm -> CLAdiv.asm",
+            "+../../source/CLAexp.asm -> CLAexp.asm",
+            "+../../source/CLAexp2.asm -> CLAexp2.asm",
+            "+../../source/CLAexp10.asm -> CLAexp10.asm",
+            "+../../source/CLAexpN.asm -> CLAexpN.asm",
+            "+../../source/CLAexpTable.asm -> CLAexpTable.asm",
+            "+../../source/CLAisqrt.asm -> CLAisqrt.asm",
+            "+../../source/CLAln.asm -> CLAln.asm",
+            "+../../source/CLAlnTable.asm -> CLAlnTable.asm",
+            "+../../source/CLAlog10.asm -> CLAlog10.asm",
+            "+../../source/CLAlogN.asm -> CLAlogN.asm",
+            "+../../source/CLAsin.asm -> CLAsin.asm",
+            "+../../source/CLAsincos.asm -> CLAsincos.asm",
+            "+../../source/CLAsincosTable.asm -> CLAsincosTable.asm",
+            "+../../source/CLAsinPU.asm -> CLAsinPU.asm",
+            "+../../source/CLAsqrt.asm -> CLAsqrt.asm",
+            "+../../source/cla_cfft_256.asm -> cla_cfft_256.asm",
+            "+../../source/cla_cfft_512.asm -> cla_cfft_512.asm",
+            "+../../source/cla_cfft_1024.asm -> cla_cfft_1024.asm",
+            "+../../source/cla_cfft_unpack_512.asm -> cla_cfft_unpack_512.asm",
+            "+../../source/cla_cfft_unpack_256.asm -> cla_cfft_unpack_256.asm",
+            "+../../source/cla_fft_tables.asm -> cla_fft_tables.asm"
+        ]
+    }
+]

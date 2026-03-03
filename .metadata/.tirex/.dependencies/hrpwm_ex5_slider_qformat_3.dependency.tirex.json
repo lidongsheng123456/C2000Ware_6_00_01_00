@@ -1,0 +1,20 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/calibration/hrpwm/f28003x/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib -> SFO_v8_fpu_lib_build_c28_driverlib.lib",
+            "+../../../../../device_support/f28003x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28003x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28003x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28003x/common/source/f28003x_codestartbranch.asm -> device/f28003x_codestartbranch.asm",
+            "+../../../../../device_support/f28003x/common/targetConfigs/TMS320F280039C.ccxml -> targetConfigs/TMS320F280039C.ccxml",
+            "+../../../../../device_support/f28003x/common/targetConfigs/TMS320F280039C_LaunchPad.ccxml -> targetConfigs/TMS320F280039C_LaunchPad.ccxml",
+            "+../../../../../device_support/f28003x/common/cmd/28003x_generic_ram_lnk.cmd -> 28003x_generic_ram_lnk.cmd",
+            "+../../../../../device_support/f28003x/common/cmd/28003x_generic_flash_lnk.cmd -> 28003x_generic_flash_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../hrpwm_ex5_slider_qformat.c -> hrpwm_ex5_slider_qformat.c",
+            "+../hrpwm_ex5_slider_qformat.syscfg -> hrpwm_ex5_slider_qformat.syscfg",
+            "+../hrpwm_slider.gel -> hrpwm_slider.gel"
+        ]
+    }
+]

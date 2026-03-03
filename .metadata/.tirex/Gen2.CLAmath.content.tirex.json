@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(clamath_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","CLAMath","Explore Directory","cmd"],
+		"name": "f2805x_cla_c_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2805x"],
+		"location": "$(libraries_path)/math/CLAmath/c28/cmd/f2805x_cla_c_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(clamath_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","CLAMath","Explore Directory","cmd"],
+		"name": "f2806x_cla_c_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2806x"],
+		"location": "$(libraries_path)/math/CLAmath/c28/cmd/f2806x_cla_c_lnk.cmd",
+		"description": ""
+	}
+]

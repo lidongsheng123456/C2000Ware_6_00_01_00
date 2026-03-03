@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(dcl_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","控制","DCL","浏览目录","cmd"],
+		"name": "F280013x_DCL.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F280013x"],
+		"location": "$(libraries_path)/control/DCL/c28/cmd/F280013x_DCL.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","控制","DCL","浏览目录","examples"],
+		"name": "F280013x_DF22",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F280013x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/F280013x_DF22",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","控制","DCL","示例"],
+		"name": "F280013x_DF22",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F280013x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/F280013x_DF22/CCS/F280013x_DF22.projectspec",
+		"description": ""
+	}
+]

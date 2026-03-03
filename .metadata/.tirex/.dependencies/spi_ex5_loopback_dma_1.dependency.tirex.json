@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../spi_ex5_loopback_dma.c -> spi_ex5_loopback_dma.c",
+            "+../spi_ex5_loopback_dma.syscfg -> spi_ex5_loopback_dma.syscfg"
+        ]
+    }
+]

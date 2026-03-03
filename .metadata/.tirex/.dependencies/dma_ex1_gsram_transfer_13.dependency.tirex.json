@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../dma_ex1_gsram_transfer.c -> dma_ex1_gsram_transfer.c",
+            "+../dma_ex1_gsram_transfer.syscfg -> dma_ex1_gsram_transfer.syscfg"
+        ]
+    }
+]

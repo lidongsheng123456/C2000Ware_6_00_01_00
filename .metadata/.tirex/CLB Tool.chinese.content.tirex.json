@@ -1,0 +1,46 @@
+[
+	{
+		"categories": [ ["$(clb_tool_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","clb_tool"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/clb_tool/clb_syscfg",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(clb_tool_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","clb_tool","文档"],
+		"name": "CLB工具用户指南",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://www.ti.com/lit/pdf/spruir8",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(clb_tool_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","clb_tool","文档"],
+		"name": "使用C2000 CLB设计",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://www.ti.com/lit/an/spracl3/spracl3.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(clb_tool_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","clb_tool","文档"],
+		"name": "迁移自定义逻辑FPGA CPLD",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://www.ti.com/lit/an/spraco2a/spraco2a.pdf",
+		"description": ""
+	}
+]

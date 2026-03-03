@@ -1,0 +1,82 @@
+[
+	{
+		"categories": [ ["$(dcl_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","cmd"],
+		"name": "F28E12x_DCL.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/control/DCL/c28/cmd/F28E12x_DCL.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","examples"],
+		"name": "28E12x_DF22",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/28E12x_DF22",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","examples"],
+		"name": "28E12x_PI",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/28E12x_PI",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","examples"],
+		"name": "28E12x_RefGen",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/28E12x_RefGen",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Examples"],
+		"name": "28E12x_DF22",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/28E12x_DF22/CCS/28E12x_DF22.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Examples"],
+		"name": "28E12x_PI",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/28E12x_PI/CCS/28E12x_PI.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Examples"],
+		"name": "28E12x_RefGen",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/28E12x_RefGen/CCS/28E12x_RefGen.projectspec",
+		"description": ""
+	}
+]

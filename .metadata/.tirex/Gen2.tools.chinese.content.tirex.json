@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(tools_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","工具","浏览目录"],
+		"name": "f2806x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2806x"],
+		"location": "$(utilities_path)/tools/f2806x",
+		"description": ""
+	}
+]

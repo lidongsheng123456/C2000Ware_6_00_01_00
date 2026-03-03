@@ -1,0 +1,977 @@
+$ Begin Test Regression Automation Information
+
+$ Source code names / locations:
+$ ==============================
+$
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\secureROM\source\ti_internal.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\otp\fill_otp.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\ldra_support\main.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\spi.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\i2c.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\gpio.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_interrupts.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_dcsm.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_boot.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_version.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_pll.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_pbist.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\Shared_Boot.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SelectMode_Boot.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SPI_Boot.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SCI_Boot.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\Parallel_Boot.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\I2C_Boot.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\DCAN_Boot.c
+$ C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_devcal.c
+$
+$ Automation Example:
+$ ===================
+$
+$ start /wait contbrun "C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\ccs_files\cpu\LDRA\f280015x_rom.tcf" /regress /quit
+$
+$ End Test Regression Automation Information
+
+$ Begin LDRA Testbed analysis information incorporated from:
+$ C:\LDRA_Workarea_F280015x\f280015x_rom_tbwrkfls\f280015x_rom.tcf
+
+ # Begin Testbed Set
+
+ SET_TYPE = SYSTEM
+ SET_NAME = f280015x_rom
+ GENERATED_BY = Testbed 9.8.3
+ HOSTNAME = bd-mcuautolab10
+
+    # Begin Source Files
+
+    RelativeFile = .\bootROM\source\cpu1brom_devcal.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_devcal.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_devcal.c
+    RelativeFile = .\bootROM\source\DCAN_Boot.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\DCAN_Boot.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\DCAN_Boot.c
+    RelativeFile = .\bootROM\source\I2C_Boot.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\I2C_Boot.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\I2C_Boot.c
+    RelativeFile = .\bootROM\source\Parallel_Boot.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\Parallel_Boot.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\Parallel_Boot.c
+    RelativeFile = .\bootROM\source\SCI_Boot.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SCI_Boot.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SCI_Boot.c
+    RelativeFile = .\bootROM\source\SPI_Boot.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SPI_Boot.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SPI_Boot.c
+    RelativeFile = .\bootROM\source\SelectMode_Boot.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SelectMode_Boot.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SelectMode_Boot.c
+    RelativeFile = .\bootROM\source\Shared_Boot.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\Shared_Boot.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\Shared_Boot.c
+    RelativeFile = .\bootROM\source\cpu1brom_pbist.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_pbist.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_pbist.c
+    RelativeFile = .\bootROM\source\cpu1brom_pll.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_pll.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_pll.c
+    RelativeFile = .\bootROM\source\cpu1brom_version.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_version.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_version.c
+    RelativeFile = .\bootROM\source\cpubrom_boot.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_boot.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_boot.c
+    RelativeFile = .\bootROM\source\cpubrom_dcsm.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_dcsm.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_dcsm.c
+    RelativeFile = .\bootROM\source\cpubrom_interrupts.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_interrupts.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_interrupts.c
+    RelativeFile = .\driverlib\gpio.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\gpio.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\gpio.c
+    RelativeFile = .\driverlib\i2c.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\i2c.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\i2c.c
+    RelativeFile = .\driverlib\spi.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\spi.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\spi.c
+    RelativeFile = .\ldra_support\main.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\ldra_support\main.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\ldra_support\main.c
+    RelativeFile = .\otp\fill_otp.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\otp\fill_otp.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\otp\fill_otp.c
+    RelativeFile = .\secureROM\source\ti_internal.c
+    File = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\secureROM\source\ti_internal.c
+    UNCFile = \\bd-mcuautolab10\C\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\secureROM\source\ti_internal.c
+
+    # End Source Files
+
+    # Begin Sysearch Include File Entries
+
+    SearchPath = C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include\
+    SearchPath = ..\..\..\..\F280015x_ROM\bootROM\source\tables\
+    SearchPath = ..\..\..\..\F280015x_ROM\
+    SearchPath = ..\..\..\..\F280015x_ROM\bootROM\include\
+    SearchPath = ..\..\..\..\F280015x_ROM\driverlib\
+    SearchPath = ..\..\..\..\F280015x_ROM\inc\
+    SearchPath = ..\..\..\..\F280015x_ROM\secureROM\include\
+    SearchPath = ..\..\..\..\F280015x_ROM\otp\
+    SearchPath = ..\..\..\..\F280015x_ROM_dev_PG1.0\F280015x_ROM\otp\
+    SearchPath = ..\..\..\..\F280015x_ROM_dev_PG1.0\ccs_files\cpu\
+    RelativeInclude = .\gpio.h
+    RelativeInclude = .\i2c.h
+    RelativeInclude = .\spi.h
+    RelativeInclude = .\dcsm_otp.h
+
+    # End Sysearch Include File Entries
+
+    # Begin Sysppvar Preprocessor Macros
+
+    MacroEntry = LDRA_FILEIO
+    MacroEntry = __TI_COMPILER_VERSION__ <LDRA_QQ_UNDEF_MACRO>
+
+    # End Sysppvar Preprocessor Macros
+
+    # Begin Options
+
+    set_attributes = 2 1 1 1 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0
+    nb_mechanism = host_target
+    nb_start_in_dir = $(Buildstartdir)\
+    nb_build_command = cmd /c "$(TBeddir)Compiler_spec\Ticcs\C2000\C2000_build.bat" $(SetName)
+    nb_compile_command = <Not Applicable>
+    nb_link_command = <Not Applicable>
+    nb_ide_command = <Not Applicable>
+    nb_makefile_command = <Not Applicable>
+    nb_makefile_name = makefile
+    nb_compile_each_file = T
+    nb_build_each_file = F
+    nb_makefile_in_start_in_dir = T
+    nb_proj_nmake_command =
+    nb_proj_nmake_file =
+    nb_proj_msdev_command =
+    nb_proj_msdev_file =
+    nb_projfile_in_start_in_dir = T
+    nb_proj_makefile_in_start_in_dir = T
+    nb_remove_pch = F
+    nb_substitute_source = T
+    sub_unused_files = F
+    nb_pipe = T
+    nb_force_console = 2
+    nb_makefile_goal = all
+    enable_pre_build = 0
+    enable_post_build = 0
+    make_greenhills_bld = 0
+    set_property = 1
+    nb_harness = cmd /
+    nb_executepath = $(ProjectDir)
+    nb_execute_each_file = F
+    nb_pipe_exec = F
+    exhdir = $(ProjectDir)
+    modinst_exh_stem = $(SourceStem)_$(Modnum)
+    using_exhstrip = F
+    using_validexh = F
+    single_set_exh = T
+    compress_exh = T
+    threaded_exh = F
+    memory_address_exh = F
+    compress_exh_method = bitmap_structure
+    do178b_instr = T
+    tbcapture_instr = F
+    array_bounds_check = F
+    copy_ref_instr = 0
+    archive_exh = T
+    force_dynsplit = F
+    project_name = C:\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\ccs_files\cpu\LDRA\makefile
+    project = T
+    project_configuration =
+    dyn_scan_option = 6
+    dyn_scan_custom_coverage = 5 60 100 100 60 100
+    dyn_scan_current_coverage = 5 60 100 100 60 100
+    dyn_scan_html = T
+    dyn_oview_sort = 0
+    dyn_oview_options_changed = 0
+    dyn_oview_file_by_file = 0
+    dyn_oview_files_table = 0
+    syntax_only = F
+    include = T
+    open_all_includes = F
+    shorten = T
+    tbset_data_file = tbset.dat
+    workdir = $(WorkAreadir)f280015x_rom_tbwrkfls\
+    y2k_text_format = 1
+    y2k_column_width = 80
+    ddf_text_format = 1
+    ddf_column_width = 80
+    iprog = inszt_$$o
+    iext = $$t
+    idir = $(Userdir)
+    exe_dir = $(Buildstartdir)\
+    exe_name = $$x
+    exe_append = .out
+    cinstr_data_file = <Default>
+    cppinstr_data_file = <Default>
+    cpenfile = <Default>
+    cpppenfile = <Default>
+    cvalsfile = <Default>
+    cppvalsfile = <Default>
+    cglbfile = <Default>
+    cppglbfile = <Default>
+    cstandards_model = MISRA-C:2012
+    cexternal_standard = MISRA-C:2012(Ed 3 Rev 1)
+    cppstandards_model = MISRA-C++:2008
+    cppexternal_standard = MISRA-C++:2008
+    application_accessed = TBrun
+    application_accessed = Testbed
+    sysearch = <Default search - Source dir(s) - Installdir>
+    sysppvar = <Default search - Source dir(s) - Installdir>
+    dynamic_run_number = 1
+    history = 21
+    coverage = 3
+    exhwidth = 0
+    logging = T
+    thisdir = T
+    forcedataflow = T
+    dosnames = F
+    scanondemand = T
+    iprog_switch_os_format = F
+    iprog_flush_exh = F
+    preprocess_iprog = T
+    instr_template_io = F
+    current_compiler = Texas Instruments Code Composer Studio C2000
+    initial_compiler = Texas Instruments Code Composer Studio C2000
+
+    # End Options
+
+ # End Testbed Set
+
+$ End LDRA Testbed analysis information incorporated from:
+$ C:\LDRA_Workarea_F280015x\f280015x_rom_tbwrkfls\f280015x_rom.tcf
+
+    # Begin Properties
+
+    BOOL defined = AUTO
+    LC bool defined = AUTO
+    No Expand BOOL = TRUE
+    No Expand LC bool = FALSE
+    ShLayout = $(TBeddir)Compiler_spec\Ticcs\C2000\ldra_port_cshlayout.dat
+    Expand Source = FALSE
+    Expand Tbrunlib = FALSE
+    Expand Stubs = FALSE
+    Include On Top = FALSE
+    Split = TRUE
+    Target = $(Buildstartdir)LDRA\tbrun.top
+    Target Exh File = $(Exestartdir)history.exh
+    Supress Stdout = CONDITIONAL
+    All Members = INLINE
+    Enum For Enums = TRUE
+    No Constants = FALSE
+    Exh Directory = CUSTOM
+    Exh Path = $(Buildstartdir)LDRA
+    Param Assignment = FALSE
+    IBox = White
+    Exceptions Method = Disabled
+    Exceptions Try = __try
+    Exceptions Catch = __except (1)
+    Exceptions Code =
+    Exceptions End =
+    Includes UNIX Format = FALSE
+    Includes Relative Path = FALSE
+    Includes Drive Sub =
+    Includes Relative To =
+    Includes Relative Prefix =
+    D2U Generated Source = FALSE
+    U2D Generated Output = FALSE
+    Test Case Variable Storage = VERBOSE
+    Del Pre Obj = TRUE
+    Del Post Obj = TRUE
+    Del Executable = TRUE
+    Obj Extension = .obj
+    Exe Extension = .out
+    IP Address =
+    Unixdir =
+    Unix Utilsdir =
+    Unix Username =
+    SH Common Build = TRUE
+    SH Optimise Source = OPTIMISED
+    TBrunlib = $(TBeddir)C\ldra_port_ctbrunlib.h
+    Sequencer No Regression = FALSE
+    Unit Test Force Dynamic = FALSE
+    Unit Test Accume Exh = TRUE
+    K and R = FALSE
+    Declare ldra_qq_tbrun_output = TRUE
+    SH Driver Style = AUTO
+    SH Library Caller = $(Sourcedir)$(Stem)_ldra$(DriverDotext)
+    SH Library Procedure = $(Stem)_test
+    Timing Enabled = FALSE
+    Timing Fails = FALSE
+    Timing Variable Name = ldra_qq_duration
+    Timing Variable Type = double
+    Convert Regression Analysis = WRITE
+    Unconvert Regression Analysis = COMPARE
+    Dictionary =
+    Local Conversions = $(Workdir)f280015x_rom_conv_c.dat
+    Global Conversions = $(TBeddir)C\ldra_port_ctbruntyp.dat
+    TBrun coloured GUI = TRUE
+    TBrun first error displayed = FALSE
+    Link error based on msvcnet = FALSE
+    Protection Override = FALSE
+    Processor Chip =
+    Tool Dir = C:\ti\ccs1000\ccs\
+    Tool Lib Dir =
+    Driver Params First = TRUE
+    Template Makefile Enabled = FALSE
+    Template Makefile Name =
+    Template Makefile Target =
+    SH Debug Mode = FALSE
+    SH Terminate Main = FALSE
+    GHS Build Command Exe = build.exe
+    GHS Project Extension = bld
+    Exception Filter = FALSE
+    Port Number =
+    Generate VTable = FALSE
+    SH Build Style = BUILD
+    SH Sub Source = TRUE
+    SH Host Program = $(Seqworkdir)$(ProgID)_$(Modnum)_$(Stem)_$(SeqName).$(Ext)
+    SH Executable Name = $(TBedExecutable)
+    SH Build Command = cmd /c "$(TBeddir)Compiler_spec\Ticcs\C2000\C2000_build.bat" $(SetName)
+    SH Compile Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off --include_path="C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" $(IncludedirsEnv) $(Defines) "$(Name)"
+    SH Link Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off -z -m"$(SetName).map" --stack_size=0x300 --warn_sections -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\lib" -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" --reread_libs --display_error_number --diag_wrap=off --xml_link_info="$(SetName)_linkInfo.xml" --rom_model -o "$(Exe)" "$(DHobjNames)" "$(Buildstartdir)F28335.cmd" -l"libc.a"
+    SH Execution Command = "$(TBeddir)Compiler_spec\Ticcs\C2000\TICCS_run.bat" $(Buildstartdir)target.ccxml $(TBedExecutable) $(TBedExecutableDir)tbrun.top
+    SH Pipe Command = AUTOMATIC
+    SH Pipe Compile = AUTOMATIC
+    SH Pipe Link = AUTOMATIC
+    SH Pipe Execution = AUTOMATIC
+    SH Output File = $(Seqworkdir)$(SeqName).$(ProgID)op
+    SH Dosnames = FALSE
+    SH Makefile =
+    SH Build Startin = $(SourceDir)
+    SH Exe Startin = $(Buildstartdir)LDRA\
+    SH Enable Pre Build Steps = TRUE
+    SH Enable Post Build Steps = TRUE
+    SH Generate Greenhills BLD files = FALSE
+    SH Greenhills BLD Add Excluded Files = FALSE
+    SH Template Project File =
+    SH Generated Project File =
+    SH Generate Compiler Project File = FALSE
+    SH Source Lists Add Excluded Files = FALSE
+    SH Substitute Unused Source Files = TRUE
+    SH Lib Build Style = COMPILE
+    SH Lib Sub Source = FALSE
+    SH Lib Host Program =
+    SH Lib Executable Name = $(Seqworkdir)$(SeqName)_$(ProgFullID)$(ExeExtension)
+    SH Lib Build Command = cl /nologo "$(Name)" -o "$(Exe)"
+    SH Lib Compile Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off --include_path="C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" $(IncludedirsEnv) $(Defines) "$(Name)"
+    SH Lib Link Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off -z -m"$(SetName).map" --stack_size=0x300 --warn_sections -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\lib" -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" --reread_libs --display_error_number --diag_wrap=off --xml_link_info="$(SetName)_linkInfo.xml" --rom_model -o "$(Exe)" "$(DHobjNames)" "$(Buildstartdir)F28335.cmd" -l"libc.a"
+    SH Lib Execution Command = "$(Exe)"
+    SH Lib Pipe Command = AUTOMATIC
+    SH Lib Pipe Compile = AUTOMATIC
+    SH Lib Pipe Link = AUTOMATIC
+    SH Lib Pipe Execution = AUTOMATIC
+    SH Lib Output File = $(Seqworkdir)$(SeqName).$(ProgID)op
+    SH Lib Dosnames = FALSE
+    SH Lib Makefile =
+    SH Lib Build Startin = $(Seqworkdir)
+    SH Lib Exe Startin = $(Seqworkdir)
+    SH Lib Enable Pre Build Steps = TRUE
+    SH Lib Enable Post Build Steps = TRUE
+    SH Lib Generate Greenhills BLD files = FALSE
+    SH Lib Greenhills BLD Add Excluded Files = FALSE
+    SH Lib Template Project File =
+    SH Lib Generated Project File =
+    SH Lib Generate Compiler Project File = FALSE
+    SH Lib Source Lists Add Excluded Files = TRUE
+    SH Lib Substitute Unused Source Files = FALSE
+    Sequencer Build Style = COMPILE
+    Sequencer Sub Source = FALSE
+    Sequencer Host Program = $(Seqworkdir)$(ProgID)_$(Modnum)_$(Stem)_$(SeqName).$(Ext)
+    Sequencer Executable Name = $(TBedExecutable)
+    Sequencer Build Command = cmd /c "$(TBeddir)Compiler_spec\Ticcs\C2000\C2000_build.bat" $(SetName)
+    Sequencer Compile Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off --include_path="C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" $(IncludedirsEnv) $(Defines) "$(Name)"
+    Sequencer Link Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off -z -m"$(SetName).map" --stack_size=0x300 --warn_sections -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\lib" -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" --reread_libs --display_error_number --diag_wrap=off --xml_link_info="$(SetName)_linkInfo.xml" --rom_model -o "$(Exe)" "$(DHobjNames)" "$(Buildstartdir)F28335.cmd" -l"libc.a"
+    Sequencer Execution Command = "$(TBeddir)Compiler_spec\Ticcs\C2000\TICCS_run.bat" $(Buildstartdir)target.ccxml $(TBedExecutable) $(TBedExecutableDir)tbrun.top
+    Sequencer Pipe Command = AUTOMATIC
+    Sequencer Pipe Compile = AUTOMATIC
+    Sequencer Pipe Link = AUTOMATIC
+    Sequencer Pipe Execution = AUTOMATIC
+    Sequencer Output File = $(Seqworkdir)$(SeqName).$(ProgID)op
+    Sequencer Dosnames = FALSE
+    Sequencer Makefile =
+    Sequencer Build Startin = $(Seqworkdir)
+    Sequencer Exe Startin = $(Seqworkdir)
+    Sequencer Enable Pre Build Steps = TRUE
+    Sequencer Enable Post Build Steps = TRUE
+    Sequencer Generate Greenhills BLD files = FALSE
+    Sequencer Greenhills BLD Add Excluded Files = FALSE
+    Sequencer Template Project File =
+    Sequencer Generated Project File =
+    Sequencer Generate Compiler Project File = FALSE
+    Sequencer Source Lists Add Excluded Files = FALSE
+    Sequencer Substitute Unused Source Files = TRUE
+    Sequencer Lib Build Style = COMPILE
+    Sequencer Lib Sub Source = FALSE
+    Sequencer Lib Host Program =
+    Sequencer Lib Executable Name = $(Seqworkdir)$(SeqName)_$(ProgFullID)$(ExeExtension)
+    Sequencer Lib Build Command = cl /nologo "$(Name)" -o "$(Exe)"
+    Sequencer Lib Compile Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off --include_path="C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" $(IncludedirsEnv) $(Defines) "$(Name)"
+    Sequencer Lib Link Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off -z -m"$(SetName).map" --stack_size=0x300 --warn_sections -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\lib" -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" --reread_libs --display_error_number --diag_wrap=off --xml_link_info="$(SetName)_linkInfo.xml" --rom_model -o "$(Exe)" "$(DHobjNames)" "$(Buildstartdir)F28335.cmd" -l"libc.a"
+    Sequencer Lib Execution Command = "$(Exe)"
+    Sequencer Lib Pipe Command = AUTOMATIC
+    Sequencer Lib Pipe Compile = AUTOMATIC
+    Sequencer Lib Pipe Link = AUTOMATIC
+    Sequencer Lib Pipe Execution = AUTOMATIC
+    Sequencer Lib Output File = $(Seqworkdir)$(SeqName).$(ProgID)op
+    Sequencer Lib Dosnames = FALSE
+    Sequencer Lib Makefile =
+    Sequencer Lib Build Startin = $(Seqworkdir)
+    Sequencer Lib Exe Startin = $(Seqworkdir)
+    Sequencer Lib Enable Pre Build Steps = TRUE
+    Sequencer Lib Enable Post Build Steps = TRUE
+    Sequencer Lib Generate Greenhills BLD files = FALSE
+    Sequencer Lib Greenhills BLD Add Excluded Files = FALSE
+    Sequencer Lib Template Project File =
+    Sequencer Lib Generated Project File =
+    Sequencer Lib Generate Compiler Project File = FALSE
+    Sequencer Lib Source Lists Add Excluded Files = TRUE
+    Sequencer Lib Substitute Unused Source Files = FALSE
+    Harness Build Style = COMPILE
+    Harness Sub Source = FALSE
+    Harness Host Program = $(Seqworkdir)$(ProgID)_$(Modnum)_$(Stem)_$(SeqName).$(Ext)
+    Harness Executable Name = $(TBedExecutable)
+    Harness Build Command = cmd /c "$(TBeddir)Compiler_spec\Ticcs\C2000\C2000_build.bat" $(SetName)
+    Harness Compile Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off --include_path="C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" $(IncludedirsEnv) $(Defines) "$(Name)"
+    Harness Link Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off -z -m"$(SetName).map" --stack_size=0x300 --warn_sections -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\lib" -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" --reread_libs --display_error_number --diag_wrap=off --xml_link_info="$(SetName)_linkInfo.xml" --rom_model -o "$(Exe)" "$(DHobjNames)" "$(Buildstartdir)F28335.cmd" -l"libc.a"
+    Harness Execution Command = "$(TBeddir)Compiler_spec\Ticcs\C2000\TICCS_run.bat" $(Buildstartdir)target.ccxml $(TBedExecutable) $(TBedExecutableDir)tbrun.top
+    Harness Pipe Command = AUTOMATIC
+    Harness Pipe Compile = AUTOMATIC
+    Harness Pipe Link = AUTOMATIC
+    Harness Pipe Execution = AUTOMATIC
+    Harness Output File = $(Seqworkdir)$(SeqName).$(ProgID)op
+    Harness Dosnames = FALSE
+    Harness Makefile =
+    Harness Build Startin = $(Seqworkdir)
+    Harness Exe Startin = $(Seqworkdir)
+    Harness Enable Pre Build Steps = TRUE
+    Harness Enable Post Build Steps = TRUE
+    Harness Generate Greenhills BLD files = FALSE
+    Harness Greenhills BLD Add Excluded Files = FALSE
+    Harness Template Project File =
+    Harness Generated Project File =
+    Harness Generate Compiler Project File = FALSE
+    Harness Source Lists Add Excluded Files = FALSE
+    Harness Substitute Unused Source Files = TRUE
+    Harness Lib Build Style = COMPILE
+    Harness Lib Sub Source = FALSE
+    Harness Lib Host Program =
+    Harness Lib Executable Name = $(Seqworkdir)$(SeqName)_$(ProgFullID)$(ExeExtension)
+    Harness Lib Build Command = cl /nologo "$(Name)" -o "$(Exe)"
+    Harness Lib Compile Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off --include_path="C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" $(IncludedirsEnv) $(Defines) "$(Name)"
+    Harness Lib Link Command = cmd /c cl2000 -v28 -ml -mt --float_support=fpu32 -g --diag_warning=225 --display_error_number --no_warnings --diag_wrap=off -z -m"$(SetName).map" --stack_size=0x300 --warn_sections -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\lib" -i"C:\ti\ccs1000\ccs\tools\compiler\ti-cgt-c2000_20.2.1.LTS\include" --reread_libs --display_error_number --diag_wrap=off --xml_link_info="$(SetName)_linkInfo.xml" --rom_model -o "$(Exe)" "$(DHobjNames)" "$(Buildstartdir)F28335.cmd" -l"libc.a"
+    Harness Lib Execution Command = "$(Exe)"
+    Harness Lib Pipe Command = AUTOMATIC
+    Harness Lib Pipe Compile = AUTOMATIC
+    Harness Lib Pipe Link = AUTOMATIC
+    Harness Lib Pipe Execution = AUTOMATIC
+    Harness Lib Output File = $(Seqworkdir)$(SeqName).$(ProgID)op
+    Harness Lib Dosnames = FALSE
+    Harness Lib Makefile =
+    Harness Lib Build Startin = $(Seqworkdir)
+    Harness Lib Exe Startin = $(Seqworkdir)
+    Harness Lib Enable Pre Build Steps = TRUE
+    Harness Lib Enable Post Build Steps = TRUE
+    Harness Lib Generate Greenhills BLD files = FALSE
+    Harness Lib Greenhills BLD Add Excluded Files = FALSE
+    Harness Lib Template Project File =
+    Harness Lib Generated Project File =
+    Harness Lib Generate Compiler Project File = FALSE
+    Harness Lib Source Lists Add Excluded Files = FALSE
+    Harness Lib Substitute Unused Source Files = TRUE
+    Macro Standard 1 = Set TBRUN_MACRO_STANDARD_1 in Testbed.ini
+    Macro Standard 2 = Set TBRUN_MACRO_STANDARD_2 in Testbed.ini
+    Macro Standard 3 = Set TBRUN_MACRO_STANDARD_3 in Testbed.ini
+    Macro Standard 4 = Set TBRUN_MACRO_STANDARD_4 in Testbed.ini
+    Macro Standard 5 = Set TBRUN_MACRO_STANDARD_5 in Testbed.ini
+    Macro File 1 = Set TBRUN_MACRO_FILE_1 in Testbed.ini
+    Macro File 2 = Set TBRUN_MACRO_FILE_2 in Testbed.ini
+    Macro File 3 = Set TBRUN_MACRO_FILE_3 in Testbed.ini
+    Macro File 4 = Set TBRUN_MACRO_FILE_4 in Testbed.ini
+    Macro File 5 = Set TBRUN_MACRO_FILE_5 in Testbed.ini
+    Macro Directory 1 = Set TBRUN_MACRO_DIRECTORY_1 in Testbed.ini
+    Macro Directory 2 = Set TBRUN_MACRO_DIRECTORY_2 in Testbed.ini
+    Macro Directory 3 = Set TBRUN_MACRO_DIRECTORY_3 in Testbed.ini
+    Macro Directory 4 = Set TBRUN_MACRO_DIRECTORY_4 in Testbed.ini
+    Macro Directory 5 = Set TBRUN_MACRO_DIRECTORY_5 in Testbed.ini
+
+    # End Properties
+
+    # Begin Attributes
+
+      Sequence Name = f280015x_rom
+      Initial Compiler = Texas Instruments Code Composer Studio C2000
+      Language Code = 2
+      Version = 9.8.3
+
+    # End Attributes
+
+    # Begin Global Conversions
+C
+int
+ldra_qq_signed_int_convert
+C
+long
+ldra_qq_signed_long_convert
+C
+long int
+ldra_qq_signed_long_convert
+C
+short
+ldra_qq_signed_short_convert
+C
+short int
+ldra_qq_signed_short_convert
+C
+signed
+ldra_qq_signed_int_convert
+C
+signed int
+ldra_qq_signed_int_convert
+C
+signed long
+ldra_qq_signed_long_convert
+C
+signed long int
+ldra_qq_signed_long_convert
+C
+signed short
+ldra_qq_signed_short_convert
+C
+signed short int
+ldra_qq_signed_short_convert
+C
+unsigned
+ldra_qq_unsigned_int_convert
+C
+unsigned int
+ldra_qq_unsigned_int_convert
+C
+unsigned long
+ldra_qq_unsigned_long_convert
+C
+unsigned long int
+ldra_qq_unsigned_long_convert
+C
+unsigned short
+ldra_qq_unsigned_short_convert
+C
+unsigned short int
+ldra_qq_unsigned_short_convert
+C
+char
+ldra_qq_char_convert
+C
+char*
+ldra_qq_char_star_convert
+C
+double
+ldra_qq_double_convert
+C
+float
+ldra_qq_float_convert
+C
+long double
+ldra_qq_long_double_convert
+C
+long long
+ldra_qq_long_long_convert
+C
+long long int
+ldra_qq_long_long_convert
+C
+signed long long
+ldra_qq_long_long_convert
+C
+signed long long int
+ldra_qq_long_long_convert
+C
+unsigned char
+ldra_qq_unsigned_char_convert
+C
+unsigned long long
+ldra_qq_ulong_long_convert
+C
+unsigned long long int
+ldra_qq_ulong_long_convert
+U
+bool
+ldra_qq_bool_convert
+U
+BOOL
+ldra_qq_BOOL_convert
+G
+BIT
+unsigned char
+G
+BYTE
+unsigned char
+G
+CHAR
+char
+G
+DWORD
+unsigned long
+G
+FL32
+float
+G
+FLOAT
+float
+G
+float32
+float
+G
+float64
+double
+G
+FLOAT32
+float
+G
+UChar8Type
+unsigned char
+G
+DataByteType
+unsigned char
+G
+uint8
+unsigned char
+G
+uint16
+unsigned short int
+G
+uint32
+unsigned int
+G
+int8
+signed char
+G
+int16
+signed short int
+G
+int32
+signed int
+G
+IEEE_SPFloatType
+float
+G
+IEEE_DPFloatType
+double
+G
+Float32Type
+float
+G
+Float64Type
+double
+G
+SInt16Type
+signed short int
+G
+SInt32Type
+signed int
+G
+SInt8Type
+signed char
+G
+UInt16Type
+unsigned short int
+G
+UInt32Type
+unsigned int
+G
+UInt8Type
+unsigned char
+G
+INT
+int
+G
+Int8
+char
+G
+Int16
+short
+G
+Int32
+long
+G
+INT8
+char
+G
+INT16
+short
+G
+INT32
+int
+G
+INT8_T
+int
+G
+INT16_T
+int
+G
+LONG
+long
+G
+LPARAM
+long
+G
+LRESULT
+long
+G
+SCHAR
+signed char
+G
+SHORT
+short
+G
+SINT
+signed int
+G
+SInt8
+signed char
+G
+SI16
+signed int
+G
+SI32
+signed long
+G
+SIGNED8
+signed char
+G
+SIGNED16
+signed int
+G
+SIGNED32
+signed long
+G
+SInt16
+signed short
+G
+SInt32
+signed long
+G
+SWORD
+signed long
+G
+TInt8
+signed char
+G
+TInt16
+short int
+G
+TInt32
+long int
+G
+TInt
+signed int
+G
+TReal
+double
+G
+TReal32
+float
+G
+TReal64
+double
+G
+TUint
+unsigned int
+G
+TUint8
+unsigned char
+G
+TUint16
+unsigned short int
+G
+TUint32
+unsigned long int
+G
+U8Int
+unsigned char
+G
+UI16
+unsigned int
+G
+U16Int
+unsigned int
+G
+UI32
+unsigned long
+G
+U32Int
+unsigned long
+G
+UCHAR
+unsigned char
+G
+UInt8
+unsigned char
+G
+UInt16
+unsigned short
+G
+UInt32
+unsigned long
+G
+UINT
+unsigned int
+G
+UINT8
+unsigned char
+G
+UINT8_T
+unsigned int
+G
+UINT16
+unsigned short
+G
+UINT16_T
+unsigned int
+G
+UINT32_T
+unsigned long
+G
+ULONG
+unsigned long
+G
+UNSIGNED8
+unsigned char
+G
+UNSIGNED16
+unsigned int
+G
+UNSIGNED32
+unsigned long
+G
+USHORT
+unsigned short
+G
+WORD
+unsigned short
+G
+WPARAM
+unsigned int
+G
+bit
+unsigned char
+G
+byte
+unsigned char
+G
+dword
+unsigned long
+G
+int8_t
+char
+G
+int16_t
+short
+G
+int32_t
+long
+G
+lparam
+long
+G
+lresult
+long
+G
+real
+float
+G
+sint
+signed int
+G
+sint8_t
+signed char
+G
+sint16_t
+signed short
+G
+sint32_t
+signed long
+G
+sword
+signed long
+G
+uchar_T
+unsigned char
+G
+uint
+unsigned int
+G
+uint8_t
+unsigned char
+G
+uint16_t
+unsigned short
+G
+uint32_t
+unsigned long
+G
+ushort_T
+unsigned short
+G
+ulong_T
+unsigned long
+G
+word
+unsigned short
+G
+wparam
+unsigned int
+G
+RhpBoolean
+bool
+G
+RhpCharacter
+char
+G
+RhpInteger
+int
+G
+RhpPositive
+unsigned int
+G
+RhpReal
+double
+G
+RhpUnlimitedNatural
+long
+G
+OMBoolean
+bool
+    # End Global Conversions
+
+# Begin White Files
+
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\secureROM\source\ti_internal.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\otp\fill_otp.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\ldra_support\main.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\spi.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\i2c.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\driverlib\gpio.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_interrupts.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_dcsm.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpubrom_boot.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_version.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_pll.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_pbist.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\Shared_Boot.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SelectMode_Boot.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SPI_Boot.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\SCI_Boot.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\Parallel_Boot.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\I2C_Boot.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\DCAN_Boot.c
+..\GitRepo\bootrom_f280015x\F280015x_ROM_dev_PG1.0\F280015x_ROM\bootROM\source\cpu1brom_devcal.c
+
+# End White Files
+

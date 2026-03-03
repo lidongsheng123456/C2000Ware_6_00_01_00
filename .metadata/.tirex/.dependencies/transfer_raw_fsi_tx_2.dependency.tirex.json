@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../transfer_raw_fsi_tx.c -> transfer_raw_fsi_tx.c",
+            "+../transfer_raw_fsi_tx.syscfg -> transfer_raw_fsi_tx.syscfg"
+        ]
+    }
+]

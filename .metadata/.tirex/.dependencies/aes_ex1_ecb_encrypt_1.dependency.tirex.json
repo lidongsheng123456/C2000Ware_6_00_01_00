@@ -1,0 +1,16 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f2838x/common/include/driverlib_cm.h -> device/driverlib_cm.h",
+            "+../../../../../../device_support/f2838x/common/include/cm.h -> device/cm.h",
+            "+../../../../../../device_support/f2838x/common/source/cm.c -> device/cm.c",
+            "+../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> targetConfigs/TMS320F28388D.ccxml",
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_RAM_lnk_cm.cmd -> 2838x_RAM_lnk_cm.cmd",
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_FLASH_lnk_cm.cmd -> 2838x_FLASH_lnk_cm.cmd",
+            "+../../../../driverlib_cm -> device/driverlib_cm",
+            "+../../../../driverlib_cm/ccs/Debug/driverlib_cm.lib -> driverlib_cm.lib",
+            "+../../../../../../device_support/f2838x/common/source/startup_cm.c -> startup_cm.c",
+            "+../aes_ex1_ecb_encrypt.c -> aes_ex1_ecb_encrypt.c"
+        ]
+    }
+]

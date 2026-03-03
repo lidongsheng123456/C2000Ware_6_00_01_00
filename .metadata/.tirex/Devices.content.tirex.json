@@ -1,0 +1,22 @@
+[
+	{
+		"categories": ["English"],
+		"mainCategories": [[]],
+		"subCategories": ["English"],
+		"name": "Devices",
+		"image": "devices/c2000_mcu.png",
+		"description": "C2000 devices are 32-bit microcontrollers with high performance integrated peripherals designed for real-time control applications. Its math-optimized core gives designers the means to improve system efficiency, reliability, and flexibility. Powerful integrated peripherals make C2000 devices the perfect single-chip control solution.",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": ["Chinese"],
+		"mainCategories": [[]],
+		"subCategories": ["Chinese"],
+		"name": "Devices",
+		"image": "devices/c2000_mcu.png",
+		"description": "C2000 器件是具有高性能集成外设（针对实时控制应用而设计）的 32 位微控制器。 其数学优化型内核可为设计人员提供能够提高系统效率、可靠性以及灵活性的方法。  C2000 器件具有功能强大的集成型外设，是理想的单芯片控制解决方案。",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	}
+]

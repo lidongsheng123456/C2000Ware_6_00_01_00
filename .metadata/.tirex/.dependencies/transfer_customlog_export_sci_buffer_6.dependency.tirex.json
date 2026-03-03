@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../transfer_customlog_export_sci_buffer.c -> transfer_customlog_export_sci_buffer.c",
+            "+../transfer_customlog_export_sci_buffer.syscfg -> transfer_customlog_export_sci_buffer.syscfg"
+        ]
+    }
+]

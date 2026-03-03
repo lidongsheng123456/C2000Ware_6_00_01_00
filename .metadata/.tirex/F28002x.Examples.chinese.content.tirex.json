@@ -1,0 +1,26 @@
+[
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "fsi_daisy_epwmsync_lead",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/f28002x_fsi_daisychain_epwmsync/fsi_daisy_epwmsync_lead/fsi_daisy_epwmsync_lead.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "fsi_daisy_epwmsync_node",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/f28002x_fsi_daisychain_epwmsync/fsi_daisy_epwmsync_node/fsi_daisy_epwmsync_node.projectspec",
+		"description": ""
+	}
+]

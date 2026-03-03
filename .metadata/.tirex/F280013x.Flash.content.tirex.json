@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F280013x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F280013x"],
+		"location": "$(libraries_path)/flash_api/f280013x/docs/F280013x_Flash_API_Reference_Guide.html",
+		"description": ""
+	}
+]

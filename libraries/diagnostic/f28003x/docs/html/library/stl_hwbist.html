@@ -1,0 +1,651 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>HWBIST API Functions &mdash; F28003x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28003x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Software Diagnostic Library" href="index.html"/>
+        <link rel="next" title="March13N Test API Functions" href="stl_march.html"/>
+        <link rel="prev" title="CRC API Functions" href="stl_crc.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28003x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Software Diagnostic Library</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#overview-of-the-library">Overview of the Library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#using-the-library">Using the Library</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#library-modules">Library Modules</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="stl_can_ram.html">CAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_cpu_reg.html">CPU Registers Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">HWBIST API Functions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#error-injection">Error Injection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#module-details">Module Details</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="stl_march.html">March13N Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_mcan_ram.html">MCAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_hr.html">Oscillator HRPWM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_pie_ram.html">PIE RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_util.html">Utilities API Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28003x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Software Diagnostic Library</a> &raquo;</li>
+      <li>HWBIST API Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="hwbist-api-functions">
+<span id="stl-hwbist"></span><h1>HWBIST API Functions<a class="headerlink" href="#hwbist-api-functions" title="Permalink to this headline">¶</a></h1>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">source/stl_hwbist.c</span></code> and
+<code class="docutils literal notranslate"><span class="pre">source/stl_hwbist_s.asm</span></code>, with <code class="docutils literal notranslate"><span class="pre">include/stl_hwbist.h</span></code>
+containing the API declarations for use by applications.</p>
+<p>See the application note <a class="reference external" href="https://www.ti.com/lit/pdf/spraca7">Hardware Built-In Self-Test</a>
+for more information about HWBIST.</p>
+<div class="section" id="error-injection">
+<h2>Error Injection<a class="headerlink" href="#error-injection" title="Permalink to this headline">¶</a></h2>
+<p>To inject errors for <strong>STL_HWBIST_runFull()</strong>, pass it an <em>errorType</em> value that is
+not <strong>STL_HWBIST_NO_ERROR</strong>. To inject an error for a micro-run call
+<strong>STL_HWBIST_injectError()</strong> before calling <strong>STL_HWBIST_runMicro()</strong>.</p>
+</div>
+<div class="section" id="module-details">
+<h2>Module Details<a class="headerlink" href="#module-details" title="Permalink to this headline">¶</a></h2>
+<dl class="group">
+<dt>
+<span class="target" id="group__stl__hwbist"></span><em>group</em> <code class="sig-name descname">stl_hwbist</code></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_BIST_DONE">
+<span class="target" id="group__stl__hwbist_1ga991c0ff7f120c8974f35980bb96dcd74"></span><code class="sig-name descname">STL_HWBIST_BIST_DONE</code> 0x0001U<a class="headerlink" href="#c.STL_HWBIST_BIST_DONE" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>The full HWBIST operation is complete. HWBIST has either completed the full number of micro-runs to be meet the selected coverage level or has detected an error. </p>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_MACRO_DONE">
+<span class="target" id="group__stl__hwbist_1gaa9eb3802d7b9487b1f90e13c9f738c32"></span><code class="sig-name descname">STL_HWBIST_MACRO_DONE</code> 0x0002U<a class="headerlink" href="#c.STL_HWBIST_MACRO_DONE" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>The micro-run has completed. </p>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_NMI">
+<span class="target" id="group__stl__hwbist_1ga93aaece96dbb156c6b3fdedd28ae7f26"></span><code class="sig-name descname">STL_HWBIST_NMI</code> 0x0004U<a class="headerlink" href="#c.STL_HWBIST_NMI" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>An NMI was generated by the HWBIST controller. This could be caused by an external NMI, a time-out failure, or a detected logic error. </p>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_BIST_FAIL">
+<span class="target" id="group__stl__hwbist_1ga44c0d8f554dd3be5d0df4a9b779dfc7f"></span><code class="sig-name descname">STL_HWBIST_BIST_FAIL</code> 0x0008U<a class="headerlink" href="#c.STL_HWBIST_BIST_FAIL" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>The HWBIST detected an error. This could be caused by a time-out failure or a detected logic error. </p>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_INT_COMP_FAIL">
+<span class="target" id="group__stl__hwbist_1ga6ab2bf30a0f1e535a75f1a68314c6e65"></span><code class="sig-name descname">STL_HWBIST_INT_COMP_FAIL</code> 0x0010U<a class="headerlink" href="#c.STL_HWBIST_INT_COMP_FAIL" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>HWBIST detected a logic error. </p>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_TO_FAIL">
+<span class="target" id="group__stl__hwbist_1ga8da4076178c230b309e7e626b4ec3a13"></span><code class="sig-name descname">STL_HWBIST_TO_FAIL</code> 0x0020U<a class="headerlink" href="#c.STL_HWBIST_TO_FAIL" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>HWBIST has experienced a time-out failure. </p>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_OVERRUN_FAIL">
+<span class="target" id="group__stl__hwbist_1ga8e0fc181cc25629e13d291cc4ca9f04f"></span><code class="sig-name descname">STL_HWBIST_OVERRUN_FAIL</code> 0x0040U<a class="headerlink" href="#c.STL_HWBIST_OVERRUN_FAIL" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>The HWBIST has run enough micro-runs to meet the configured coverage level but still is not reporting <strong>STL_HWBIST_BIST_DONE</strong> status as expected. </p>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCGCR0">
+<span class="target" id="group__stl__hwbist_1ga78beb06f7df9924294c421e562063988"></span><code class="sig-name descname">HWBIST_O_CSTCGCR0</code> 0x0U<a class="headerlink" href="#c.HWBIST_O_CSTCGCR0" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCGCR1">
+<span class="target" id="group__stl__hwbist_1gaaf21fe3d50d44d83fe46bbbeb863de75"></span><code class="sig-name descname">HWBIST_O_CSTCGCR1</code> 0x4U<a class="headerlink" href="#c.HWBIST_O_CSTCGCR1" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCGCR2">
+<span class="target" id="group__stl__hwbist_1gaf1488cf2f313efcc0d4dffb89da12979"></span><code class="sig-name descname">HWBIST_O_CSTCGCR2</code> 0x8U<a class="headerlink" href="#c.HWBIST_O_CSTCGCR2" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCGCR3">
+<span class="target" id="group__stl__hwbist_1gacacfeed95b4e0f3fafb49a37f6dbb32e"></span><code class="sig-name descname">HWBIST_O_CSTCGCR3</code> 0xCU<a class="headerlink" href="#c.HWBIST_O_CSTCGCR3" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCGCR4">
+<span class="target" id="group__stl__hwbist_1gaaf9e1b4fc324de15e3ba1ce1279c7594"></span><code class="sig-name descname">HWBIST_O_CSTCGCR4</code> 0x10U<a class="headerlink" href="#c.HWBIST_O_CSTCGCR4" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCGCR5">
+<span class="target" id="group__stl__hwbist_1gab839e9ac40b45ee9b150d5eff5b5e897"></span><code class="sig-name descname">HWBIST_O_CSTCGCR5</code> 0x14U<a class="headerlink" href="#c.HWBIST_O_CSTCGCR5" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCGCR6">
+<span class="target" id="group__stl__hwbist_1ga740a5fbc7e9f6f2db97c5a6590b1a592"></span><code class="sig-name descname">HWBIST_O_CSTCGCR6</code> 0x18U<a class="headerlink" href="#c.HWBIST_O_CSTCGCR6" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCGCR7">
+<span class="target" id="group__stl__hwbist_1gaa44f6b28ecfbb121c243a20b361b1b45"></span><code class="sig-name descname">HWBIST_O_CSTCGCR7</code> 0x1CU<a class="headerlink" href="#c.HWBIST_O_CSTCGCR7" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCGCR8">
+<span class="target" id="group__stl__hwbist_1gabcc4ff2be615468a92d9a2cc9f6a7148"></span><code class="sig-name descname">HWBIST_O_CSTCGCR8</code> 0x20U<a class="headerlink" href="#c.HWBIST_O_CSTCGCR8" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCPCNT">
+<span class="target" id="group__stl__hwbist_1ga41e3619eeb01e465130c6e5c7dad7dbe"></span><code class="sig-name descname">HWBIST_O_CSTCPCNT</code> 0x24U<a class="headerlink" href="#c.HWBIST_O_CSTCPCNT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCCONFIG">
+<span class="target" id="group__stl__hwbist_1ga827797070341c5292a8f881c25f80899"></span><code class="sig-name descname">HWBIST_O_CSTCCONFIG</code> 0x28U<a class="headerlink" href="#c.HWBIST_O_CSTCCONFIG" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCSADDR">
+<span class="target" id="group__stl__hwbist_1ga34faa6bfaed9f553e9d56e4b0cf61db9"></span><code class="sig-name descname">HWBIST_O_CSTCSADDR</code> 0x2CU<a class="headerlink" href="#c.HWBIST_O_CSTCSADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCTEST">
+<span class="target" id="group__stl__hwbist_1gaec7d4479cab849558d1ec36777c1afee"></span><code class="sig-name descname">HWBIST_O_CSTCTEST</code> 0x30U<a class="headerlink" href="#c.HWBIST_O_CSTCTEST" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCRET">
+<span class="target" id="group__stl__hwbist_1ga72512004bea372f9f2dadd7d7759e2e7"></span><code class="sig-name descname">HWBIST_O_CSTCRET</code> 0x34U<a class="headerlink" href="#c.HWBIST_O_CSTCRET" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCCRD">
+<span class="target" id="group__stl__hwbist_1gaebdf08a9bd7e78b91211a3da5b505eb9"></span><code class="sig-name descname">HWBIST_O_CSTCCRD</code> 0x38U<a class="headerlink" href="#c.HWBIST_O_CSTCCRD" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTGSTAT">
+<span class="target" id="group__stl__hwbist_1ga2be3c631f9b7bb5445178c8790135cd4"></span><code class="sig-name descname">HWBIST_O_CSTGSTAT</code> 0x40U<a class="headerlink" href="#c.HWBIST_O_CSTGSTAT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCCPCR">
+<span class="target" id="group__stl__hwbist_1gac3f4b155187c03b4352d8e316a19f0b7"></span><code class="sig-name descname">HWBIST_O_CSTCCPCR</code> 0x48U<a class="headerlink" href="#c.HWBIST_O_CSTCCPCR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCCADDR">
+<span class="target" id="group__stl__hwbist_1gae6ecf7ee46d30055c575da129fd6f0c6"></span><code class="sig-name descname">HWBIST_O_CSTCCADDR</code> 0x4CU<a class="headerlink" href="#c.HWBIST_O_CSTCCADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_O_CSTCSEM">
+<span class="target" id="group__stl__hwbist_1gaf6753123dd62fb7f905693a922d12f92"></span><code class="sig-name descname">HWBIST_O_CSTCSEM</code> 0xA0U<a class="headerlink" href="#c.HWBIST_O_CSTCSEM" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.HWBIST_CSTCSEM_SEMAPHORE">
+<span class="target" id="group__stl__hwbist_1ga430fd4c1203fae7346571440a877f897"></span><code class="sig-name descname">HWBIST_CSTCSEM_SEMAPHORE</code> 0x03U<a class="headerlink" href="#c.HWBIST_CSTCSEM_SEMAPHORE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.PIEVECTTABLE_O_NMI">
+<span class="target" id="group__stl__hwbist_1gaeb77069ddbebe6bc6a611360ffee949b"></span><code class="sig-name descname">PIEVECTTABLE_O_NMI</code> ((INT_NMI &gt;&gt; 16) * 2U)<a class="headerlink" href="#c.PIEVECTTABLE_O_NMI" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_MICRO_LIMIT_90">
+<span class="target" id="group__stl__hwbist_1ga6d557b6f72ad8befee95a8840b4f2441"></span><code class="sig-name descname">STL_HWBIST_MICRO_LIMIT_90</code> 750UL<a class="headerlink" href="#c.STL_HWBIST_MICRO_LIMIT_90" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_REF_STACK">
+<span class="target" id="group__stl__hwbist_1ga55530afec5582a97748218e2bbe2fc12"></span><code class="sig-name descname">STL_HWBIST_REF_STACK</code> __asm(&quot; .ref __stack&quot;)<a class="headerlink" href="#c.STL_HWBIST_REF_STACK" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_MOV_SP_STACK">
+<span class="target" id="group__stl__hwbist_1ga184310720ec12491366bb4919d227d1b"></span><code class="sig-name descname">STL_HWBIST_MOV_SP_STACK</code> __asm(&quot; MOV SP, #__stack&quot;)<a class="headerlink" href="#c.STL_HWBIST_MOV_SP_STACK" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_C28OBJ">
+<span class="target" id="group__stl__hwbist_1ga92d51302475b8db656d61914fb977c68"></span><code class="sig-name descname">STL_HWBIST_C28OBJ</code> __asm(&quot; C28OBJ&quot;)<a class="headerlink" href="#c.STL_HWBIST_C28OBJ" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_C28ADDR">
+<span class="target" id="group__stl__hwbist_1ga5883860f3876a377610fdff960849767"></span><code class="sig-name descname">STL_HWBIST_C28ADDR</code> __asm(&quot; C28ADDR&quot;)<a class="headerlink" href="#c.STL_HWBIST_C28ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_C28MAP">
+<span class="target" id="group__stl__hwbist_1gab636e38edd27686da99790008bc04997"></span><code class="sig-name descname">STL_HWBIST_C28MAP</code> __asm(&quot; C28MAP&quot;)<a class="headerlink" href="#c.STL_HWBIST_C28MAP" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_CLRC_PAGE0">
+<span class="target" id="group__stl__hwbist_1gaeb59468b75c263009a31bd5eb3a0c932"></span><code class="sig-name descname">STL_HWBIST_CLRC_PAGE0</code> __asm(&quot; CLRC PAGE0&quot;)<a class="headerlink" href="#c.STL_HWBIST_CLRC_PAGE0" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_MOVW_DP_0">
+<span class="target" id="group__stl__hwbist_1ga8258064b24feed28a4e3b31007581b92"></span><code class="sig-name descname">STL_HWBIST_MOVW_DP_0</code> __asm(&quot; MOVW DP,#0&quot;)<a class="headerlink" href="#c.STL_HWBIST_MOVW_DP_0" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_CLRC_OVM">
+<span class="target" id="group__stl__hwbist_1ga298a28bfa3d41e6ae84384895c58b2b4"></span><code class="sig-name descname">STL_HWBIST_CLRC_OVM</code> __asm(&quot; CLRC OVM&quot;)<a class="headerlink" href="#c.STL_HWBIST_CLRC_OVM" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_SPM_0">
+<span class="target" id="group__stl__hwbist_1ga748a6b4806ef27d29c5fa4b6f1a35e16"></span><code class="sig-name descname">STL_HWBIST_SPM_0</code> __asm(&quot; SPM 0&quot;)<a class="headerlink" href="#c.STL_HWBIST_SPM_0" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_REF_HANDLE_RESET_FXN">
+<span class="target" id="group__stl__hwbist_1ga7bb1ccdf9b7c11b6f0f6c0b53aacdec1"></span><code class="sig-name descname">STL_HWBIST_REF_HANDLE_RESET_FXN</code> __asm(&quot; .ref STL_HWBIST_handleReset&quot;)<a class="headerlink" href="#c.STL_HWBIST_REF_HANDLE_RESET_FXN" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_HWBIST_LCR_HANDLE_RESET_FXN">
+<span class="target" id="group__stl__hwbist_1gaf247f6a28721daa0f4589b760b68b1be"></span><code class="sig-name descname">STL_HWBIST_LCR_HANDLE_RESET_FXN</code> __asm(&quot; LCR STL_HWBIST_handleReset&quot;)<a class="headerlink" href="#c.STL_HWBIST_LCR_HANDLE_RESET_FXN" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Enums</p>
+<dl class="cpp enum">
+<dt id="_CPPv416STL_HWBIST_Error">
+<span id="_CPPv316STL_HWBIST_Error"></span><span id="_CPPv216STL_HWBIST_Error"></span><span class="target" id="group__stl__hwbist_1ga389245d4227f42fd72fe9799378a22c4"></span><em class="property">enum </em><code class="sig-name descname">STL_HWBIST_Error</code><a class="headerlink" href="#_CPPv416STL_HWBIST_Error" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Values that must be used as parameter to <a class="reference internal" href="#group__stl__hwbist_1ga9572fe546bf1841f3fc30f5d2e418b13"><span class="std std-ref">STL_HWBIST_injectError()</span></a> and <a class="reference internal" href="#group__stl__hwbist_1ga611cab1c324ff007990b027ba3785823"><span class="std std-ref">STL_HWBIST_runFull()</span></a> in order to specify the type of error to inject before executing HWBIST. </p>
+<p><em>Values:</em></p>
+<dl class="cpp enumerator">
+<dt id="_CPPv419STL_HWBIST_NO_ERROR">
+<span id="_CPPv319STL_HWBIST_NO_ERROR"></span><span id="_CPPv219STL_HWBIST_NO_ERROR"></span><span class="target" id="group__stl__hwbist_1gga389245d4227f42fd72fe9799378a22c4ab327ddbb3b4d7af77be3eb01f072d227"></span><code class="sig-name descname">STL_HWBIST_NO_ERROR</code> = 0x0000<a class="headerlink" href="#_CPPv419STL_HWBIST_NO_ERROR" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>No error. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv418STL_HWBIST_TIMEOUT">
+<span id="_CPPv318STL_HWBIST_TIMEOUT"></span><span id="_CPPv218STL_HWBIST_TIMEOUT"></span><span class="target" id="group__stl__hwbist_1gga389245d4227f42fd72fe9799378a22c4a7ec143c5edb37dc8216123a8028d9086"></span><code class="sig-name descname">STL_HWBIST_TIMEOUT</code> = 0x000A<a class="headerlink" href="#_CPPv418STL_HWBIST_TIMEOUT" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Time-out error. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv424STL_HWBIST_FINAL_COMPARE">
+<span id="_CPPv324STL_HWBIST_FINAL_COMPARE"></span><span id="_CPPv224STL_HWBIST_FINAL_COMPARE"></span><span class="target" id="group__stl__hwbist_1gga389245d4227f42fd72fe9799378a22c4a52cef603d38a3926550c79078ef8716e"></span><code class="sig-name descname">STL_HWBIST_FINAL_COMPARE</code> = 0x00A0<a class="headerlink" href="#_CPPv424STL_HWBIST_FINAL_COMPARE" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Final MISR compare error. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv419STL_HWBIST_NMI_TRAP">
+<span id="_CPPv319STL_HWBIST_NMI_TRAP"></span><span id="_CPPv219STL_HWBIST_NMI_TRAP"></span><span class="target" id="group__stl__hwbist_1gga389245d4227f42fd72fe9799378a22c4abc8f4c0a6b4ab1e0bbcb1ca060cbb87c"></span><code class="sig-name descname">STL_HWBIST_NMI_TRAP</code> = 0x0A00<a class="headerlink" href="#_CPPv419STL_HWBIST_NMI_TRAP" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>NMI trap error. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv422STL_HWBIST_LOGIC_FAULT">
+<span id="_CPPv322STL_HWBIST_LOGIC_FAULT"></span><span id="_CPPv222STL_HWBIST_LOGIC_FAULT"></span><span class="target" id="group__stl__hwbist_1gga389245d4227f42fd72fe9799378a22c4a02d8c30e34e0666cedda2fa53bbfacc2"></span><code class="sig-name descname">STL_HWBIST_LOGIC_FAULT</code> = 0x2000<a class="headerlink" href="#_CPPv422STL_HWBIST_LOGIC_FAULT" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Logic error. </p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="cpp enum">
+<dt id="_CPPv419STL_HWBIST_Coverage">
+<span id="_CPPv319STL_HWBIST_Coverage"></span><span id="_CPPv219STL_HWBIST_Coverage"></span><span class="target" id="group__stl__hwbist_1gae8f8e2e1414b9c4ce8f9a1e022715dc3"></span><em class="property">enum </em><code class="sig-name descname">STL_HWBIST_Coverage</code><a class="headerlink" href="#_CPPv419STL_HWBIST_Coverage" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Values that must be used as a parameter to <a class="reference internal" href="#group__stl__hwbist_1ga7cb3c38cc64da3c1bb84dae4947e9a80"><span class="std std-ref">STL_HWBIST_init()</span></a> in order to initialize the HWBIST engine before a micro-run for a specific target coverage. Note that not all devices support multiple coverage levels. </p>
+<p><em>Values:</em></p>
+<dl class="cpp enumerator">
+<dt id="_CPPv417STL_HWBIST_90_LOS">
+<span id="_CPPv317STL_HWBIST_90_LOS"></span><span id="_CPPv217STL_HWBIST_90_LOS"></span><span class="target" id="group__stl__hwbist_1ggae8f8e2e1414b9c4ce8f9a1e022715dc3a394e0e256b1000eb2abf7b0d5a05042d"></span><code class="sig-name descname">STL_HWBIST_90_LOS</code> = 0x0001<a class="headerlink" href="#_CPPv417STL_HWBIST_90_LOS" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>90% launch-on-shift </p>
+</dd></dl>
+
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt>
+<span class="target" id="group__stl__hwbist_1ga41ddfdb27cdab06306b8d36f6cbdf0da"></span><code class="sig-name descname">__interrupt void STL_HWBIST_errorNMIISR(void)</code></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv418STL_HWBIST_runFullK16STL_HWBIST_Error">
+<span id="_CPPv318STL_HWBIST_runFullK16STL_HWBIST_Error"></span><span id="_CPPv218STL_HWBIST_runFullK16STL_HWBIST_Error"></span><span id="STL_HWBIST_runFull__STL_HWBIST_ErrorC"></span><span class="target" id="group__stl__hwbist_1ga611cab1c324ff007990b027ba3785823"></span>uint16_t <code class="sig-name descname">STL_HWBIST_runFull</code><span class="sig-paren">(</span><em class="property">const</em> <a class="reference internal" href="#_CPPv416STL_HWBIST_Error" title="STL_HWBIST_Error">STL_HWBIST_Error</a> <em>errorType</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv418STL_HWBIST_runFullK16STL_HWBIST_Error" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Performs a hardware built-in self-test of the CPU under test. </p>
+<p><p>This function initializes the HWBIST engine and then injects the </p>
+<strong>errorType</strong>. It also registers the <a class="reference internal" href="#group__stl__hwbist_1ga41ddfdb27cdab06306b8d36f6cbdf0da"><span class="std std-ref">STL_HWBIST_errorNMIISR()</span></a> as the NMI vector. It then performs a full hardware built-in self-test achieving the 90% launch-on-shift coverage after STL_HWBIST_MICRO_LIMIT_90 micro-runs. If there is a failure in the HWBIST, then a global error flag will be set and the return value will specify a failure. Additionally, if the coverage is not achieved in the expected number of micro-runs, then the test will fail due to an overrun. Before returning, the function will restore the previous NMI vector.<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">errorType</span></code>: is an enumerated type <strong>STL_HWBIST_Error</strong> which specifies the type of error to inject before executing a full run of HWBIST test.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>There is a corner case where a spurious CPU Timer 1 or CPU Timer 2 interrupt may be triggered when HWBIST completes. This test contains a workaround which clears the TIE bits of Timer 1 and 2 before starting HWBIST interrupt logging and restores them after HWBIST runs.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>If the HWBIST full run test passes with no errors within the expected number of micro-runs, then this function returns the status of the HWBIST and the value will be a bitwise OR of <strong>STL_HWBIST_BIST_DONE</strong>, and <strong>STL_HWBIST_MACRO_DONE</strong>. If the test fails, then the status of the HWBIST and the return value of the function will have contain a bitwise OR of some combination of the following values: <strong>STL_HWBIST_NMI</strong>, <strong>STL_HWBIST_BIST_FAIL</strong>, STL_HWBIST_INT_COMP_FAIL, <strong>STL_HWBIST_TO_FAIL</strong>, and <strong>STL_HWBIST_OVERRUN_FAIL</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv419STL_HWBIST_runMicrov">
+<span id="_CPPv319STL_HWBIST_runMicrov"></span><span id="_CPPv219STL_HWBIST_runMicrov"></span><span id="STL_HWBIST_runMicro__void"></span><span class="target" id="group__stl__hwbist_1ga34512ab366088a0b90d11c321c5b5f07"></span>uint16_t <code class="sig-name descname">STL_HWBIST_runMicro</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv419STL_HWBIST_runMicrov" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Performs a micro-run of the hardware built-in self-test of the CPU under test. </p>
+<p>This function expects the HWBIST engine to already be initialized with <a class="reference internal" href="#group__stl__hwbist_1ga7cb3c38cc64da3c1bb84dae4947e9a80"><span class="std std-ref">STL_HWBIST_init()</span></a> before it is called. This function performs a HWBIST micro-run and returns its status. Before returning, the function will also restore the previous NMI vector.</p>
+<p>In order to achieve 90% coverage, the user needs to initialize the HWBIST controller for 90% launch-on-shift coverage and then execute <em>STL_HWBIST_MICRO_LIMIT_90</em> micro-runs. The HWBIST will complete in <em>STL_HWBIST_MICRO_LIMIT_90</em> micro-runs if there are no detected faults.</p>
+<p><dl>
+<dt><strong>Note</strong></dt><dd><p>This function performs a HWBIST micro-run and is designed to be used as a periodic self-test or PEST.</p>
+<p>There is a corner case where a spurious CPU Timer 1 or CPU Timer 2 interrupt may be triggered when HWBIST completes. This test contains a workaround which clears the TIE bits of Timer 1 and 2 before starting HWBIST interrupt logging and restores them after HWBIST runs.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>This function returns the status of the HWBIST after the micro-run executes. If the HWBIST micro-run test passes with no errors, then the value will be either <strong>STL_HWBIST_MACRO_DONE</strong> or a bitwise OR of <strong>STL_HWBIST_BIST_DONE</strong> | <strong>STL_HWBIST_MACRO_DONE</strong>. <strong>STL_HWBIST_BIST_DONE</strong> should be be set after the expected number of micro-runs have been executed to reach the configured coverage level. If the test fails, then the status of the HWBIST and the return value of the function will have contain a bitwise OR of some combination of the following values: <strong>STL_HWBIST_NMI</strong>, <strong>STL_HWBIST_BIST_FAIL</strong>, <strong>STL_HWBIST_INT_COMP_FAIL</strong>, and <strong>STL_HWBIST_TO_FAIL</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv425STL_HWBIST_restoreContextv">
+<span id="_CPPv325STL_HWBIST_restoreContextv"></span><span id="_CPPv225STL_HWBIST_restoreContextv"></span><span id="STL_HWBIST_restoreContext__void"></span><span class="target" id="group__stl__hwbist_1gac248aa22ae3535e52bee95639ace2cdf"></span>void <code class="sig-name descname">STL_HWBIST_restoreContext</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv425STL_HWBIST_restoreContextv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Begins the context restore after a CPU reset after a HWBIST micro-run. </p>
+<p>This function should not be called by the user, but must be placed at the beginning of RAMM0, memory address 0x0000. After a HWBIST micro-run completes, the CPU will reset and begin executing instructions from 0x0000. The user is responsible for placing this function at memory address 0x0000. This can be done using the linker command file and program sections.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv415STL_HWBIST_initK19STL_HWBIST_Coverage">
+<span id="_CPPv315STL_HWBIST_initK19STL_HWBIST_Coverage"></span><span id="_CPPv215STL_HWBIST_initK19STL_HWBIST_Coverage"></span><span id="STL_HWBIST_init__STL_HWBIST_CoverageC"></span><span class="target" id="group__stl__hwbist_1ga7cb3c38cc64da3c1bb84dae4947e9a80"></span>void <code class="sig-name descname">STL_HWBIST_init</code><span class="sig-paren">(</span><em class="property">const</em> <a class="reference internal" href="#_CPPv419STL_HWBIST_Coverage" title="STL_HWBIST_Coverage">STL_HWBIST_Coverage</a> <em>coverage</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv415STL_HWBIST_initK19STL_HWBIST_Coverage" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Initializes the HWBIST engine for operation. </p>
+<p><p>This function initializes the HWBIST engine for the specified level of coverage. This function is intended to be used with </p>
+<a class="reference internal" href="#group__stl__hwbist_1ga34512ab366088a0b90d11c321c5b5f07"><span class="std std-ref">STL_HWBIST_runMicro()</span></a>. This function should be called once to initialize the HWBIST and not called again until the HWBIST is done which is indicated by a return value of <strong>STL_HWBIST_BIST_DONE</strong> as this function resets the HWBIST engine.<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">coverage</span></code>: is an enumerated type <strong>STL_HWBIST_Coverage</strong> which specifies the coverage to achieve.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv422STL_HWBIST_injectErrorK16STL_HWBIST_Error">
+<span id="_CPPv322STL_HWBIST_injectErrorK16STL_HWBIST_Error"></span><span id="_CPPv222STL_HWBIST_injectErrorK16STL_HWBIST_Error"></span><span id="STL_HWBIST_injectError__STL_HWBIST_ErrorC"></span><span class="target" id="group__stl__hwbist_1ga9572fe546bf1841f3fc30f5d2e418b13"></span><em class="property">static</em> void <code class="sig-name descname">STL_HWBIST_injectError</code><span class="sig-paren">(</span><em class="property">const</em> <a class="reference internal" href="#_CPPv416STL_HWBIST_Error" title="STL_HWBIST_Error">STL_HWBIST_Error</a> <em>errorType</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv422STL_HWBIST_injectErrorK16STL_HWBIST_Error" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Injects an error into the HWBIST engine for operation. </p>
+<p><p>This function injects an error into the HWBIST using the HWBIST registers.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">errorType</span></code>: is an enumerated type <strong>STL_HWBIST_Error</strong> which specifies the error to inject.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>This function should be called after <a class="reference internal" href="#group__stl__hwbist_1ga7cb3c38cc64da3c1bb84dae4947e9a80"><span class="std std-ref">STL_HWBIST_init()</span></a> because <a class="reference internal" href="#group__stl__hwbist_1ga7cb3c38cc64da3c1bb84dae4947e9a80"><span class="std std-ref">STL_HWBIST_init()</span></a> resets the HWBIST engine and initializes the test.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="stl_crc.html" class="btn btn-neutral float-left" title="CRC API Functions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="stl_march.html" class="btn btn-neutral float-right" title="March13N Test API Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

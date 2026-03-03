@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(spifsi_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","spifsi"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/spifsi",
+		"description": "SPI to FSI communication"
+	}
+]

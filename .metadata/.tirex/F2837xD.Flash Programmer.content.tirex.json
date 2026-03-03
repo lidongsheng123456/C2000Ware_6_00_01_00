@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(usb_flash_programmer_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","flash programmers","usb flash programmer"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/flash_programmers/usb_flash_programmer",
+		"description": "Texas Instruments C2000 USB Flash Programmer Example Package"
+	}
+]

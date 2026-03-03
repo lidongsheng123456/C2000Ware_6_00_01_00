@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(third_party_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","third_party","Explore Directory"],
+		"name": "f2837xs",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2837xS"],
+		"location": "$(utilities_path)/third_party/f2837xs",
+		"description": ""
+	}
+]

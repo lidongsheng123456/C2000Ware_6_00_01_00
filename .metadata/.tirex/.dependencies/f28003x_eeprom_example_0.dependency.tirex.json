@@ -1,0 +1,22 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28003x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28003x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28003x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28003x/common/source/f28003x_codestartbranch.asm -> device/f28003x_codestartbranch.asm",
+            "+../../../../../device_support/f28003x/common/targetConfigs/TMS320F280039C.ccxml -> targetConfigs/TMS320F280039C.ccxml",
+            "+../../../../../device_support/f28003x/common/targetConfigs/TMS320F280039C_LaunchPad.ccxml -> targetConfigs/TMS320F280039C_LaunchPad.ccxml",
+            "+../F28003x_EEPROM.c -> F28003x_EEPROM.c",
+            "+../F28003x_EEPROM_Example.c -> F28003x_EEPROM_Example.c",
+            "+../EEPROM_Config.h -> EEPROM_Config.h",
+            "+../flash_programming_f28003x.h -> flash_programming_f28003x.h",
+            "+../28003x_eeprom_lnk_CPU1_FLASH.cmd -> 28003x_eeprom_lnk_CPU1_FLASH.cmd",
+            "+../28003x_eeprom_lnk_CPU1_RAM.cmd -> 28003x_eeprom_lnk_CPU1_RAM.cmd",
+            "+../../../driverlib/sysctl.c -> sysctl.c",
+            "+../../../driverlib/sysctl.h -> sysctl.h",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../libraries/flash_api/f28003x/lib/FAPI_F28003x_EABI_v1.58.10.lib -> FAPI_F28003x_EABI_v1.58.10.lib"
+        ]
+    }
+]

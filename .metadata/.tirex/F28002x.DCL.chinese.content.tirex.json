@@ -1,0 +1,47 @@
+[
+	{
+		"categories": [ ["$(dcl_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","控制","DCL","浏览目录","cmd"],
+		"name": "F280025_DCL.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/control/DCL/c28/cmd/F280025_DCL.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","控制","DCL","浏览目录","cmd"],
+		"name": "F280025_stdmem.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/control/DCL/c28/cmd/F280025_stdmem.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_examples_NLPID_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","控制","DCL","浏览目录","examples","NLPID","CCS"],
+		"name": "F280025_NLPID.projectspec",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/NLPID/CCS/F280025_NLPID.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","控制","DCL","示例"],
+		"name": "F280025_NLPID",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/NLPID/CCS/F280025_NLPID.projectspec",
+		"description": ""
+	}
+]

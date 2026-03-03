@@ -1,0 +1,341 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Self-Test Application &mdash; F28004x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28004x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="next" title="STA_Tests Functions" href="sta_tests.html"/>
+        <link rel="prev" title="Utilities API Functions" href="../library/stl_util.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28004x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../library/index.html">Software Diagnostic Library</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Self-Test Application</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#getting-started">Getting Started</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#example-behavior">Example Behavior</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#sta-utility-functions">STA Utility Functions</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="sta_tests.html">STA_Tests Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_timer.html">STA_Timer Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_comm.html">STA_Comm Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_util.html">STA_Util Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_user.html">STA_User Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28004x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+      <li>Self-Test Application</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="self-test-application">
+<span id="sta"></span><h1>Self-Test Application<a class="headerlink" href="#self-test-application" title="Permalink to this headline">¶</a></h1>
+<p>This section will describe the Self-Test Application (or STA) example project
+delivered with the diagnostic library. The STA is an example which provides a
+demonstration of the SDL modules and diagnostic functions.</p>
+<p>The STA is designed to act as an example application which configures the
+system and calls the SDL APIs to perform the safety diagnostic tests
+made available in the diagnostic library. The STA is not intended to limit the
+customer to any implementation of safety diagnostic functions. Instead, it is
+intended to aid integration of the SDL into the user’s end application or
+system by providing a demonstration of how to use the library. It is the
+responsibility of the system integrator to meet any and all safety compliance
+standards in their end application.</p>
+<p>The STA has been tested on the controlCARD and docking station.</p>
+<div class="section" id="getting-started">
+<h2>Getting Started<a class="headerlink" href="#getting-started" title="Permalink to this headline">¶</a></h2>
+<p>The Code Composer Studio project containing the STA can be imported into CCS
+by going to <strong>Project</strong> -&gt; <strong>Import CCS Projects</strong>… and browsing to the
+search directory below.</p>
+<p><code class="docutils literal notranslate"><span class="pre">&lt;C2000Ware_install&gt;\libraries\diagnostic\&lt;device&gt;\examples\test_application</span></code></p>
+<p>Right click on the newly imported project in the Project Explorer pane and
+select <strong>Build Project</strong>. This will build the default RAM configuration of
+the project. The project provides several other build configurations for
+different levels of optimization and running the application from Flash, but
+the RAM configuration is a good starting point for getting familiar with the STA.</p>
+<p>Connect and power your controlCARD according to the controlCARD info sheet in
+directory</p>
+<p><code class="docutils literal notranslate"><span class="pre">&lt;C2000Ware_install&gt;\boards\controlCARDs\</span></code></p>
+<p>The STA uses the SCIA module to communicate test progress and results through
+the controlCARD’s USB-to-UART adapter. Before running the application, set up
+a terminal session with 9600 baud rate, 8-N-1. Note that CCS contains a terminal
+window that can be accessed by going to <strong>View</strong> -&gt; <strong>Terminal</strong>.</p>
+<p>With the test application project selected in the Project Explorer, go to <strong>Run</strong>
+-&gt; <strong>Debug</strong>. This will launch a debug session using the .ccxml to which the
+project is linked. By default, the XDS100v2 is used as this is the on-board debug
+probe for the controlCARD.</p>
+<p>Run the application. In the terminal, you should see a looping message indicating
+test cases passing.</p>
+<div class="figure align-center" id="id1">
+<a class="reference internal image-reference" href="../_images/terminal.jpg"><img alt="../_images/terminal.jpg" src="../_images/terminal.jpg" style="width: 329.0px; height: 408.0px;" /></a>
+<p class="caption"><span class="caption-number">Fig. 2 </span><span class="caption-text">Passing Terminal Output</span><a class="headerlink" href="#id1" title="Permalink to this image">¶</a></p>
+</div>
+</div>
+<div class="section" id="example-behavior">
+<h2>Example Behavior<a class="headerlink" href="#example-behavior" title="Permalink to this headline">¶</a></h2>
+<p>Most tests will display a PASS message in the terminal when they execute
+successfully with error injection disabled and display a FAIL message when they
+execute successfully when error injection is enabled. To toggle error injection,
+add the <em>enableErrorInject</em> variable to the CCS Expressions view. Setting its
+value to 1 will enable error injection. Setting it back to 0 will disable it.</p>
+<p>The STA has built in profiling code for measuring cycle counts of the
+library functions as they are used by the STA. This functionality is turned on
+by default and uses CPU Timer 1 to capture time elapsed and records the result
+to an array called <em>STA_Tests_cycleCounts</em> which can be viewed in the CCS
+Expressions view.</p>
+<p>The profiling can be turned off by changing the value of macro
+<strong>STA_UTIL_PROFILE</strong> to 0 and recompiling. More details about the functions used
+for profiling can be found in the <a class="reference internal" href="../profiling.html#profiling"><span class="std std-ref">Integration Notes</span></a> section.</p>
+<p>Note that it is not possible to inject an error for the all tests. In particular,
+the <strong>STA_MARCH</strong> and <strong>STA_MARCH_CAN</strong> tests are expected to return PASS even when
+<em>enableErrorInject</em> is set. The core API used by these tests is <strong>STL_March_testRAM()</strong>.
+This function performs the March13n algorithm on the RAM memory addresses
+specified without a copy and restore of their original contents unlike
+<strong>STA_MARCH_COPY</strong> and <strong>STA_MARCH_CAN_COPY</strong>. Since the first operation performed
+on the memory as part of the algorithm is a write which triggers a recalculation
+of the parity or ECC, any error injected prior to running the test will be
+overwritten before it can be detected.</p>
+</div>
+<div class="section" id="sta-utility-functions">
+<h2>STA Utility Functions<a class="headerlink" href="#sta-utility-functions" title="Permalink to this headline">¶</a></h2>
+<p>This section provides an API reference guide for the utility functions that are
+part of the STA project.</p>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="sta_tests.html">STA_Tests Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sta_timer.html">STA_Timer Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sta_comm.html">STA_Comm Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sta_util.html">STA_Util Functions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sta_user.html">STA_User Functions</a></li>
+</ul>
+</div>
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../library/stl_util.html" class="btn btn-neutral float-left" title="Utilities API Functions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="sta_tests.html" class="btn btn-neutral float-right" title="STA_Tests Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

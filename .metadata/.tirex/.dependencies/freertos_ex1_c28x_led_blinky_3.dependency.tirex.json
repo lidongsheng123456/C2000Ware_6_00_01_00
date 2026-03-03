@@ -1,0 +1,23 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28003x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28003x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28003x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28003x/common/targetConfigs/TMS320F280039C.ccxml -> targetConfigs/TMS320F280039C.ccxml",
+            "+../../../../../device_support/f28003x/common/cmd/28003x_generic_ram_lnk.cmd -> 28003x_generic_ram_lnk.cmd",
+            "+../../../../../device_support/f28003x/common/cmd/28003x_generic_flash_lnk.cmd -> 28003x_generic_flash_lnk.cmd",
+            "+../../../../../driverlib/f28003x/driverlib -> device/driverlib",
+            "+../../../../../device_support/f28003x/common/source/f28003x_codestartbranch.asm -> device/f28003x_codestartbranch.asm",
+            "+../../../../../driverlib/f28003x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../freertos_ex1_c28x_led_blinky.c -> freertos_ex1_c28x_led_blinky.c",
+            "+../FreeRTOSConfig.h -> FreeRTOSConfig.h",
+            "+../../../Source/tasks.c -> FreeRTOS/tasks.c",
+            "+../../../Source/queue.c -> FreeRTOS/queue.c",
+            "+../../../Source/list.c -> FreeRTOS/list.c",
+            "+../../../Source/portable/CCS/C2000_C28x/port.c -> FreeRTOS/port/port.c",
+            "+../../../Source/portable/CCS/C2000_C28x/portasm.asm -> FreeRTOS/port/portasm.asm",
+            "+../../../Source/portable/CCS/C2000_C28x/portmacro.h -> FreeRTOS/port/portmacro.h"
+        ]
+    }
+]

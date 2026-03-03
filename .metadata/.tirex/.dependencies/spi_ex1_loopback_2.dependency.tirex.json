@@ -1,0 +1,24 @@
+[
+    {
+        "files": [
+            "+../../../common/source/f28002x_codestartbranch.asm -> f28002x_codestartbranch.asm",
+            "+../../../common/source/f28002x_defaultisr.c -> f28002x_defaultisr.c",
+            "+../../../common/source/f28002x_adc.c -> f28002x_adc.c",
+            "+../../../common/source/f28002x_epwm.c -> f28002x_epwm.c",
+            "+../../../common/source/f28002x_cputimers.c -> f28002x_cputimers.c",
+            "+../../../common/source/f28002x_dma.c -> f28002x_dma.c",
+            "+../../../common/source/f28002x_gpio.c -> f28002x_gpio.c",
+            "+../../../common/source/f28002x_piectrl.c -> f28002x_piectrl.c",
+            "+../../../common/source/f28002x_pievect.c -> f28002x_pievect.c",
+            "+../../../common/source/f28002x_sysctrl.c -> f28002x_sysctrl.c",
+            "+../../../common/source/f28002x_usdelay.asm -> f28002x_usdelay.asm",
+            "+../../../common/source/f28002x_tempsensorconv.c -> f28002x_tempsensorconv.c",
+            "+../../../headers/cmd/f28002x_headers_nonbios.cmd -> f28002x_headers_nonbios.cmd",
+            "+../../../headers/source/f28002x_globalvariabledefs.c -> f28002x_globalvariabledefs.c",
+            "+../../../common/targetConfigs/TMS320F280025C.ccxml -> targetConfigs/TMS320F280025C.ccxml",
+            "+../../../common/cmd/28002x_generic_ram_lnk.cmd -> 28002x_generic_ram_lnk.cmd",
+            "+../../../common/cmd/28002x_generic_flash_lnk.cmd -> 28002x_generic_flash_lnk.cmd",
+            "+../spi_ex1_loopback.c -> spi_ex1_loopback.c"
+        ]
+    }
+]

@@ -1,0 +1,58 @@
+[
+	{
+		"categories": [ ["$(dcl_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","cmd"],
+		"name": "F280049_DCL.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/control/DCL/c28/cmd/F280049_DCL.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","cmd"],
+		"name": "F280049_ERAD.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/control/DCL/c28/cmd/F280049_ERAD.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","cmd"],
+		"name": "F280049_stdmem.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/control/DCL/c28/cmd/F280049_stdmem.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","examples"],
+		"name": "F280049_ERAD",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/F280049_ERAD",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Examples"],
+		"name": "F280049_ERAD",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/F280049_ERAD/CCS/F280049_ERAD.projectspec",
+		"description": ""
+	}
+]

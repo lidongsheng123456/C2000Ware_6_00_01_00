@@ -1,0 +1,30 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/flash_api/f28002x/lib/FlashAPI_F28002x_FPU32.lib -> FlashAPI_F28002x_FPU32.lib",
+            "+../../../../../device_support/f28002x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28002x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28002x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28002x/common/targetConfigs/TMS320F280025C.ccxml -> targetConfigs/TMS320F280025C.ccxml",
+            "+../../../../../device_support/f28002x/common/cmd/28002x_generic_ram_lnk.cmd -> 28002x_generic_ram_lnk.cmd",
+            "+../../../../../device_support/f28002x/common/cmd/28002x_lfu_flash_kernel_lnk.cmd -> 28002x_lfu_flash_kernel_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../../../../../libraries/boot_rom/f28002x/rev0/rom_sources/F28002x_ROM/bootROM/include/cpu1bootrom.h -> cpu1bootrom.h",
+            "+../flash_programming_f28002x.h -> flash_programming_f28002x.h",
+            "+../flash_kernel_ex3_ldfu.c -> flash_kernel_ex3_ldfu.c",
+            "+../flash_kernel_ex3_ldfu.h -> flash_kernel_ex3_ldfu.h",
+            "+../flash_kernel_ex3_codestartbranch.asm -> flash_kernel_ex3_codestartbranch.asm",
+            "+../flash_kernel_ex3_sci_flash_kernel.c -> flash_kernel_ex3_sci_flash_kernel.c",
+            "+../flash_kernel_ex3_boot.c -> flash_kernel_ex3_boot.c",
+            "+../flash_kernel_ex3_erase.c -> flash_kernel_ex3_erase.c",
+            "+../flash_kernel_ex3_erase.h -> flash_kernel_ex3_erase.h",
+            "+../flash_kernel_ex3_sci_get_function.c -> flash_kernel_ex3_sci_get_function.c",
+            "+../flash_kernel_ex3_verify.h -> flash_kernel_ex3_verify.h",
+            "+../flash_kernel_ex3_verify.c -> flash_kernel_ex3_verify.c",
+            "+../flash_kernel_ex3_sci_boot.c -> flash_kernel_ex3_sci_boot.c",
+            "+../flash_kernel_ex3_commands.h -> flash_kernel_ex3_commands.h",
+            "+../../../driverlib/dcsm.c -> dcsm.c"
+        ]
+    }
+]

@@ -1,0 +1,28 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/flash_api/f28p55x/lib/FAPI_F28P55x_EABI_v4.00.00.lib -> FAPI_F28P55x_EABI_v4.00.00.lib",
+            "+../../../../../device_support/f28p55x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28p55x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28p55x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../28p55x_flash_kernel_ex3.cmd -> 28p55x_flash_kernel_ex3.cmd",
+            "+../flash_programming_f28p55x.h -> flash_programming_f28p55x.h",
+            "+../cpu1bootrom.h -> cpu1bootrom.h",
+            "+../cpu1brom_boot_modes.h -> cpu1brom_boot_modes.h",
+            "+../flash_kernel_ex3_codestartbranch.asm -> flash_kernel_ex3_codestartbranch.asm",
+            "+../f28p55x_flash_kernel_ex3_sci_flash_kernel.c -> f28p55x_flash_kernel_ex3_sci_flash_kernel.c",
+            "+../f28p55x_flash_kernel_ex3_boot.c -> f28p55x_flash_kernel_ex3_boot.c",
+            "+../f28p55x_flash_kernel_ex3_erase.c -> f28p55x_flash_kernel_ex3_erase.c",
+            "+../f28p55x_flash_kernel_ex3_erase.h -> f28p55x_flash_kernel_ex3_erase.h",
+            "+../f28p55x_flash_kernel_ex3_sci_get_function.c -> f28p55x_flash_kernel_ex3_sci_get_function.c",
+            "+../f28p55x_flash_kernel_ex3_verify.h -> f28p55x_flash_kernel_ex3_verify.h",
+            "+../f28p55x_flash_kernel_ex3_verify.c -> f28p55x_flash_kernel_ex3_verify.c",
+            "+../f28p55x_flash_kernel_ex3_sci_boot.c -> f28p55x_flash_kernel_ex3_sci_boot.c",
+            "+../flash_kernel_ex3_commands.h -> flash_kernel_ex3_commands.h",
+            "+../../../driverlib/dcsm.c -> dcsm.c"
+        ]
+    }
+]

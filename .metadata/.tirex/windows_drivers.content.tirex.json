@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(windows_drivers_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","windows drivers"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/windows_drivers",
+		"description": ""
+	}
+]

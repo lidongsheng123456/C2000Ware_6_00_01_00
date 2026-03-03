@@ -1,0 +1,23 @@
+[
+    {
+        "files": [
+            "+../../../../common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../common/include/device.h -> device/device.h",
+            "+../../../../common/source/device.c -> device/device.c",
+            "+../../../../common/source/f28p65x_codestartbranch.asm -> f28p65x_codestartbranch.asm",
+            "+../../../../common/source/f28p65x_defaultisr.c -> f28p65x_defaultisr.c",
+            "+../../../../common/source/f28p65x_gpio.c -> f28p65x_gpio.c",
+            "+../../../../common/source/f28p65x_piectrl.c -> f28p65x_piectrl.c",
+            "+../../../../common/source/f28p65x_pievect.c -> f28p65x_pievect.c",
+            "+../../../../common/source/f28p65x_sysctrl.c -> f28p65x_sysctrl.c",
+            "+../../../../common/source/f28p65x_usdelay.asm -> f28p65x_usdelay.asm",
+            "+../../../../headers/source/f28p65x_globalvariabledefs.c -> f28p65x_globalvariabledefs.c",
+            "+../../../../common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../../../../common/cmd/28p65x_generic_ram_lnk_cpu1.cmd -> 28p65x_generic_ram_lnk_cpu1.cmd",
+            "+../../../../common/cmd/28p65x_generic_flash_lnk_cpu1.cmd -> 28p65x_generic_flash_lnk_cpu1.cmd",
+            "+../../../../../../driverlib/f28p65x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../driverlib/f28p65x/driverlib -> device/driverlib",
+            "+../empty_bitfield_driverlib_main.c -> empty_bitfield_driverlib_main.c"
+        ]
+    }
+]

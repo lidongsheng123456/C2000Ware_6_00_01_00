@@ -1,0 +1,370 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Oscillator HRPWM API Functions &mdash; F28004x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28004x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Software Diagnostic Library" href="index.html"/>
+        <link rel="next" title="PIE RAM API Functions" href="stl_pie_ram.html"/>
+        <link rel="prev" title="Oscillator CPU Timer API Functions" href="stl_osc_ct.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28004x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Software Diagnostic Library</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#overview-of-the-library">Overview of the Library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#using-the-library">Using the Library</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#library-modules">Library Modules</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="stl_can_ram.html">CAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_cpu_reg.html">CPU Registers Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_march.html">March13N Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">Oscillator HRPWM API Functions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#module-details">Module Details</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#error-injection">Error Injection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id1">Module Details</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="stl_pie_ram.html">PIE RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_util.html">Utilities API Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28004x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Software Diagnostic Library</a> &raquo;</li>
+      <li>Oscillator HRPWM API Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="oscillator-hrpwm-api-functions">
+<span id="stl-osc-hr"></span><h1>Oscillator HRPWM API Functions<a class="headerlink" href="#oscillator-hrpwm-api-functions" title="Permalink to this headline">¶</a></h1>
+<div class="section" id="module-details">
+<h2>Module Details<a class="headerlink" href="#module-details" title="Permalink to this headline">¶</a></h2>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">source/stl_osc_hr.c</span></code>, with
+<code class="docutils literal notranslate"><span class="pre">include/stl_osc_hr.h</span></code> containing the API declarations for use by
+applications.</p>
+<p>Note that the Dual-Clock Compare (DCC) hardware diagnostic is the recommended
+method for Clock checks. However, the STL_OSC_CT or STL_OSC_HR modules are
+provided for scenarios where DCC may not be used, such as all available DCC
+instances being already in use. See your device technical reference manual and
+device DCC examples in C2000Ware for more details about using DCC.</p>
+</div>
+<div class="section" id="error-injection">
+<h2>Error Injection<a class="headerlink" href="#error-injection" title="Permalink to this headline">¶</a></h2>
+<p>To inject an error to be detected by  <strong>STL_OSC_HR_testSFO()</strong>, you can do one of
+the following:</p>
+<ul class="simple">
+<li><p>Set <em>mepMax</em> and <em>mepMin</em> the same value so that the MEP scale factor
+calculated by SFO calibration will be out of range.</p></li>
+<li><p>Disable HRPWM clock by clearing HRPWM bit in the PCLKCR0 register.</p></li>
+<li><p>Set <em>sfoDelay</em> to 0 to cause timeout.</p></li>
+</ul>
+</div>
+<div class="section" id="id1">
+<h2>Module Details<a class="headerlink" href="#id1" title="Permalink to this headline">¶</a></h2>
+<dl class="group">
+<dt>
+<span class="target" id="group__stl__osc__hr"></span><em>group</em> <code class="sig-name descname">stl_osc_hr</code></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STL_OSC_HR_PASS">
+<span class="target" id="group__stl__osc__hr_1ga10e34f64b63a0da515caf65bdef5930b"></span><code class="sig-name descname">STL_OSC_HR_PASS</code> 0U<a class="headerlink" href="#c.STL_OSC_HR_PASS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_OSC_HR_FAIL">
+<span class="target" id="group__stl__osc__hr_1gaadc6133216d2b683de950f9dbf50db87"></span><code class="sig-name descname">STL_OSC_HR_FAIL</code> 1U<a class="headerlink" href="#c.STL_OSC_HR_FAIL" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_OSC_HR_SFO_INCOMPLETE">
+<span class="target" id="group__stl__osc__hr_1ga954d0a34003ac58b641002c618f01b73"></span><code class="sig-name descname">STL_OSC_HR_SFO_INCOMPLETE</code> 0<a class="headerlink" href="#c.STL_OSC_HR_SFO_INCOMPLETE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_OSC_HR_SFO_COMPLETE">
+<span class="target" id="group__stl__osc__hr_1ga8300402feda0714a0c65d74e2d4816f2"></span><code class="sig-name descname">STL_OSC_HR_SFO_COMPLETE</code> 1<a class="headerlink" href="#c.STL_OSC_HR_SFO_COMPLETE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_OSC_HR_SFO_ERROR">
+<span class="target" id="group__stl__osc__hr_1ga5f6539053a9533a5bedf74c24e63edc1"></span><code class="sig-name descname">STL_OSC_HR_SFO_ERROR</code> 2<a class="headerlink" href="#c.STL_OSC_HR_SFO_ERROR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Typedefs</p>
+<dl class="cpp type">
+<dt id="_CPPv417STL_OSC_HR_Handle">
+<span id="_CPPv317STL_OSC_HR_Handle"></span><span id="_CPPv217STL_OSC_HR_Handle"></span><span id="STL_OSC_HR_Handle"></span><span class="target" id="group__stl__osc__hr_1ga9dac08505b5dd45656b9f275a612030b"></span><em class="property">typedef </em><a class="reference internal" href="#_CPPv414STL_OSC_HR_Obj" title="STL_OSC_HR_Obj">STL_OSC_HR_Obj</a> *<code class="sig-name descname">STL_OSC_HR_Handle</code><a class="headerlink" href="#_CPPv417STL_OSC_HR_Handle" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Defines the OSC HR test handle. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt id="_CPPv418STL_OSC_HR_testSFOK17STL_OSC_HR_Handle">
+<span id="_CPPv318STL_OSC_HR_testSFOK17STL_OSC_HR_Handle"></span><span id="_CPPv218STL_OSC_HR_testSFOK17STL_OSC_HR_Handle"></span><span id="STL_OSC_HR_testSFO__STL_OSC_HR_HandleC"></span><span class="target" id="group__stl__osc__hr_1gaffdad83975c7057d414b825b5a0082a9"></span>uint16_t <code class="sig-name descname">STL_OSC_HR_testSFO</code><span class="sig-paren">(</span><em class="property">const</em> <a class="reference internal" href="#_CPPv417STL_OSC_HR_Handle" title="STL_OSC_HR_Handle">STL_OSC_HR_Handle</a> <em>oscHRHandle</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv418STL_OSC_HR_testSFOK17STL_OSC_HR_Handle" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Tests the HRPWM SFO library’s calibration process to ensure execution completion and verify value of MEP scale factor. </p>
+<p><p>This function runs calibration using the SFO Library Software to calculate an appropriate Micro Edge Positioner (MEP) scale factor for HRPWM-supported ePWM modules to verify this value.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">oscHRHandle</span></code>: is a pointer to the OSC HR object.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p>The ePWM module used for the test is selected by <em>ePWMBase</em> member of the OSC HR test object. The valid range of inputs is from EPWM1_BASE to EPWMx_BASE where x is the value specified by PWM_CH - 1. PWM_CH is defined in the SFO library header file SFO_V8.h. The channel member can be configured to select between channels A and B. The <em>mepEdgeMode</em> value is configured for the PWM edges to be controlled by MEP. The values <em>mepMin</em> and <em>mepMax</em> define the minimum and maximum bounds of the expected MEP scale factor range. The expected MEP scale factor for EPWMCLK of 100 MHz, given a step size of 150 ps, is about 66 MEP steps. (1/EPWMCLK)/Step size = (1/100 MHz)/150 ps is about 66.</p>
+<p>The <em>sfoDelay</em> value is the delay count required for the SFO() to finish calibration. The typical EPWM cycles required for SFO() to complete calibration if called repeatedly without interrupts is 130,000 EPWMCLK cycles. Please refer to <strong>Appendix</strong> <strong>A:</strong> <strong>SFO</strong> <strong>Library</strong> <strong>Software</strong> of the Technical Reference Manual HRPWM chapter and the device datasheet for more details. The repetition rate at which SFO() needs to be executed depends on the application. If there is not a sufficiently large interval between SFO() calls, the SFO() will return and not advance to the next stage. The execution will only advance to the next stage if the previous call’s execution has completed and SFO() is called again. This interval can be experimentally calculated for a particular application.</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>The SFO library binary is provided in the C2000Ware calibration libraries. The source code however is not publicly released. It may be made available in some cases upon request through an FAE.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>If the MEP scale factor calculated by the calibration falls within the MEP min and max values, the function returns <strong>STL_OSC_HR_PASS</strong>. If the calibration fails to complete in the specified delay, if SFO() returns an error status, or if the calculated MEP scale factor is outside the range, this function returns <strong>STL_OSC_HR_FAIL</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+<dl class="cpp struct">
+<dt id="_CPPv414STL_OSC_HR_Obj">
+<span id="_CPPv314STL_OSC_HR_Obj"></span><span id="_CPPv214STL_OSC_HR_Obj"></span><span id="STL_OSC_HR_Obj"></span><span class="target" id="struct_s_t_l___o_s_c___h_r___obj"></span><em class="property">struct </em><code class="sig-name descname">STL_OSC_HR_Obj</code><a class="headerlink" href="#_CPPv414STL_OSC_HR_Obj" title="Permalink to this definition">¶</a><br /></dt>
+<dd><em>#include &lt;stl_osc_hr.h&gt;</em><p>Defines the OSC HR test object. </p>
+</dd></dl>
+
+</dd></dl>
+
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="stl_osc_ct.html" class="btn btn-neutral float-left" title="Oscillator CPU Timer API Functions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="stl_pie_ram.html" class="btn btn-neutral float-right" title="PIE RAM API Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

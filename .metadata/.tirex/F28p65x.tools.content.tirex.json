@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(tools_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","tools","Explore Directory"],
+		"name": "usb",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(utilities_path)/tools/usb",
+		"description": ""
+	}
+]

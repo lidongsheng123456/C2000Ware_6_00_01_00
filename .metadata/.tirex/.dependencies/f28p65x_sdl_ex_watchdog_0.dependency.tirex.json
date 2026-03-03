@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f28p65x/common/cmd/28p65x_generic_ram_lnk_cpu1.cmd -> 28p65x_generic_ram_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f28p65x/common/cmd/28p65x_generic_flash_lnk_cpu1.cmd -> 28p65x_generic_flash_lnk_cpu1.cmd",
+            "+../../../../../../driverlib/f28p65x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f28p65x_diagnostic_stl_debug.lib -> f28p65x_diagnostic_stl_debug.lib",
+            "+../../../../../../driverlib/f28p65x/driverlib -> device/driverlib",
+            "+../sdl_ex_watchdog.c -> sdl_ex_watchdog.c",
+            "+../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> f28p65x_codestartbranch.asm",
+            "+../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> TMS320F28P650DK9.ccxml"
+        ]
+    }
+]

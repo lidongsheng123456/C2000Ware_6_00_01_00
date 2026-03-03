@@ -1,0 +1,26 @@
+[
+	{
+		"devices": [ "F280220","F280230","F280260","F280270" ],
+		"categories": [ ["$(device_bitfield_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域"],
+		"name": "$(f2802x0_bitfield_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2802x0_bitfield_example_set.location)",
+		"description": "$(f2802x0_bitfield_example_set.description)"
+	},
+	{
+		"devices": [ "F280220","F280230","F280260","F280270" ],
+		"categories": [ ["$(device_driverlib_examples_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库"],
+		"name": "$(f2802x0_driverlib_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2802x0_driverlib_example_set.location)",
+		"description": "$(f2802x0_driverlib_example_set.description)"
+	}
+]

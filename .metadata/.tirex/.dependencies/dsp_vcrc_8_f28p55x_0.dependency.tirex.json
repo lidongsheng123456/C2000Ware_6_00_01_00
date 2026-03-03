@@ -1,0 +1,11 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml -> targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml",
+            "+../crc_table_8.cmd -> crc_table_8.cmd",
+            "+../dsp_vcrc_crc8_f28p55x.c -> dsp_vcrc_crc8_f28p55x.c",
+            "+../dsp_vcrc_crc8.syscfg -> dsp_vcrc_crc8.syscfg"
+        ]
+    }
+]

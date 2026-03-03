@@ -1,0 +1,21 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../../../../../../device_support/f28p65x/common/cmd/28p65x_ram_lnk_cpu1_far.cmd -> 28p65x_ram_lnk_cpu1_far.cmd",
+            "+../../../../../../device_support/f28p65x/common/cmd/28p65x_flash_lnk_cpu1_far.cmd -> 28p65x_flash_lnk_cpu1_far.cmd",
+            "+../../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> device/f28p65x_codestartbranch.asm",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../driverlib -> device/driverlib",
+            "+../emif_ex4_16bit_sdram_far_lpm.c -> emif_ex4_16bit_sdram_far_lpm.c",
+            "+../emif_sdram_pin_setup.c -> emif_sdram_pin_setup.c",
+            "+../fpu_types.h -> fpu_types.h",
+            "+../fpu_vector.h -> fpu_vector.h",
+            "+../memcpy_fast_far.asm -> memcpy_fast_far.asm",
+            "+../../empty_projects/c2000.syscfg -> c2000.syscfg"
+        ]
+    }
+]

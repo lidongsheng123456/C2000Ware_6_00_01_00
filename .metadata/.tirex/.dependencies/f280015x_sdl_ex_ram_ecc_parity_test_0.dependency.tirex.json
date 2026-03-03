@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../../driverlib/f280015x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f280015x_diagnostic_stl_debug.lib -> f280015x_diagnostic_stl_debug.lib",
+            "+../../../../../../driverlib/f280015x/driverlib -> device/driverlib",
+            "+../f280015x_ram_ecc_parity_test_ram_lnk.cmd -> f280015x_ram_ecc_parity_test_ram_lnk.cmd",
+            "+../f280015x_ram_ecc_parity_test_flash_lnk.cmd -> f280015x_ram_ecc_parity_test_flash_lnk.cmd",
+            "+../sdl_ex_ram_ecc_parity_test.c -> sdl_ex_ram_ecc_parity_test.c",
+            "+../../../../../../device_support/f280015x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f280015x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f280015x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f280015x/common/source/f280015x_codestartbranch.asm -> f280015x_codestartbranch.asm",
+            "+../../../../../../device_support/f280015x/common/targetConfigs/TMS320F2800157.ccxml -> TMS320F2800157.ccxml"
+        ]
+    }
+]

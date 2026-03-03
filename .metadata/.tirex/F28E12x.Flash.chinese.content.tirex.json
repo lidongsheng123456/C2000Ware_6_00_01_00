@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F28E12x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/flash_api/f28e12x/docs/F28E12x_Flash_API_Reference_Guide.html",
+		"description": ""
+	}
+]

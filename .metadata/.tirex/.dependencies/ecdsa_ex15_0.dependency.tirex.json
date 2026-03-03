@@ -1,0 +1,30 @@
+[
+    {
+        "files": [
+            "+../../sha/source/sha256.c -> src/sha256.c",
+            "+../../sha/include/sha256.h -> inc/sha256.h",
+            "+../../aes/source/aes_common.c -> src/aes_common.c",
+            "+../../aes/include/aes_common.h -> inc/aes_common.h",
+            "+../../aes/source/aes_ctr.c -> src/aes_ctr.c",
+            "+../../aes/include/aes_ctr.h -> inc/aes_ctr.h",
+            "+../../ecdsa/source/ecc_util.c -> src/ecc_util.c",
+            "+../../ecdsa/include/ecc_util.h -> inc/ecc_util.h",
+            "+../../ecdsa/source/mpi.c -> src/mpi.c",
+            "+../../ecdsa/include/mpi.h -> inc/mpi.h",
+            "+../../ecdsa/source/yarrow.c -> src/yarrow.c",
+            "+../../ecdsa/include/yarrow.h -> inc/yarrow.h",
+            "+../../ecdsa/include/logtab.h -> inc/logtab.h",
+            "+../../ecdsa/include/mpi-config.h -> inc/mpi-config.h",
+            "+../../ecdsa/include/mpi-types.h -> inc/mpi-types.h",
+            "+../ecdsa_ex15.c -> ecdsa_ex15.c",
+            "+../280049M_FLASH_lnk_ex15.cmd -> f28004x/280049M_FLASH_lnk_ex15.cmd",
+            "+../../../../../../device_support/f28004x/common/include/driverlib.h -> f28004x/driverlib.h",
+            "+../../../../../../device_support/f28004x/common/include/device.h -> f28004x/device.h",
+            "+../../../../../../device_support/f28004x/common/source/device.c -> f28004x/device.c",
+            "+../../../../../../device_support/f28004x/common/source/f28004x_codestartbranch.asm -> f28004x/f28004x_codestartbranch.asm",
+            "+../../../../../../driverlib/f28004x/driverlib/ccs/Debug/driverlib.lib -> f28004x/driverlib.lib",
+            "+../../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C.ccxml -> f28004x/TMS320F280049C.ccxml",
+            "+../../../../../../driverlib/f28004x/driverlib -> f28004x/driverlib"
+        ]
+    }
+]

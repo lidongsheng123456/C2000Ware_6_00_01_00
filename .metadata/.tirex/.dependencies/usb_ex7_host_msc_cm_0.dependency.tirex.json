@@ -1,0 +1,27 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f2838x/common/include/driverlib_cm.h -> device/driverlib_cm.h",
+            "+../../../../../../device_support/f2838x/common/include/cm.h -> device/cm.h",
+            "+../../../../../../device_support/f2838x/common/source/cm.c -> device/cm.c",
+            "+../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> targetConfigs/TMS320F28388D.ccxml",
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_RAM_combined_lnk_cm.cmd -> 2838x_RAM_combined_lnk_cm.cmd",
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_FLASH_lnk_shared_cm.cmd -> 2838x_FLASH_lnk_shared_cm.cmd",
+            "+../../../../driverlib_cm -> device/driverlib_cm",
+            "+../../../../driverlib_cm/ccs/Debug/driverlib_cm.lib -> driverlib_cm.lib",
+            "+../../../../../../libraries/communications/usb/f2838x/lib/usblib_cm.lib -> usblib_cm.lib",
+            "+../usb_ex7_host_msc_cm.c -> usb_ex7_host_msc_cm.c",
+            "+../usb_hal.h -> usb_hal.h",
+            "+../usb_hal.c -> usb_hal.c",
+            "+../../../../../../utilities/tools/usb/utils/ustdlib.h -> ustdlib.h",
+            "+../../../../../../utilities/tools/usb/utils/ustdlib.c -> ustdlib.c",
+            "+../../../../../../utilities/tools/usb/utils/uartstdio.h -> uartstdio.h",
+            "+../../../../../../utilities/tools/usb/utils/uartstdio.c -> uartstdio.c",
+            "+../../../../../../utilities/tools/usb/utils/cmdline.h -> cmdline.h",
+            "+../../../../../../utilities/tools/usb/utils/cmdline.c -> cmdline.c",
+            "+../../../../../../utilities/third_party/usb/fatfs/port/fat_usbmsc.c -> fat_usbmsc.c",
+            "+../../../../../../utilities/third_party/usb/fatfs/src/ff.c -> ff.c",
+            "+../../../../../../device_support/f2838x/common/source/startup_cm.c -> startup_cm.c"
+        ]
+    }
+]

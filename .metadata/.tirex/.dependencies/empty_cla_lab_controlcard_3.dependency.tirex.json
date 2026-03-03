@@ -1,0 +1,19 @@
+[
+    {
+        "files": [
+            "+../../../../device_support/f2838x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../device_support/f2838x/common/include/device.h -> device/device.h",
+            "+../../../../device_support/f2838x/common/source/device.c -> device/device.c",
+            "+../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> device/f2838x_codestartbranch.asm",
+            "+../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> targetConfigs/TMS320F28388D.ccxml",
+            "+../../../../driverlib/f2838x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../driverlib/f2838x/driverlib -> device/driverlib",
+            "+lab_main.c -> lab_main.c",
+            "+lab_cla_tasks.cla -> lab_cla_tasks.cla",
+            "+lab_shared.h -> lab_shared.h",
+            "+lab_f2838x_controlcard.syscfg -> lab_f2838x_controlcard.syscfg",
+            "+2838x_RAM_CLA_lnk_cpu1.cmd -> 2838x_RAM_CLA_lnk_cpu1.cmd",
+            "+2838x_FLASH_CLA_lnk_cpu1.cmd -> 2838x_FLASH_CLA_lnk_cpu1.cmd"
+        ]
+    }
+]

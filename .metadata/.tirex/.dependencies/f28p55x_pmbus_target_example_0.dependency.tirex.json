@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../common/target -> target",
+            "+../common/f28p55x/pmbus_examples_setup.c -> pmbus_examples_setup.c",
+            "+../../../../../../device_support/f28p55x/common/cmd/28p55x_generic_ram_lnk.cmd -> 28p55x_generic_ram_lnk.cmd",
+            "+../../../../../../device_support/f28p55x/common/cmd/28p55x_generic_flash_lnk.cmd -> 28p55x_generic_flash_lnk.cmd",
+            "+../../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> TMS320F28P550SJ9.ccxml",
+            "+../../../../../../device_support/f28p55x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p55x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p55x/common/source/f28p55x_codestartbranch.asm -> f28p55x_codestartbranch.asm",
+            "+../../lib/F28P55x_PMBus_Communications_Stack.lib -> F28P55x_PMBus_Communications_Stack.lib",
+            "+../../../../../../driverlib/f28p55x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../driverlib/f28p55x/driverlib -> device/driverlib",
+            "+../common/f28p55x/pmbus_target.syscfg -> pmbus_target.syscfg"
+        ]
+    }
+]

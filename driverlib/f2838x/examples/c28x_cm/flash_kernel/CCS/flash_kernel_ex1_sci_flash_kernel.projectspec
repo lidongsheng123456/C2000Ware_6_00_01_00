@@ -1,0 +1,110 @@
+<projectSpec>
+  <project
+    name="flash_kernel_c28x_cm_ex1_c28x1"
+    device = "TMS320F28388D"
+    cgtVersion= "20.2.1.LTS"
+    enableHexTool="True"
+    linkerCommandFile=""
+    outputFormat="ELF"
+    postBuildStep="&quot;${CG_TOOL_HEX}&quot; &quot;${BuildArtifactFileName}&quot; -boot -sci8 -a -o &quot;${BuildArtifactFileBaseName}.txt&quot;"
+    >
+    <configuration name="CPU1_RAM" compilerBuildOptions="
+        --opt_level=off 
+        -I${C2000WARE_DLIB_ROOT}
+        -I${C2000WARE_DLIB_INC}
+        -I${Flash_EXAMPLE_ROOT}
+        -I${FlashAPI_INCLUDE_ROOT}
+        -I${BootROM_INCLUDE_ROOT}
+        -I${PROJECT_ROOT}/device
+        -v28 
+        -ml 
+        -mt 
+        --cla_support=cla1 
+        --float_support=fpu32
+        --idiv_support=none
+        --tmu_support=tmu0 
+        --vcu_support=vcu2 
+        --define=CPU1  
+        --diag_warning=225  
+        --diag_suppress=10063 
+        --display_error_number" 
+      linkerBuildOptions="--entry_point code_start --stack_size=0x200" 
+      hexBuildOptions="--boot --sci8 --ascii --outfile=${BuildArtifactFileBaseName}.txt" />
+    <pathVariable name="C2000WARE_DLIB_ROOT" path="../../../../driverlib/" scope="project" />
+    <pathVariable name="C2000WARE_DLIB_INC" path="../../../../driverlib/inc" scope="project" />
+    <pathVariable name="Flash_EXAMPLE_ROOT" path = "../../../../examples/c28x/flash" scope ="project" />
+    <pathVariable name="FlashAPI_INCLUDE_ROOT" path="../../../../../../libraries/flash_api/f2838x/c28x/include/FlashAPI" scope="project" />
+    <pathVariable name="BootROM_INCLUDE_ROOT" path="../../../../../../libraries/boot_rom/f2838x/revA/rom_sources/cpu1/F2838x_ROM/bootROM/include" scope="project" />  
+    <file action="copy" path="../../../../../../device_support/f2838x/common/include/driverlib.h" targetDirectory="device" />
+    <file action="copy" path="../../../../../../device_support/f2838x/common/include/device.h" targetDirectory="device" />
+    <file action="copy" path="../../../../../../device_support/f2838x/common/source/device.c" targetDirectory="device" />
+    <file action="copy" path="../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml" targetDirectory="targetConfigs" />
+    <file action="link" path="../../../../driverlib/ccs/Debug/driverlib.lib" />
+    <file action="link" path="../../../../driverlib/interrupt.c" />
+    <file action="link" path="../../../../driverlib/gpio.c" />
+    <file action="copy" path = "../../../../../../device_support/f2838x/common/cmd/flash_programming_cpu1tocm_RAM_2838.cmd"/>
+    <file action="copy" path = "../f2838x_codestartbranch_cpu1.asm"/>
+    <file action="copy" path = "../flash_kernel_c28x_cm_ex1_sci_flash_kernel_cpu1.c"/>
+    <file action="copy" path = "../hw_sysctl.h"/>
+    <file action="copy" path = "../sysctl.h"/>
+    <file action="copy" path = "../sysctl.c"/>
+    <file action="copy" path = "../flash_kernel_c28x_cm_ex1_sci_boot_cpu1.c"/>
+    <file action="copy" path = "../flash_kernel_c28x_cm_ex1_sci_get_function_cpu1.c"/>
+    <file action="copy" path = "../flash_kernel_c28x_cm_ex1_boot_cpu1.c"/>
+    <file action="copy" path = "../flash_kernel_c28x_cm_ex1_erase_cpu1.c"/>
+    <file action="copy" path = "../flash_kernel_c28x_cm_ex1_erase_cpu1.h"/>
+    <file action="copy" path = "../flash_kernel_c28x_cm_ex1_verify_cpu1.c"/>
+    <file action="copy" path = "../flash_kernel_c28x_cm_ex1_verify_cpu1.h"/>
+    <file action="copy" path = "../f2838x_kernel_commands_cpu1.h"/>
+    <file action="link" path = "../../../../../../libraries/flash_api/f2838x/c28x/lib/F2838x_C28x_FlashAPI.lib"/>
+    <file action="link" path = "../../../../../../libraries/boot_rom/f2838x/revA/rom_symbol_libs/cpu1/bootROM/F2838xCPU1_BootROM_Symbols.lib"/>
+  </project>
+  <project
+    name="flash_kernel_c28x_cm_ex1_cm"
+    device = "Cortex M.TMS320F28388D"
+    cgtVersion= "20.2.1.LTS"
+    enableHexTool="True"
+    endianness="little"
+    linkerCommandFile=""
+    postBuildStep="&quot;${CG_TOOL_HEX}&quot; &quot;${BuildArtifactFileName}&quot; -boot -gpio8 -a -o &quot;${BuildArtifactFileBaseName}.txt&quot;"
+    >
+    <configuration name="CM_RAM" compilerBuildOptions="
+      --opt_level=off 
+      -I${C2000WARE_CM_DLIB_ROOT}
+      -I${Flash_CM_EXAMPLE_ROOT}
+      -I${BootROM_CM_INC_PATH}
+      -I${FlashAPI_CM_INCLUDE_ROOT}
+      -I${PROJECT_ROOT}/device
+      -mv7M4 
+      --define=CM 
+      --diag_warning=225  
+      --diag_suppress=10063 
+      --display_error_number" 
+      linkerBuildOptions="--stack_size=1024 --heap_size=1024 --library=libc.a" 
+      hexBuildOptions="--boot --gpio8 --ascii --outfile=${BuildArtifactFileBaseName}.txt" />
+    <pathVariable name="C2000WARE_CM_DLIB_ROOT" path="../../../../../f2838x/driverlib_cm" scope="project"/>
+    <pathVariable name="Flash_CM_EXAMPLE_ROOT" path="../../../../../f2838x/examples/cm/flash" scope="project"/>
+    <pathVariable name="BootROM_CM_INC_PATH" path="../../../../../../libraries/boot_rom/f2838x/revA/rom_sources/cm/F2838x_ROM/driverlib_cm/inc_cm" scope="project"/>
+    <pathVariable name="FlashAPI_CM_INCLUDE_ROOT" path="../../../../../../libraries/flash_api/f2838x/cm/include/FlashAPI" scope="project"/>
+    <file action="copy" path="../flash_kernel_c28x_cm_ex1_sci_flash_kernel_cm.c"/>
+    <file action="copy" path="../flash_kernel_c28x_cm_ex1_erase_cm.h"/>
+    <file action="copy" path="../flash_kernel_c28x_cm_ex1_erase_cm.c"/>
+    <file action="copy" path="../flash_kernel_c28x_cm_ex1_sci_boot_cm.c"/>
+    <file action="copy" path="../flash_kernel_c28x_cm_ex1_boot_cm.c"/>
+    <file action="copy" path="../flash_kernel_c28x_cm_ex1_verify_cm.h"/>
+    <file action="copy" path="../flash_kernel_c28x_cm_ex1_verify_cm.c"/>
+    <file action="copy" path="../flash_kernel_c28x_cm_ex1_sci_get_function_cm.c"/>
+    <file action="copy" path="../f2838x_kernel_commands_cm.h"/>
+    <file action="copy" path="../../../../../../device_support/f2838x/common/cmd/F2838x_RAM_sci_flash_kernel_cm.cmd"/>
+    <file action="copy" path="../../../../../../device_support/f2838x/common/source/cm.c" targetDirectory = "device"/>
+    <file action="copy" path="../../../../../../device_support/f2838x/common/source/startup_cm.c"/>
+    <file action="copy" path="../../../../../../device_support/f2838x/common/include/cm.h" targetDirectory = "device"/>
+    <file action="copy" path="../../../../../../device_support/f2838x/common/include/driverlib_cm.h" targetDirectory = "device"/>
+    <file action="link" path="../../../../driverlib_cm/ccs/Debug/driverlib_cm.lib" />
+    <file action="copy" path="../../../../../../driverlib/f2838x/driverlib_cm/sysctl.c"/>
+    <file action="copy" path="../../../../../../driverlib/f2838x/driverlib_cm/inc/hw_sysctl.h"/>
+    <file action="copy" path="../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml" targetDirectory="targetConfigs"/>
+    <file action="link" path="../../../../../../libraries/flash_api/f2838x/cm/lib/F2838x_CM_FlashAPI.lib"/>
+    <file action="copy" path="../../../../../../libraries/boot_rom/f2838x/revA/rom_sources/cm/F2838x_ROM/bootROM/include/cmbootrom.h"/>
+  </project>
+</projectSpec>

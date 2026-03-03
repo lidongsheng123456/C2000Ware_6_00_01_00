@@ -1,0 +1,21 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/math/IQmath/c28/lib/IQmath_fpu32.lib -> IQmath_fpu32.lib",
+            "+../../../../../device_support/f28004x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28004x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28004x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28004x/common/source/f28004x_codestartbranch.asm -> device/f28004x_codestartbranch.asm",
+            "+../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C.ccxml -> targetConfigs/TMS320F280049C.ccxml",
+            "+../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C_LaunchPad.ccxml -> targetConfigs/TMS320F280049C_LaunchPad.ccxml",
+            "+../../../../../device_support/f28004x/common/cmd/28004x_iqmath_ram_lnk.cmd -> 28004x_iqmath_ram_lnk.cmd",
+            "+../../../../../device_support/f28004x/common/cmd/28004x_iqmath_flash_lnk.cmd -> 28004x_iqmath_flash_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../eqep_ex2_pos_speed.c -> eqep_ex2_pos_speed.c",
+            "+../eqep_ex2_pos_speed.syscfg -> eqep_ex2_pos_speed.syscfg",
+            "+../eqep_ex2_calculation.c -> eqep_ex2_calculation.c",
+            "+../eqep_ex2_calculation.h -> eqep_ex2_calculation.h"
+        ]
+    }
+]

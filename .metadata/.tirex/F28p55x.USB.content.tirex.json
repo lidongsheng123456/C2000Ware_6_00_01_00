@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(usb_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB"],
+		"name": "Explore F28P55x Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/usb/f28p55x/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB"],
+		"name": "F28P55x Library CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/usb/f28p55x/ccs/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB","Documents"],
+		"name": "F28P55x USB User's Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/usb/f28p55x/docs/F28P55x_USBL_UG.pdf",
+		"description": ""
+	}
+]

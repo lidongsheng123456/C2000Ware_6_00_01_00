@@ -1,0 +1,47 @@
+[
+	{
+		"categories": [ ["$(sgen_category_ExploreDirectory_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","SGEN","浏览目录"],
+		"name": "ccs",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/ccs",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(sgen_category_ExploreDirectory_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","SGEN","浏览目录"],
+		"name": "cmd",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(sgen_category_ExploreDirectory_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","SGEN","浏览目录"],
+		"name": "examples",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/examples",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(sgen_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","SGEN"],
+		"name": "库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/ccs",
+		"description": ""
+	}
+]

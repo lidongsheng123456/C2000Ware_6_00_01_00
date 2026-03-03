@@ -1,0 +1,16 @@
+[
+	{
+		"metadataVersion": "3.1.0",
+		"type": "software",
+		"id": "c2000ware_kernel_module_software_package",
+		"name": "c2000ware_kernel_module",
+		"version": "6.00.01.00",
+		"devices": ["C2000"],
+		"description": "Welcome to C2000Ware! This package is specific to Kernel module and provides FreeRTOS specific contents",
+		"moduleOf":
+		{
+			"packageId": "C2000WARE",
+			"semver": "6.0.1"
+		}
+	}
+]

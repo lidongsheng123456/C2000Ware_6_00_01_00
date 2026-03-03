@@ -1,0 +1,25 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/flash_api/f28003x/lib/FAPI_F28003x_EABI_v1.58.10.lib -> FAPI_F28003x_EABI_v1.58.10.lib",
+            "+../../../../../device_support/f28003x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28003x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28003x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28003x/common/targetConfigs/TMS320F280039C.ccxml -> targetConfigs/TMS320F280039C.ccxml",
+            "+../../../../../device_support/f28003x/common/targetConfigs/TMS320F280039C_LaunchPad.ccxml -> targetConfigs/TMS320F280039C_LaunchPad.ccxml",
+            "+../../../../../device_support/f28003x/common/cmd/28003x_generic_ram_lnk.cmd -> 28003x_generic_ram_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../../../../../libraries/boot_rom/f28003x/rev0/rom_sources/F28003x_ROM/bootROM/include/cpu1bootrom.h -> cpu1bootrom.h",
+            "+../../../../../libraries/boot_rom/f28003x/rev0/rom_sources/F28003x_ROM/bootROM/include/cpu1brom_pbist.h -> cpu1brom_pbist.h",
+            "+../../../../../libraries/boot_rom/f28003x/rev0/rom_sources/F28003x_ROM/bootROM/include/cpu1brom_utils.h -> cpu1brom_utils.h",
+            "+../../../../../libraries/boot_rom/f28003x/rev0/rom_sources/F28003x_ROM/bootROM/include/bootloader_can_timing.h -> bootloader_can_timing.h",
+            "+../flash_programming_f28003x.h -> flash_programming_f28003x.h",
+            "+../flash_kernel_ex3_codestartbranch.asm -> flash_kernel_ex3_codestartbranch.asm",
+            "+../flash_kernel_ex5_dcan_flash_kernel.c -> flash_kernel_ex5_dcan_flash_kernel.c",
+            "+../flash_kernel_ex5_boot.c -> flash_kernel_ex5_boot.c",
+            "+../DCAN_Boot.c -> DCAN_Boot.c",
+            "+../flash_kernel_ex3_commands.h -> flash_kernel_ex3_commands.h"
+        ]
+    }
+]

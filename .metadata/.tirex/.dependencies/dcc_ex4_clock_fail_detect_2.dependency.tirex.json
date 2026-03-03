@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28002x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28002x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28002x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28002x/common/source/f28002x_codestartbranch.asm -> device/f28002x_codestartbranch.asm",
+            "+../../../../../device_support/f28002x/common/targetConfigs/TMS320F280025C.ccxml -> targetConfigs/TMS320F280025C.ccxml",
+            "+../../../../../device_support/f28002x/common/targetConfigs/TMS320F280025C_LaunchPad.ccxml -> targetConfigs/TMS320F280025C_LaunchPad.ccxml",
+            "+../../../../../device_support/f28002x/common/cmd/28002x_generic_ram_lnk.cmd -> 28002x_generic_ram_lnk.cmd",
+            "+../../../../../device_support/f28002x/common/cmd/28002x_generic_flash_lnk.cmd -> 28002x_generic_flash_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../dcc_ex4_clock_fail_detect.c -> dcc_ex4_clock_fail_detect.c",
+            "+../../empty_projects/c2000.syscfg -> c2000.syscfg"
+        ]
+    }
+]

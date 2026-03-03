@@ -1,0 +1,28 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28004x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28004x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28004x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28004x/common/source/f28004x_codestartbranch.asm -> device/f28004x_codestartbranch.asm",
+            "+../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C.ccxml -> targetConfigs/TMS320F280049C.ccxml",
+            "+../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C_LaunchPad.ccxml -> targetConfigs/TMS320F280049C_LaunchPad.ccxml",
+            "+../../../../../device_support/f28004x/common/cmd/28004x_generic_ram_lnk.cmd -> 28004x_generic_ram_lnk.cmd",
+            "+../../../../../device_support/f28004x/common/cmd/28004x_generic_flash_lnk.cmd -> 28004x_generic_flash_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../../../../../utilities/spifsi/spifsi.h -> spifsi/spifsi.h",
+            "+../../../../../utilities/spifsi/spifsi.c -> spifsi/spifsi.c",
+            "+../../../../../utilities/spifsi/spifsi_map.h -> spifsi/spifsi_map.h",
+            "+../../../../../utilities/spifsi/c2000/spifsi_spi.h -> c2000/spifsi_spi.h",
+            "+../../../../../utilities/spifsi/c2000/spifsi_spi.c -> c2000/spifsi_spi.c",
+            "+../../../../../libraries/dsp/VCU/c28/include/vcu0/vcu0_crc.h -> vcu_crc/vcu0_crc.h",
+            "+../../../../../libraries/dsp/VCU/c28/include/vcu0/vcu0_fft.h -> vcu_crc/vcu0_fft.h",
+            "+../../../../../libraries/dsp/VCU/c28/include/vcu0/vcu0_types.h -> vcu_crc/vcu0_types.h",
+            "+../../../../../libraries/dsp/VCU/c28/include/vcu0/vcu0_viterbi_decoder.h -> vcu_crc/vcu0_viterbi_decoder.h",
+            "+../vcu_crc/vcu0_crc_8.asm -> vcu_crc/vcu0_crc_8.asm",
+            "+../fsi_ex10_spi_slave_rx_drivers.c -> fsi_ex10_spi_slave_rx_drivers.c",
+            "+../../empty_projects/c2000.syscfg -> c2000.syscfg"
+        ]
+    }
+]

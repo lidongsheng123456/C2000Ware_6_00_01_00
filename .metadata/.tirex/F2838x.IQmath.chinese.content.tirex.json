@@ -1,0 +1,92 @@
+[
+	{
+		"categories": [ ["$(iqmath_category_C_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","C"],
+		"name": "2838x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/2838x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cpp_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","Cpp"],
+		"name": "2838x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/2838x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","cmd"],
+		"name": "2838x_RAM_lnk_CPPProj_cpu1.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/2838x_RAM_lnk_CPPProj_cpu1.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","cmd"],
+		"name": "2838x_RAM_lnk_CProj_cpu1.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/2838x_RAM_lnk_CProj_cpu1.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","cmd"],
+		"name": "IQmath_2838x.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/IQmath_2838x.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","浏览目录","examples","cmd"],
+		"name": "IQmath_2838x_fpu32.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/IQmath_2838x_fpu32.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","示例"],
+		"name": "2838x C 语言示例",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/2838x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","示例"],
+		"name": "2838x CPP 语言示例",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/2838x",
+		"description": ""
+	}
+]

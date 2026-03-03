@@ -1,0 +1,22 @@
+[
+	{
+		"categories": ["English"],
+		"mainCategories": [[]],
+		"subCategories": ["English"],
+		"name": "Libraries",
+		"image": "libraries/library_category.png",
+		"description": "C2000 microcontroller specific libraries that range from fixed point and floating point math to specialized DSP modules. Additionally, other libraries include those such as peripheral calibration, flash API, and boot ROM.",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": ["Chinese"],
+		"mainCategories": [[]],
+		"subCategories": ["Chinese"],
+		"name": "库",
+		"image": "libraries/library_category.png",
+		"description": "C2000 微控制器特定库包括从定点和浮点数学到专用 DSP 模块等内容。 此外，其它库还包括诸如外设校准、闪存 API 和引导 ROM 等内容。",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	}
+]

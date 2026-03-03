@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../../../../../../driverlib/f28003x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f28003x_diagnostic_stl_debug.lib -> f28003x_diagnostic_stl_debug.lib",
+            "+../../../../../../driverlib/f28003x/driverlib -> device/driverlib",
+            "+../f28003x_ram_access_protect_ram_lnk.cmd -> f28003x_ram_access_protect_ram_lnk.cmd",
+            "+../f28003x_ram_access_protect_flash_lnk.cmd -> f28003x_ram_access_protect_flash_lnk.cmd",
+            "+../sdl_ex_ram_access_protect.c -> sdl_ex_ram_access_protect.c",
+            "+../f28003x_sdl_ex_ram_access_cla_read.cla -> f28003x_sdl_ex_ram_access_cla_read.cla",
+            "+../../../../../../device_support/f28003x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28003x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28003x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28003x/common/source/f28003x_codestartbranch.asm -> f28003x_codestartbranch.asm",
+            "+../../../../../../device_support/f28003x/common/targetConfigs/TMS320F280039C.ccxml -> TMS320F280039C.ccxml"
+        ]
+    }
+]

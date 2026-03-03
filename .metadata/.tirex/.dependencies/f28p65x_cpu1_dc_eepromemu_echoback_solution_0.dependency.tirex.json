@@ -1,0 +1,22 @@
+[
+    {
+        "files": [
+            "+../../../include/F28P65x_EEPROM.c -> F28P65x_EEPROM.c",
+            "+../../../include/EEPROM_Config.h -> EEPROM_Config.h",
+            "+../../../include/flash_programming_f28p65x.h -> flash_programming_f28p65x.h",
+            "+../../../include/28p65x_eeprom_lnk_CPU1_FLASH.cmd -> 28p65x_eeprom_lnk_CPU1_FLASH.cmd",
+            "+../../../include/28p65x_eeprom_lnk_CPU1_RAM.cmd -> 28p65x_eeprom_lnk_CPU1_RAM.cmd",
+            "+../../../../../../flash_api/f28p65x/lib/FAPI_F28P65x_EABI_v3.00.02.lib -> FAPI_F28P65x_EABI_v3.00.02.lib",
+            "+.. -> ..",
+            "+../../../source/ethercat_dc_eepromemu_subdevice_cpu1_hal.c -> ethercat_dc_eepromemu_subdevice_cpu1_hal.c",
+            "+../../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> TMS320F28P650DK9.ccxml",
+            "+../../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> f28p65x_codestartbranch.asm",
+            "+../../../../../../../driverlib/f28p65x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../../driverlib/f28p65x/driverlib -> device/driverlib",
+            "+../../../source/ecat_dc_synchronization.syscfg -> ecat_dc_synchronization.syscfg"
+        ]
+    }
+]

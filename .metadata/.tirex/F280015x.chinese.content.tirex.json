@@ -1,0 +1,617 @@
+[
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["驱动程序库"],
+		"name": "f280015x_driverlib",
+		"resourceType": "project.ccs",
+		"resourceClass": ["other"],
+		"location": "$(driverlib_path)/f280015x/driverlib/ccs/driverlib.projectspec",
+		"description": "F280015x的Driverlib CCS项目文件"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_analog_subsystems_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F280015x 的 C2000 培训","模拟_子系统"],
+		"name": "$(f280013x_training_example_set_analog_subsystems.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_analog_subsystems.location)",
+		"description": "$(f280013x_training_example_set_analog_subsystems.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_communication_peripherals_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F280015x 的 C2000 培训","沟通_外围设备"],
+		"name": "$(f280015x_training_example_set_communication_peripherals.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_communication_peripherals.location)",
+		"description": "$(f280015x_training_example_set_communication_peripherals.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_control_peripherals_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F280015x 的 C2000 培训","控制_外围设备"],
+		"name": "$(f280015x_training_example_set_control_peripherals.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_control_peripherals.location)",
+		"description": "$(f280015x_training_example_set_control_peripherals.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_empty_lab_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F280015x 的 C2000 培训","空的_实验室"],
+		"name": "$(f280015x_training_example_set_empty_lab.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_empty_lab.location)",
+		"description": "$(f280015x_training_example_set_empty_lab.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_getting_started_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F280015x 的 C2000 培训","得到_开始"],
+		"name": "$(f280015x_training_example_set_getting_started.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_getting_started.location)",
+		"description": "$(f280015x_training_example_set_getting_started.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_system_design_cn)"] ],
+		"mainCategories":[ ["Chinese"]],
+		"subCategories": ["F280015x 的 C2000 培训","系统_设计"],
+		"name": "$(f280015x_training_example_set_system_design.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_system_design.location)",
+		"description": "$(f280015x_training_example_set_system_design.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_adc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","adc"],
+		"name": "$(f280015x_bitfield_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_adc.location)",
+		"description": "$(f280015x_bitfield_example_set_adc.description)",
+		"devtools": "$(f280015x_bitfield_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","empty_projects"],
+		"name": "$(f280015x_bitfield_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_empty_projects.location)",
+		"description": "$(f280015x_bitfield_example_set_empty_projects.description)",
+		"devtools": "$(f280015x_bitfield_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_ecap_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","ecap"],
+		"name": "$(f280015x_bitfield_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_ecap.location)",
+		"description": "$(f280015x_bitfield_example_set_ecap.description)",
+		"devtools": "$(f280015x_bitfield_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_hrpwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","hrpwm"],
+		"name": "$(f280015x_bitfield_example_set_hrpwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_hrpwm.location)",
+		"description": "$(f280015x_bitfield_example_set_hrpwm.description)",
+		"devtools": "$(f280015x_bitfield_example_set_hrpwm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_i2c_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","i2c"],
+		"name": "$(f280015x_bitfield_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_i2c.location)",
+		"description": "$(f280015x_bitfield_example_set_i2c.description)",
+		"devtools": "$(f280015x_bitfield_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","led"],
+		"name": "$(f280015x_bitfield_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_led.location)",
+		"description": "$(f280015x_bitfield_example_set_ecap.description)",
+		"devtools": "$(f280015x_bitfield_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_sci_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","sci"],
+		"name": "$(f280015x_bitfield_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_sci.location)",
+		"description": "$(f280015x_bitfield_example_set_sci.description)",
+		"devtools": "$(f280015x_bitfield_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_spi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","spi"],
+		"name": "$(f280015x_bitfield_example_set_spi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_spi.location)",
+		"description": "$(f280015x_bitfield_example_set_spi.description)",
+		"devtools": "$(f280015x_bitfield_example_set_spi.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_timer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","timer"],
+		"name": "$(f280015x_bitfield_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_timer.location)",
+		"description": "$(f280015x_bitfield_example_set_timer.description)",
+		"devtools": "$(f280015x_bitfield_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_adc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","adc"],
+		"name": "$(f280015x_driverlib_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_adc.location)",
+		"description": "$(f280015x_driverlib_example_set_adc.description)",
+		"devtools": "$(f280015x_driverlib_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_can_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","can"],
+		"name": "$(f280015x_driverlib_example_set_can.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_can.location)",
+		"description": "$(f280015x_driverlib_example_set_can.description)",
+		"devtools": "$(f280015x_driverlib_example_set_can.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_cmpss_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cmpss"],
+		"name": "$(f280015x_driverlib_example_set_cmpss.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_cmpss.location)",
+		"description": "$(f280015x_driverlib_example_set_cmpss.description)",
+		"devtools": "$(f280015x_driverlib_example_set_cmpss.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_cmpss_lite_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","cmpss_lite"],
+		"name": "$(f280015x_driverlib_example_set_cmpss_lite.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_cmpss_lite.location)",
+		"description": "$(f280015x_driverlib_example_set_cmpss_lite.description)",
+		"devtools": "$(f280015x_driverlib_example_set_cmpss_lite.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_dcc_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","dcc"],
+		"name": "$(f280015x_driverlib_example_set_dcc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_dcc.location)",
+		"description": "$(f280015x_driverlib_example_set_dcc.description)",
+		"devtools": "$(f280015x_driverlib_example_set_dcc.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_dcsm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","dcsm"],
+		"name": "$(f280015x_driverlib_example_set_dcsm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_dcsm.location)",
+		"description": "$(f280015x_driverlib_example_set_dcsm.description)",
+		"devtools": "$(f280015x_driverlib_example_set_dcsm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_ecap_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","ecap"],
+		"name": "$(f280015x_driverlib_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_ecap.location)",
+		"description": "$(f280015x_driverlib_example_set_ecap.description)",
+		"devtools": "$(f280015x_driverlib_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_empty_projects_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","empty_projects"],
+		"name": "$(f280015x_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_empty_projects.location)",
+		"description": "$(f280015x_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f280015x_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_epg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","epg"],
+		"name": "$(f280015x_driverlib_example_set_epg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_epg.location)",
+		"description": "$(f280015x_driverlib_example_set_epg.description)",
+		"devtools": "$(f280015x_driverlib_example_set_epg.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_epwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","epwm"],
+		"name": "$(f280015x_driverlib_example_set_epwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_epwm.location)",
+		"description": "$(f280015x_driverlib_example_set_epwm.description)",
+		"devtools": "$(f280015x_driverlib_example_set_epwm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_eqep_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","eqep"],
+		"name": "$(f280015x_driverlib_example_set_eqep.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_eqep.location)",
+		"description": "$(f280015x_driverlib_example_set_eqep.description)",
+		"devtools": "$(f280015x_driverlib_example_set_eqep.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_flash_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","flash"],
+		"name": "$(f280015x_driverlib_example_set_flash.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_flash.location)",
+		"description": "$(f280015x_driverlib_example_set_flash.description)",
+		"devtools": "$(f280015x_driverlib_example_set_flash.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_gpio_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","gpio"],
+		"name": "$(f280015x_driverlib_example_set_gpio.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_gpio.location)",
+		"description": "$(f280015x_driverlib_example_set_gpio.description)",
+		"devtools": "$(f280015x_driverlib_example_set_gpio.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_hrpwm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","hrpwm"],
+		"name": "$(f280015x_driverlib_example_set_hrpwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_hrpwm.location)",
+		"description": "$(f280015x_driverlib_example_set_hrpwm.description)",
+		"devtools": "$(f280015x_driverlib_example_set_hrpwm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_i2c_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","i2c"],
+		"name": "$(f280015x_driverlib_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_i2c.location)",
+		"description": "$(f280015x_driverlib_example_set_i2c.description)",
+		"devtools": "$(f280015x_driverlib_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_interrupt_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","interrupt"],
+		"name": "$(f280015x_driverlib_example_set_interrupt.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_interrupt.location)",
+		"description": "$(f280015x_driverlib_example_set_interrupt.description)",
+		"devtools": "$(f280015x_driverlib_example_set_interrupt.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_led_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","led"],
+		"name": "$(f280015x_driverlib_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_led.location)",
+		"description": "$(f280015x_driverlib_example_set_led.description)",
+		"devtools": "$(f280015x_driverlib_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_lin_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","lin"],
+		"name": "$(f280015x_driverlib_example_set_lin.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_lin.location)",
+		"description": "$(f280015x_driverlib_example_set_lin.description)",
+		"devtools": "$(f280015x_driverlib_example_set_lin.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_lpm_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","lpm"],
+		"name": "$(f280015x_driverlib_example_set_lpm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_lpm.location)",
+		"description": "$(f280015x_driverlib_example_set_lpm.description)",
+		"devtools": "$(f280015x_driverlib_example_set_lpm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_mcan_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","mcan"],
+		"name": "$(f280015x_driverlib_example_set_mcan.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_mcan.location)",
+		"description": "$(f280015x_driverlib_example_set_mcan.description)",
+		"devtools": "$(f280015x_driverlib_example_set_mcan.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_memcfg_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","memcfg"],
+		"name": "$(f280015x_driverlib_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_memcfg.location)",
+		"description": "$(f280015x_driverlib_example_set_memcfg.description)",
+		"devtools": "$(f280015x_driverlib_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_pinmux_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","pinmux"],
+		"name": "$(f280015x_driverlib_example_set_pinmux.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_pinmux.location)",
+		"description": "$(f280015x_driverlib_example_set_pinmux.description)",
+		"devtools": "$(f280015x_driverlib_example_set_pinmux.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_sci_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","sci"],
+		"name": "$(f280015x_driverlib_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_sci.location)",
+		"description": "$(f280015x_driverlib_example_set_sci.description)",
+		"devtools": "$(f280015x_driverlib_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_spi_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","spi"],
+		"name": "$(f280015x_driverlib_example_set_spi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_spi.location)",
+		"description": "$(f280015x_driverlib_example_set_spi.description)",
+		"devtools": "$(f280015x_driverlib_example_set_spi.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_sysctl_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","sysctl"],
+		"name": "$(f280015x_driverlib_example_set_sysctl.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_sysctl.location)",
+		"description": "$(f280015x_driverlib_example_set_sysctl.description)",
+		"devtools": "$(f280015x_driverlib_example_set_sysctl.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_transfer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","transfer"],
+		"name": "$(f280015x_driverlib_example_set_transfer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_transfer.location)",
+		"description": "$(f280015x_driverlib_example_set_transfer.description)",
+		"devtools": "$(f280015x_driverlib_example_set_transfer.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_timer_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","timer"],
+		"name": "$(f280015x_driverlib_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_timer.location)",
+		"description": "$(f280015x_driverlib_example_set_timer.description)",
+		"devtools": "$(f280015x_driverlib_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_universal_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","universal"],
+		"name": "$(f280015x_driverlib_example_set_universal.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_universal.location)",
+		"description": "$(f280015x_driverlib_example_set_universal.description)",
+		"devtools": "$(f280015x_driverlib_example_set_universal.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_watchdog_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","驱动程序库","watchdog"],
+		"name": "$(f280015x_driverlib_example_set_watchdog.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_watchdog.location)",
+		"description": "$(f280015x_driverlib_example_set_watchdog.description)",
+		"devtools": "$(f280015x_driverlib_example_set_watchdog.boards)"
+
+	}
+]

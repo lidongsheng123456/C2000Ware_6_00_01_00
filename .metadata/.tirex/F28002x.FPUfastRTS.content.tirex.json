@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(fpufastrts_category_examples_common)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","FPUfastRTS","Explore Directory","examples","common"],
+		"name": "f28002x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/FPUfastRTS/c28/examples/common/f28002x",
+		"description": ""
+	}
+]

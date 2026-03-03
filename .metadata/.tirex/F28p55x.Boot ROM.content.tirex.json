@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(bootrom_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Boot ROM","Explore Directory"],
+		"name": "f28P55x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/boot_rom/f28p55x",
+		"description": ""
+	}
+]

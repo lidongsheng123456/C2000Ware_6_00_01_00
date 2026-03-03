@@ -1,0 +1,48 @@
+[
+	{
+		"categories": [ ["$(usb_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB"],
+		"name": "Explore F2838x Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/usb/f2838x/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB"],
+		"name": "F2838x Library CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/usb/f2838x/ccs/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB"],
+		"name": "F2838x CM Library CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/usb/f2838x/ccs_cm/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB","Documents"],
+		"name": "F2838x USB User's Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/usb/f2838x/docs/F2838x_USBL_UG.pdf",
+		"description": ""
+	}
+]

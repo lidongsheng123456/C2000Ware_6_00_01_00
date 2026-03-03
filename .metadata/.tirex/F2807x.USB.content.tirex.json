@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(usb_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB"],
+		"name": "Explore F2807x Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2807x"],
+		"location": "$(libraries_path)/communications/usb/f2807x/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB"],
+		"name": "F2807x Library CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2807x"],
+		"location": "$(libraries_path)/communications/usb/f2807x/ccs/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB","Documents"],
+		"name": "F2807x USB User's Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2807x"],
+		"location": "$(libraries_path)/communications/usb/f2807x/docs/F2807x_USBL_UG.pdf",
+		"description": ""
+	}
+]

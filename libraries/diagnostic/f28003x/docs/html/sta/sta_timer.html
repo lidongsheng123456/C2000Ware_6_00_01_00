@@ -1,0 +1,327 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>STA_Timer Functions &mdash; F28003x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28003x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Self-Test Application" href="index.html"/>
+        <link rel="next" title="STA_Comm Functions" href="sta_comm.html"/>
+        <link rel="prev" title="STA_Tests Functions" href="sta_tests.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28003x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../library/index.html">Software Diagnostic Library</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Self-Test Application</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#getting-started">Getting Started</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#example-behavior">Example Behavior</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#sta-utility-functions">STA Utility Functions</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="sta_tests.html">STA_Tests Functions</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">STA_Timer Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_comm.html">STA_Comm Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_util.html">STA_Util Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_user.html">STA_User Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28003x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Self-Test Application</a> &raquo;</li>
+      <li>STA_Timer Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="sta-timer-functions">
+<span id="sta-timer"></span><h1>STA_Timer Functions<a class="headerlink" href="#sta-timer-functions" title="Permalink to this headline">¶</a></h1>
+<dl class="group">
+<dt>
+<span class="target" id="group__sta__timer"></span><em>group</em> <code class="sig-name descname">sta_timer</code></dt>
+<dd><p>This module handles the initialization and handling of the CPU timer system used to time the execution of the tests run by this application.</p>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">sta_timer.c</span></code>, with <code class="docutils literal notranslate"><span class="pre">sta_timer.h</span></code> containing the API declarations. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt>
+<span class="target" id="group__sta__timer_1ga6b8aad166a9fd0f285d40ad9b7592298"></span><code class="sig-name descname">__interrupt void STA_Timer_timer0Isr(void)</code></dt>
+<dd><p>Timer 0 ISR. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv416STA_Timer_config8uint16_t">
+<span id="_CPPv316STA_Timer_config8uint16_t"></span><span id="_CPPv216STA_Timer_config8uint16_t"></span><span id="STA_Timer_config__uint16_t"></span><span class="target" id="group__sta__timer_1ga56ba1b3785caa65ecf57c99676b1b4e9"></span>void <code class="sig-name descname">STA_Timer_config</code><span class="sig-paren">(</span>uint16_t <em>msTimeOut</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv416STA_Timer_config8uint16_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Configures Timer 0 to tick so that the STA will continue to make progress. </p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">msTimeOut</span></code>: is the number of milliseconds between each execution of a test found in sta_tests.c. Another test will execute every time this STA timer runs out.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv420STA_Timer_isTimedOutv">
+<span id="_CPPv320STA_Timer_isTimedOutv"></span><span id="_CPPv220STA_Timer_isTimedOutv"></span><span id="STA_Timer_isTimedOut__void"></span><span class="target" id="group__sta__timer_1ga6f24eb6a213a2dfdea2ae53f24e0423b"></span>bool <code class="sig-name descname">STA_Timer_isTimedOut</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv420STA_Timer_isTimedOutv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Checks if Timer 0 has timed-out. </p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>Returns true if the timer has timed-out and false if it has not. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv422STA_Timer_clearTimeOutv">
+<span id="_CPPv322STA_Timer_clearTimeOutv"></span><span id="_CPPv222STA_Timer_clearTimeOutv"></span><span id="STA_Timer_clearTimeOut__void"></span><span class="target" id="group__sta__timer_1gab9f8d6684373e018051524de3dd18786"></span>void <code class="sig-name descname">STA_Timer_clearTimeOut</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv422STA_Timer_clearTimeOutv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Clears Timer 0 time-out flag. </p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv417STA_Timer_restartv">
+<span id="_CPPv317STA_Timer_restartv"></span><span id="_CPPv217STA_Timer_restartv"></span><span id="STA_Timer_restart__void"></span><span class="target" id="group__sta__timer_1ga0aae2c3c74f3a3c541c876d8db943122"></span>void <code class="sig-name descname">STA_Timer_restart</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv417STA_Timer_restartv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Restarts Timer 0. </p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="sta_tests.html" class="btn btn-neutral float-left" title="STA_Tests Functions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="sta_comm.html" class="btn btn-neutral float-right" title="STA_Comm Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

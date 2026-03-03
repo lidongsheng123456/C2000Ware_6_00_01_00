@@ -1,0 +1,35 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../../../../driverlib/interrupt.c -> interrupt.c",
+            "+../../../../driverlib/gpio.c -> gpio.c",
+            "+../28p65x_flash_programming_cpu1tocpu2_RAM_28p65.cmd -> 28p65x_flash_programming_cpu1tocpu2_RAM_28p65.cmd",
+            "+../f28p65x_codestartbranch_cpu1.asm -> f28p65x_codestartbranch_cpu1.asm",
+            "+../flash_kernel_c28x_dual_ex1_sci_flash_kernel_cpu1.c -> flash_kernel_c28x_dual_ex1_sci_flash_kernel_cpu1.c",
+            "+../../../../driverlib/inc/hw_sysctl.h -> hw_sysctl.h",
+            "+../../../../driverlib/sysctl.h -> sysctl.h",
+            "+../../../../driverlib/sysctl.c -> sysctl.c",
+            "+../flash_kernel_c28x_dual_ex1_sci_boot_cpu1.c -> flash_kernel_c28x_dual_ex1_sci_boot_cpu1.c",
+            "+../flash_kernel_c28x_dual_ex1_sci_get_function_cpu1.c -> flash_kernel_c28x_dual_ex1_sci_get_function_cpu1.c",
+            "+../flash_kernel_c28x_dual_ex1_boot_cpu1.c -> flash_kernel_c28x_dual_ex1_boot_cpu1.c",
+            "+../flash_kernel_c28x_dual_ex1_erase_cpu1.c -> flash_kernel_c28x_dual_ex1_erase_cpu1.c",
+            "+../flash_kernel_c28x_dual_ex1_erase_cpu1.h -> flash_kernel_c28x_dual_ex1_erase_cpu1.h",
+            "+../flash_kernel_c28x_dual_ex1_verify_cpu1.c -> flash_kernel_c28x_dual_ex1_verify_cpu1.c",
+            "+../flash_kernel_c28x_dual_ex1_verify_cpu1.h -> flash_kernel_c28x_dual_ex1_verify_cpu1.h",
+            "+../f28p65x_kernel_commands_cpu1.h -> f28p65x_kernel_commands_cpu1.h",
+            "+../cpu1bootrom.h -> cpu1bootrom.h",
+            "+../cpu1brom_boot_modes.h -> cpu1brom_boot_modes.h",
+            "+../cpu1brom_utils.h -> cpu1brom_utils.h",
+            "+../bootloader_sci.h -> bootloader_sci.h",
+            "+../uart.h -> uart.h",
+            "+../hw_types.h -> hw_types.h",
+            "+../../../../../../libraries/flash_api/f28p65x/lib/FAPI_F28P65x_EABI_v3.00.02.lib -> FAPI_F28P65x_EABI_v3.00.02.lib",
+            "+../../../../../../libraries/boot_rom/f28P65x/rev0/rom_symbol_libs/cpu1/bootROM/lib/f28P65x_CPU1_BootROM_Symbols.lib -> f28P65x_CPU1_BootROM_Symbols.lib",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib"
+        ]
+    }
+]

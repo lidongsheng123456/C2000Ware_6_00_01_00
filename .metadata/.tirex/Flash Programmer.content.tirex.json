@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(serial_flash_programmer_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","flash programmers","serial flash programmer"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/flash_programmers/serial_flash_programmer",
+		"description": "Texas Instruments C2000 Serial Flash Programmer Example Package"
+	},
+	{
+		"categories": [ ["$(can_flash_programmer_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","flash programmers","can flash programmer"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/flash_programmers/can_flash_programmer",
+		"description": "Texas Instruments C2000 CAN Flash Programmer Example Package"
+	}
+]

@@ -1,0 +1,19 @@
+[
+    {
+        "files": [
+            "+../../../../../../../libraries/flash_api/f28p65x/lib/FAPI_F28P65x_EABI_v3.00.02.lib -> FAPI_F28P65x_EABI_v3.00.02.lib",
+            "+../../flash_programming_f28p65x.h -> flash_programming_f28p65x.h",
+            "+../../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> device/f28p65x_codestartbranch.asm",
+            "+../../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../../../../../driverlib/sysctl.c -> sysctl.c",
+            "+../../../../../driverlib/sysctl.h -> sysctl.h",
+            "+../../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../driverlib -> device/driverlib",
+            "+../../../../../../../device_support/f28p65x/common/cmd/28p65x_flash_api_lnk_CPU1.cmd -> 28p65x_flash_api_lnk_CPU1.cmd",
+            "+../flashapi_cpu1_128bitprogramming.c -> flashapi_cpu1_128bitprogramming.c"
+        ]
+    }
+]

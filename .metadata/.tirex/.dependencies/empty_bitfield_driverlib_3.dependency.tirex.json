@@ -1,0 +1,24 @@
+[
+    {
+        "files": [
+            "+../../../../../common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../common/include/device.h -> device/device.h",
+            "+../../../../../common/source/device.c -> device/device.c",
+            "+../../../../../common/source/F2807x_CodeStartBranch.asm -> F2807x_CodeStartBranch.asm",
+            "+../../../../../common/source/F2807x_DefaultISR.c -> F2807x_DefaultISR.c",
+            "+../../../../../common/source/F2807x_Gpio.c -> F2807x_Gpio.c",
+            "+../../../../../common/source/F2807x_PieCtrl.c -> F2807x_PieCtrl.c",
+            "+../../../../../common/source/F2807x_PieVect.c -> F2807x_PieVect.c",
+            "+../../../../../common/source/F2807x_SysCtrl.c -> F2807x_SysCtrl.c",
+            "+../../../../../common/source/F2807x_usDelay.asm -> F2807x_usDelay.asm",
+            "+../../../../../headers/cmd/F2807x_Headers_nonBIOS.cmd -> F2807x_Headers_nonBIOS.cmd",
+            "+../../../../../headers/source/F2807x_GlobalVariableDefs.c -> F2807x_GlobalVariableDefs.c",
+            "+../../../../../common/targetConfigs/TMS320F28075.ccxml -> targetConfigs/TMS320F28075.ccxml",
+            "+../../../../../common/cmd/2807x_Generic_RAM_lnk.cmd -> 2807x_Generic_RAM_lnk.cmd",
+            "+../../../../../common/cmd/2807x_Generic_FLASH_lnk.cmd -> 2807x_Generic_FLASH_lnk.cmd",
+            "+../../../../../../../driverlib/f2807x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../../driverlib/f2807x/driverlib -> device/driverlib",
+            "+../empty_bitfield_driverlib_main.c -> empty_bitfield_driverlib_main.c"
+        ]
+    }
+]

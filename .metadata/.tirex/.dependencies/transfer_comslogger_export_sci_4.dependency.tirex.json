@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../transfer_comslogger_export_sci.c -> transfer_comslogger_export_sci.c",
+            "+../transfer_comslogger_export_sci.syscfg -> transfer_comslogger_export_sci.syscfg"
+        ]
+    }
+]

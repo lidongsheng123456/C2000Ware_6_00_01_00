@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f280015x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f280015x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f280015x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f280015x/common/targetConfigs/TMS320F2800157.ccxml -> targetConfigs/TMS320F2800157.ccxml",
+            "+../linker_cmd/280015x_freertos_ram_lnk.cmd -> 280015x_freertos_ram_lnk.cmd",
+            "+../linker_cmd/280015x_freertos_flash_lnk.cmd -> 280015x_freertos_flash_lnk.cmd",
+            "+../../../../../driverlib/f280015x/driverlib -> device/driverlib",
+            "+../../../../../device_support/f280015x/common/source/f280015x_codestartbranch.asm -> device/f280015x_codestartbranch.asm",
+            "+../../../../../driverlib/f280015x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../freertos_ex1_c28x_led_blinky_syscfg.c -> freertos_ex1_c28x_led_blinky_syscfg.c",
+            "+../freertos_ex1_c28x_led_blinky_syscfg.syscfg -> freertos_ex1_c28x_led_blinky_syscfg.syscfg"
+        ]
+    }
+]

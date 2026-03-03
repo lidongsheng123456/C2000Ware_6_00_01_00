@@ -1,0 +1,286 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Test of parity/ECC logic in SRAM &mdash; F28P65x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28P65x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Safety Feature and Diagnostic Examples" href="index.html"/>
+        <link rel="next" title="Software test of watchdog operation" href="sdl_ex_watchdog.html"/>
+        <link rel="prev" title="RAM access protection violation detection" href="sdl_ex_ram_access_protect.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28P65x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../library/index.html">Software Diagnostic Library</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Safety Feature and Diagnostic Examples</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="sdl_ex_dcsm_ffi.html">Using DCSM for Freedom From Interference (FFI)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sdl_ex_flash_ecc_test.html">Test of ECC logic in Flash</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sdl_ex_flash_prefetch_test.html">Test of Flash Prefetch, Data Cache, and Wait-States</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sdl_ex_mcd_test.html">Missing clock detection</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sdl_ex_ram_access_protect.html">RAM access protection violation detection</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">Test of parity/ECC logic in SRAM</a></li>
+<li class="toctree-l2"><a class="reference internal" href="sdl_ex_watchdog.html">Software test of watchdog operation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28P65x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Safety Feature and Diagnostic Examples</a> &raquo;</li>
+      <li>Test of parity/ECC logic in SRAM</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="test-of-parity-ecc-logic-in-sram">
+<span id="sdl-ex-ram-ecc-parity-test"></span><h1>Test of parity/ECC logic in SRAM<a class="headerlink" href="#test-of-parity-ecc-logic-in-sram" title="Permalink to this headline">¶</a></h1>
+<dl class="group">
+<dt>
+<span class="target" id="group__sdl__ex__ram__ecc__parity__test"></span><em>group</em> <code class="sig-name descname">sdl_ex_ram_ecc_parity_test</code></dt>
+<dd><p><em>sdl_ex_ram_ecc_parity_test</em></p>
+<p>This example demonstrates how to check the SRAM ECC or parity logic functionality.</p>
+<p>Three types of SRAM errors are generated to demonstrate the use of the SRAM test modes and the checking of the related flag and information registers. These types are parity errors, correctable ECC errors, and uncorrectable ECC errors. See your device data sheet to determine which memories have ECC and which have parity.</p>
+<p>The flow for most of these tests to to put the SRAM into a test mode that either allows the data to be written with an update to the ECC/parity or allows the ECC/parity to be written to directly. A bit or multiple bits at a location in that SRAM block are then flipped depending on the type of error being tested. The test mode is then disabled and a read is performed at that location, prompting the detection or correction of the error. This process is then repeated, moving to the next bit or pair of bits until all 32 bits of that location are tested.</p>
+<p>Note that each SRAM (GS0, GS1, etc…) has its own wrapper logic, so this test should be performed for each SRAM in use.</p>
+<p>On some devices, there is also a test of the EtherCAT RAM which initializes the EtherCAT RAM, introduces an error, and then reads location in the RAM to detect it. An NMI will occur if the error is correctly detected.</p>
+<p>When debugging this example, single-stepping over parts of the code can cause the example to fail, as the error handling ISRs may be prevented from executing. If you run into this issue, instead of using the “step into” and “step over” to examine the code, place breakpoints and run from breakpoint to breakpoint to allow the interrupts to execute.</p>
+<p><strong>External</strong> <strong>Connections</strong> <ul class="simple">
+<li><p>None.</p></li>
+</ul>
+</p>
+<p><strong>Watch</strong> <strong>Variables</strong> <ul class="simple">
+<li><p><strong>nmiISRFlag</strong> - Indicates that the NMI was triggered and called the ISR.</p></li>
+<li><p><strong>nmiStatus</strong> - NMI status flags read in the ISR.</p></li>
+<li><p><strong>errorISRFlag</strong> - Indicates that the correctable RAM error interrupt was triggered and called the ISR.</p></li>
+<li><p><strong>errorStatus</strong> - Correctable RAM error status flags read in the ISR.</p></li>
+<li><p><strong>errorCount</strong> - Number of correctable errors detected read in the ISR.</p></li>
+<li><p><strong>errorAddr</strong> - Address at which the error was detected.</p></li>
+<li><p><strong>result</strong> - Status of a successful detection and handling of RAM errors. </p></li>
+</ul>
+</p>
+</dd></dl>
+
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="sdl_ex_ram_access_protect.html" class="btn btn-neutral float-left" title="RAM access protection violation detection" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="sdl_ex_watchdog.html" class="btn btn-neutral float-right" title="Software test of watchdog operation" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

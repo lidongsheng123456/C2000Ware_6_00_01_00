@@ -1,0 +1,35 @@
+[
+	{
+		"categories": [ ["$(fixedpoint_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","FixedPoint","Explore Directory","cmd"],
+		"name": "F28003x_FIXPT_FFT_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/FixedPoint/c28/cmd/F28003x_FIXPT_FFT_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fixedpoint_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","FixedPoint","Explore Directory","cmd"],
+		"name": "F28003x_FIXPT_FIR_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/FixedPoint/c28/cmd/F28003x_FIXPT_FIR_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fixedpoint_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","FixedPoint","Explore Directory","cmd"],
+		"name": "F28003x_FIXPT_IIR5BIQ_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/dsp/FixedPoint/c28/cmd/F28003x_FIXPT_IIR5BIQ_lnk.cmd",
+		"description": ""
+	}
+]

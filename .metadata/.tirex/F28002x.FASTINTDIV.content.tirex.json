@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(fastintdiv_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","FASTINTDIV","Explore Directory","cmd"],
+		"name": "28002x_RAM_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/cmd/28002x_RAM_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fastintdiv_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","FASTINTDIV","Explore Directory","examples"],
+		"name": "f28002x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/examples/f28002x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fastintdiv_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","FASTINTDIV","Examples"],
+		"name": "F28002x FAST INTDIV CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28002x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/examples/f28002x/CCS/fastintdiv_example.projectspec",
+		"description": ""
+	}
+]

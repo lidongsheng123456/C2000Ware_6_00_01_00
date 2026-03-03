@@ -1,0 +1,428 @@
+[
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_driverlib)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Driverlib"],
+		"name": "f2837xs_driverlib",
+		"resourceType": "project.ccs",
+		"resourceClass": ["other"],
+		"location": "$(driverlib_path)/f2837xs/driverlib/ccs/driverlib.projectspec",
+		"description": "Driverlib CCS projectspec file for F2837xs"
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_adc)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","adc"],
+		"name": "$(f2837xs_driverlib_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_adc.location)",
+		"description": "$(f2837xs_driverlib_example_set_adc.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_can)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","can"],
+		"name": "$(f2837xs_driverlib_example_set_can.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_can.location)",
+		"description": "$(f2837xs_driverlib_example_set_can.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_can.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_cla)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","cla"],
+		"name": "$(f2837xs_driverlib_example_set_cla.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_cla.location)",
+		"description": "$(f2837xs_driverlib_example_set_cla.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_cla.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_clb)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","clb"],
+		"name": "$(f2837xs_driverlib_example_set_clb.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_clb.location)",
+		"description": "$(f2837xs_driverlib_example_set_clb.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_clb.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_cmpss)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","cmpss"],
+		"name": "$(f2837xs_driverlib_example_set_cmpss.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_cmpss.location)",
+		"description": "$(f2837xs_driverlib_example_set_cmpss.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_cmpss.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_dac)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","dac"],
+		"name": "$(f2837xs_driverlib_example_set_dac.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_dac.location)",
+		"description": "$(f2837xs_driverlib_example_set_dac.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_dac.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_dcsm)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","dcsm"],
+		"name": "$(f2837xs_driverlib_example_set_dcsm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_dcsm.location)",
+		"description": "$(f2837xs_driverlib_example_set_dcsm.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_dcsm.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_dma)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","dma"],
+		"name": "$(f2837xs_driverlib_example_set_dma.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_dma.location)",
+		"description": "$(f2837xs_driverlib_example_set_dma.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_dma.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_ecap)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","ecap"],
+		"name": "$(f2837xs_driverlib_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_ecap.location)",
+		"description": "$(f2837xs_driverlib_example_set_ecap.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_emif)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","emif"],
+		"name": "$(f2837xs_driverlib_example_set_emif.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_emif.location)",
+		"description": "$(f2837xs_driverlib_example_set_emif.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_emif.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_empty_projects)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","empty_projects"],
+		"name": "$(f2837xs_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_empty_projects.location)",
+		"description": "$(f2837xs_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_epwm)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","epwm"],
+		"name": "$(f2837xs_driverlib_example_set_epwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_epwm.location)",
+		"description": "$(f2837xs_driverlib_example_set_epwm.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_epwm.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_eqep)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","eqep"],
+		"name": "$(f2837xs_driverlib_example_set_eqep.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_eqep.location)",
+		"description": "$(f2837xs_driverlib_example_set_eqep.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_eqep.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_gpio)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","gpio"],
+		"name": "$(f2837xs_driverlib_example_set_gpio.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_gpio.location)",
+		"description": "$(f2837xs_driverlib_example_set_gpio.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_gpio.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_hrpwm)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","hrpwm"],
+		"name": "$(f2837xs_driverlib_example_set_hrpwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_hrpwm.location)",
+		"description": "$(f2837xs_driverlib_example_set_hrpwm.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_hrpwm.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_i2c)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","i2c"],
+		"name": "$(f2837xs_driverlib_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_i2c.location)",
+		"description": "$(f2837xs_driverlib_example_set_i2c.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_interrupt)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","interrupt"],
+		"name": "$(f2837xs_driverlib_example_set_interrupt.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_interrupt.location)",
+		"description": "$(f2837xs_driverlib_example_set_interrupt.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_interrupt.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_led)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","led"],
+		"name": "$(f2837xs_driverlib_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_led.location)",
+		"description": "$(f2837xs_driverlib_example_set_led.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_lpm)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","lpm"],
+		"name": "$(f2837xs_driverlib_example_set_lpm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_lpm.location)",
+		"description": "$(f2837xs_driverlib_example_set_lpm.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_lpm.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_mcbsp)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","mcbsp"],
+		"name": "$(f2837xs_driverlib_example_set_mcbsp.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_mcbsp.location)",
+		"description": "$(f2837xs_driverlib_example_set_mcbsp.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_mcbsp.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_pinmux)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","pinmux"],
+		"name": "$(f2837xs_driverlib_example_set_pinmux.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_pinmux.location)",
+		"description": "$(f2837xs_driverlib_example_set_pinmux.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_pinmux.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_sci)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","sci"],
+		"name": "$(f2837xs_driverlib_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_sci.location)",
+		"description": "$(f2837xs_driverlib_example_set_sci.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_spi)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","spi"],
+		"name": "$(f2837xs_driverlib_example_set_spi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_spi.location)",
+		"description": "$(f2837xs_driverlib_example_set_spi.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_spi.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_usb)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","usb"],
+		"name": "$(f2837xs_driverlib_example_set_usb.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_usb.location)",
+		"description": "$(f2837xs_driverlib_example_set_usb.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_usb.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_timer)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","timer"],
+		"name": "$(f2837xs_driverlib_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_timer.location)",
+		"description": "$(f2837xs_driverlib_example_set_timer.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_upp)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","upp"],
+		"name": "$(f2837xs_driverlib_example_set_upp.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_upp.location)",
+		"description": "$(f2837xs_driverlib_example_set_upp.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_upp.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_driverlib_examples_category_watchdog)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cpu1","watchdog"],
+		"name": "$(f2837xs_driverlib_example_set_watchdog.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2837xs_driverlib_example_set_watchdog.location)",
+		"description": "$(f2837xs_driverlib_example_set_watchdog.description)",
+		"devtools": "$(f2837xs_driverlib_example_set_watchdog.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_cpu1_bitfield_examples_category)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","cpu1"],
+		"name": "$(f2837xs_bitfield_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["other"],
+		"location": "$(f2837xs_bitfield_example_set.location)",
+		"description": "$(f2837xs_bitfield_example_set.description)",
+		"devtools": "$(f2837xs_bitfield_example_set.boards)"
+
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_examples_category)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples"],
+		"name": "Driverlib Empty Example CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(driverlib_path)/f2837xs/examples/cpu1/empty_projects/CCS/empty_driverlib_project.projectspec",
+		"description": ""
+	},
+	{
+		"devices": [ "F28374S","F28375S","F28376S","F28377","F28379S" ],
+		"categories": [ ["$(device_examples_category)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples"],
+		"name": "Driverlib + Bit-Field Empty Example CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.empty"],
+		"location": "$(device_support_path)/f2837xs/examples/cpu1/empty_bitfield_driverlib/cpu01/ccs/empty_bitfield_driverlib.projectspec",
+		"description": ""
+	}
+]

@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(usb_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB"],
+		"name": "浏览 F2806x 目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2806x"],
+		"location": "$(libraries_path)/communications/usb/f2806x/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB"],
+		"name": "F2806x 库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2806x"],
+		"location": "$(libraries_path)/communications/usb/f2806x/ccs/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB","文档"],
+		"name": "F2806x USB 用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2806x"],
+		"location": "$(libraries_path)/communications/usb/f2806x/docs/F2806x_USBL_UG.pdf",
+		"description": ""
+	}
+]

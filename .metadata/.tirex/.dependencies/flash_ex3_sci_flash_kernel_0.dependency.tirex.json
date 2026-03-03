@@ -1,0 +1,28 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/flash_api/f280013x/lib/FAPI_F280013x_EABI_v2.00.10.lib -> FAPI_F280013x_EABI_v2.00.10.lib",
+            "+../../../../../device_support/f280013x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f280013x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f280013x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f280013x/common/targetConfigs/TMS320F2800137.ccxml -> targetConfigs/TMS320F2800137.ccxml",
+            "+../../../../../device_support/f280013x/common/cmd/280013x_flash_kernel_ram_lnk.cmd -> 280013x_flash_kernel_ram_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../cpu1bootrom.h -> cpu1bootrom.h",
+            "+../../../../../libraries/boot_rom/f280013x/revb/rom_sources/F280013x_ROM/bootROM/include/cpu1brom_boot_modes.h -> cpu1brom_boot_modes.h",
+            "+../flash_programming_f280013x.h -> flash_programming_f280013x.h",
+            "+../flash_kernel_ex3_codestartbranch.asm -> flash_kernel_ex3_codestartbranch.asm",
+            "+../flash_kernel_ex3_sci_flash_kernel.c -> flash_kernel_ex3_sci_flash_kernel.c",
+            "+../flash_kernel_ex3_boot.c -> flash_kernel_ex3_boot.c",
+            "+../flash_kernel_ex3_erase.c -> flash_kernel_ex3_erase.c",
+            "+../flash_kernel_ex3_erase.h -> flash_kernel_ex3_erase.h",
+            "+../flash_kernel_ex3_sci_get_function.c -> flash_kernel_ex3_sci_get_function.c",
+            "+../flash_kernel_ex3_verify.h -> flash_kernel_ex3_verify.h",
+            "+../flash_kernel_ex3_verify.c -> flash_kernel_ex3_verify.c",
+            "+../flash_kernel_ex3_sci_boot.c -> flash_kernel_ex3_sci_boot.c",
+            "+../flash_kernel_ex3_commands.h -> flash_kernel_ex3_commands.h",
+            "+../../../driverlib/dcsm.c -> dcsm.c"
+        ]
+    }
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/flash_api/f28p55x/lib/FAPI_F28P55x_EABI_v4.00.00.lib -> FAPI_F28P55x_EABI_v4.00.00.lib",
+            "+../flash_programming_f28p55x.h -> flash_programming_f28p55x.h",
+            "+../../../../../device_support/f28p55x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28p55x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28p55x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28p55x/common/source/f28p55x_codestartbranch.asm -> device/f28p55x_codestartbranch.asm",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../../../../../device_support/f28p55x/common/cmd/28p55x_flash_api_512bit_lnk.cmd -> 28p55x_flash_api_512bit_lnk.cmd",
+            "+../flashapi_512bit_programming.c -> flashapi_512bit_programming.c"
+        ]
+    }
+]

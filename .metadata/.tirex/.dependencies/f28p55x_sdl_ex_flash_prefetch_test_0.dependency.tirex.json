@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f28p55x/common/cmd/28p55x_generic_flash_lnk.cmd -> 28p55x_generic_flash_lnk.cmd",
+            "+../../../../../../driverlib/f28p55x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f28p55x_diagnostic_stl_debug.lib -> f28p55x_diagnostic_stl_debug.lib",
+            "+../../../../../../driverlib/f28p55x/driverlib -> device/driverlib",
+            "+../sdl_ex_flash_prefetch_test.c -> sdl_ex_flash_prefetch_test.c",
+            "+../sdl_ex_flash_prefetch_test_func.asm -> sdl_ex_flash_prefetch_test_func.asm",
+            "+../../test_application/sta_util.c -> sta_util.c",
+            "+../../../../../../device_support/f28p55x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p55x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p55x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28p55x/common/source/f28p55x_codestartbranch.asm -> f28p55x_codestartbranch.asm",
+            "+../../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> TMS320F28P550SJ9.ccxml"
+        ]
+    }
+]

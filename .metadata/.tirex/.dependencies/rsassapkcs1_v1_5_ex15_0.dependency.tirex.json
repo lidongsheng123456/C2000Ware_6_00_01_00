@@ -1,0 +1,27 @@
+[
+    {
+        "files": [
+            "+../../sha/source/sha256.c -> src/sha256.c",
+            "+../../sha/include/sha256.h -> inc/sha256.h",
+            "+../../sha/source/sha384.c -> src/sha384.c",
+            "+../../sha/include/sha384.h -> inc/sha384.h",
+            "+../../aes/source/aes_common.c -> src/aes_common.c",
+            "+../../aes/include/aes_common.h -> inc/aes_common.h",
+            "+../../aes/source/aes_ctr.c -> src/aes_ctr.c",
+            "+../../aes/include/aes_ctr.h -> inc/aes_ctr.h",
+            "+../../rsa/source/emsa_pkcs1_v1_5.c -> src/emsa_pkcs1_v1_5.c",
+            "+../../rsa/include/emsa_pkcs1_v1_5.h -> inc/emsa_pkcs1_v1_5.h",
+            "+../../rsa/source/mpi.c -> src/mpi.c",
+            "+../../rsa/include/mpi.h -> inc/mpi.h",
+            "+../../rsa/source/rsassa_pkcs1_v1_5.c -> src/rsassa_pkcs1_v1_5.c",
+            "+../../rsa/include/rsassa_pkcs1_v1_5.h -> inc/rsassa_pkcs1_v1_5.h",
+            "+../../rsa/source/yarrow.c -> src/yarrow.c",
+            "+../../rsa/include/yarrow.h -> inc/yarrow.h",
+            "+../../rsa/include/logtab.h -> inc/logtab.h",
+            "+../../rsa/include/mpi-config.h -> inc/mpi-config.h",
+            "+../../rsa/include/mpi-types.h -> inc/mpi-types.h",
+            "+../rsassa_pkcs1_v1_5_ex15.c -> rsassa_pkcs1_v1_5_ex15.c",
+            "+../28p65x_generic_flash_lnk_cpu1.cmd -> 28p65x_generic_flash_lnk_cpu1.cmd"
+        ]
+    }
+]

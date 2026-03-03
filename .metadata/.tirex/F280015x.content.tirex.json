@@ -1,0 +1,617 @@
+[
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Driverlib"],
+		"name": "f280015x_driverlib",
+		"resourceType": "project.ccs",
+		"resourceClass": ["other"],
+		"location": "$(driverlib_path)/f280015x/driverlib/ccs/driverlib.projectspec",
+		"description": "Driverlib CCS projectspec file for F280015x"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_analog_subsystems)"] ],
+		"mainCategories":[["English"]],
+		"subCategories": ["Training","device","F280015x","analog_subsytems"],
+		"name": "$(f280013x_training_example_set_analog_subsystems.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_analog_subsystems.location)",
+		"description": "$(f280013x_training_example_set_analog_subsystems.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_communication_peripherals)"] ],
+		"mainCategories":[["English"]],
+		"subCategories": ["Training","device","F280015x","communication_peripherals"],
+		"name": "$(f280015x_training_example_set_communication_peripherals.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_communication_peripherals.location)",
+		"description": "$(f280015x_training_example_set_communication_peripherals.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_control_peripherals)"] ],
+		"mainCategories":[["English"]],
+		"subCategories": ["Training","device","F280015x","control_peripherals"],
+		"name": "$(f280015x_training_example_set_control_peripherals.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_control_peripherals.location)",
+		"description": "$(f280015x_training_example_set_control_peripherals.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_empty_lab)"] ],
+		"mainCategories":[["English"]],
+		"subCategories": ["Training","device","F280015x","empty_lab"],
+		"name": "$(f280015x_training_example_set_empty_lab.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_empty_lab.location)",
+		"description": "$(f280015x_training_example_set_empty_lab.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_getting_started)"] ],
+		"mainCategories":[["English"]],
+		"subCategories": ["Training","device","F280015x","getting_started"],
+		"name": "$(f280015x_training_example_set_getting_started.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_getting_started.location)",
+		"description": "$(f280015x_training_example_set_getting_started.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(f280015x_training_set_system_design)"] ],
+		"mainCategories":[["English"]],
+		"subCategories": ["Training","device","F280015x","system_design"],
+		"name": "$(f280015x_training_example_set_system_design.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_training_example_set_system_design.location)",
+		"description": "$(f280015x_training_example_set_system_design.description)"
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_adc)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","adc"],
+		"name": "$(f280015x_bitfield_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_adc.location)",
+		"description": "$(f280015x_bitfield_example_set_adc.description)",
+		"devtools": "$(f280015x_bitfield_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_empty_projects)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","empty_projects"],
+		"name": "$(f280015x_bitfield_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_empty_projects.location)",
+		"description": "$(f280015x_bitfield_example_set_empty_projects.description)",
+		"devtools": "$(f280015x_bitfield_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_ecap)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","ecap"],
+		"name": "$(f280015x_bitfield_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_ecap.location)",
+		"description": "$(f280015x_bitfield_example_set_ecap.description)",
+		"devtools": "$(f280015x_bitfield_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_hrpwm)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","hrpwm"],
+		"name": "$(f280015x_bitfield_example_set_hrpwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_hrpwm.location)",
+		"description": "$(f280015x_bitfield_example_set_hrpwm.description)",
+		"devtools": "$(f280015x_bitfield_example_set_hrpwm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_i2c)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","i2c"],
+		"name": "$(f280015x_bitfield_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_i2c.location)",
+		"description": "$(f280015x_bitfield_example_set_i2c.description)",
+		"devtools": "$(f280015x_bitfield_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_led)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","led"],
+		"name": "$(f280015x_bitfield_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_led.location)",
+		"description": "$(f280015x_bitfield_example_set_ecap.description)",
+		"devtools": "$(f280015x_bitfield_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_sci)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","sci"],
+		"name": "$(f280015x_bitfield_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_sci.location)",
+		"description": "$(f280015x_bitfield_example_set_sci.description)",
+		"devtools": "$(f280015x_bitfield_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_spi)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","spi"],
+		"name": "$(f280015x_bitfield_example_set_spi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_spi.location)",
+		"description": "$(f280015x_bitfield_example_set_spi.description)",
+		"devtools": "$(f280015x_bitfield_example_set_spi.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_bitfield_examples_category_timer)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","timer"],
+		"name": "$(f280015x_bitfield_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_bitfield_example_set_timer.location)",
+		"description": "$(f280015x_bitfield_example_set_timer.description)",
+		"devtools": "$(f280015x_bitfield_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_adc)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","adc"],
+		"name": "$(f280015x_driverlib_example_set_adc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_adc.location)",
+		"description": "$(f280015x_driverlib_example_set_adc.description)",
+		"devtools": "$(f280015x_driverlib_example_set_adc.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_can)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","can"],
+		"name": "$(f280015x_driverlib_example_set_can.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_can.location)",
+		"description": "$(f280015x_driverlib_example_set_can.description)",
+		"devtools": "$(f280015x_driverlib_example_set_can.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_cmpss)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cmpss"],
+		"name": "$(f280015x_driverlib_example_set_cmpss.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_cmpss.location)",
+		"description": "$(f280015x_driverlib_example_set_cmpss.description)",
+		"devtools": "$(f280015x_driverlib_example_set_cmpss.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_cmpss_lite)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","cmpss_lite"],
+		"name": "$(f280015x_driverlib_example_set_cmpss_lite.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_cmpss_lite.location)",
+		"description": "$(f280015x_driverlib_example_set_cmpss_lite.description)",
+		"devtools": "$(f280015x_driverlib_example_set_cmpss_lite.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_dcc)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","dcc"],
+		"name": "$(f280015x_driverlib_example_set_dcc.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_dcc.location)",
+		"description": "$(f280015x_driverlib_example_set_dcc.description)",
+		"devtools": "$(f280015x_driverlib_example_set_dcc.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_dcsm)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","dcsm"],
+		"name": "$(f280015x_driverlib_example_set_dcsm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_dcsm.location)",
+		"description": "$(f280015x_driverlib_example_set_dcsm.description)",
+		"devtools": "$(f280015x_driverlib_example_set_dcsm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_ecap)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","ecap"],
+		"name": "$(f280015x_driverlib_example_set_ecap.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_ecap.location)",
+		"description": "$(f280015x_driverlib_example_set_ecap.description)",
+		"devtools": "$(f280015x_driverlib_example_set_ecap.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_empty_projects)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","empty_projects"],
+		"name": "$(f280015x_driverlib_example_set_empty_projects.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_empty_projects.location)",
+		"description": "$(f280015x_driverlib_example_set_empty_projects.description)",
+		"devtools": "$(f280015x_driverlib_example_set_empty_projects.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_epg)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","epg"],
+		"name": "$(f280015x_driverlib_example_set_epg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_epg.location)",
+		"description": "$(f280015x_driverlib_example_set_epg.description)",
+		"devtools": "$(f280015x_driverlib_example_set_epg.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_epwm)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","epwm"],
+		"name": "$(f280015x_driverlib_example_set_epwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_epwm.location)",
+		"description": "$(f280015x_driverlib_example_set_epwm.description)",
+		"devtools": "$(f280015x_driverlib_example_set_epwm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_eqep)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","eqep"],
+		"name": "$(f280015x_driverlib_example_set_eqep.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_eqep.location)",
+		"description": "$(f280015x_driverlib_example_set_eqep.description)",
+		"devtools": "$(f280015x_driverlib_example_set_eqep.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_flash)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","flash"],
+		"name": "$(f280015x_driverlib_example_set_flash.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_flash.location)",
+		"description": "$(f280015x_driverlib_example_set_flash.description)",
+		"devtools": "$(f280015x_driverlib_example_set_flash.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_gpio)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","gpio"],
+		"name": "$(f280015x_driverlib_example_set_gpio.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_gpio.location)",
+		"description": "$(f280015x_driverlib_example_set_gpio.description)",
+		"devtools": "$(f280015x_driverlib_example_set_gpio.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_hrpwm)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","hrpwm"],
+		"name": "$(f280015x_driverlib_example_set_hrpwm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_hrpwm.location)",
+		"description": "$(f280015x_driverlib_example_set_hrpwm.description)",
+		"devtools": "$(f280015x_driverlib_example_set_hrpwm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_i2c)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","i2c"],
+		"name": "$(f280015x_driverlib_example_set_i2c.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_i2c.location)",
+		"description": "$(f280015x_driverlib_example_set_i2c.description)",
+		"devtools": "$(f280015x_driverlib_example_set_i2c.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_interrupt)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","interrupt"],
+		"name": "$(f280015x_driverlib_example_set_interrupt.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_interrupt.location)",
+		"description": "$(f280015x_driverlib_example_set_interrupt.description)",
+		"devtools": "$(f280015x_driverlib_example_set_interrupt.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_led)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","led"],
+		"name": "$(f280015x_driverlib_example_set_led.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_led.location)",
+		"description": "$(f280015x_driverlib_example_set_led.description)",
+		"devtools": "$(f280015x_driverlib_example_set_led.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_lin)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","lin"],
+		"name": "$(f280015x_driverlib_example_set_lin.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_lin.location)",
+		"description": "$(f280015x_driverlib_example_set_lin.description)",
+		"devtools": "$(f280015x_driverlib_example_set_lin.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_lpm)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","lpm"],
+		"name": "$(f280015x_driverlib_example_set_lpm.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_lpm.location)",
+		"description": "$(f280015x_driverlib_example_set_lpm.description)",
+		"devtools": "$(f280015x_driverlib_example_set_lpm.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_mcan)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","mcan"],
+		"name": "$(f280015x_driverlib_example_set_mcan.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_mcan.location)",
+		"description": "$(f280015x_driverlib_example_set_mcan.description)",
+		"devtools": "$(f280015x_driverlib_example_set_mcan.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_memcfg)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","memcfg"],
+		"name": "$(f280015x_driverlib_example_set_memcfg.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_memcfg.location)",
+		"description": "$(f280015x_driverlib_example_set_memcfg.description)",
+		"devtools": "$(f280015x_driverlib_example_set_memcfg.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_pinmux)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","pinmux"],
+		"name": "$(f280015x_driverlib_example_set_pinmux.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_pinmux.location)",
+		"description": "$(f280015x_driverlib_example_set_pinmux.description)",
+		"devtools": "$(f280015x_driverlib_example_set_pinmux.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_sci)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","sci"],
+		"name": "$(f280015x_driverlib_example_set_sci.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_sci.location)",
+		"description": "$(f280015x_driverlib_example_set_sci.description)",
+		"devtools": "$(f280015x_driverlib_example_set_sci.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_spi)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","spi"],
+		"name": "$(f280015x_driverlib_example_set_spi.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_spi.location)",
+		"description": "$(f280015x_driverlib_example_set_spi.description)",
+		"devtools": "$(f280015x_driverlib_example_set_spi.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_sysctl)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","sysctl"],
+		"name": "$(f280015x_driverlib_example_set_sysctl.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_sysctl.location)",
+		"description": "$(f280015x_driverlib_example_set_sysctl.description)",
+		"devtools": "$(f280015x_driverlib_example_set_sysctl.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_transfer)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","transfer"],
+		"name": "$(f280015x_driverlib_example_set_transfer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_transfer.location)",
+		"description": "$(f280015x_driverlib_example_set_transfer.description)",
+		"devtools": "$(f280015x_driverlib_example_set_transfer.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_timer)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","timer"],
+		"name": "$(f280015x_driverlib_example_set_timer.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_timer.location)",
+		"description": "$(f280015x_driverlib_example_set_timer.description)",
+		"devtools": "$(f280015x_driverlib_example_set_timer.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_universal)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","universal"],
+		"name": "$(f280015x_driverlib_example_set_universal.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_universal.location)",
+		"description": "$(f280015x_driverlib_example_set_universal.description)",
+		"devtools": "$(f280015x_driverlib_example_set_universal.boards)"
+
+	},
+	{
+		"devices": [ "F2800157","F2800155","F2800153","F2800156","F2800154","F2800152" ],
+		"categories": [ ["$(device_driverlib_examples_category_watchdog)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Driverlib","watchdog"],
+		"name": "$(f280015x_driverlib_example_set_watchdog.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f280015x_driverlib_example_set_watchdog.location)",
+		"description": "$(f280015x_driverlib_example_set_watchdog.description)",
+		"devtools": "$(f280015x_driverlib_example_set_watchdog.boards)"
+
+	}
+]

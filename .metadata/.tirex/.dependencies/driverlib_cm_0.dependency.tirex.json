@@ -1,0 +1,29 @@
+[
+    {
+        "files": [
+            "+../aes.c -> aes.c",
+            "+../can.c -> can.c",
+            "+../cmmpu.c -> cmmpu.c",
+            "+../cputimer.c -> cputimer.c",
+            "+../dcsm.c -> dcsm.c",
+            "+../escss.c -> escss.c",
+            "+../ethernet.c -> ethernet.c",
+            "+../flash.c -> flash.c",
+            "+../gcrc.c -> gcrc.c",
+            "+../gpio.c -> gpio.c",
+            "+../i2c.c -> i2c.c",
+            "+../interrupt.c -> interrupt.c",
+            "+../ipc.c -> ipc.c",
+            "+../mcan.c -> mcan.c",
+            "+../memcfg.c -> memcfg.c",
+            "+../mpu.c -> mpu.c",
+            "+../platform_port.c -> platform_port.c",
+            "+../ssi.c -> ssi.c",
+            "+../sysctl.c -> sysctl.c",
+            "+../systick.c -> systick.c",
+            "+../uart.c -> uart.c",
+            "+../udma.c -> udma.c",
+            "+../usb.c -> usb.c"
+        ]
+    }
+]

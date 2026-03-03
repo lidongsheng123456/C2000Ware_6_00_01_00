@@ -1,0 +1,82 @@
+[
+	{
+		"categories": [ ["$(ai_feature_extract_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","AI","Feature Extract"],
+		"name": "浏览 Feature Extract 目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/feature_extract/c28",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_feature_extract_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","AI","Feature Extract","文档"],
+		"name": "Feature Extract 用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/feature_extract/c28/docs/feature_extract_lib_user_guide.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_feature_extract_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","AI","Feature Extract","示例"],
+		"name": "arc_fault_dataset_validation_f28p55x",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/feature_extract/c28/examples/ex_arc_fault_dataset_validation_f28p55x/CCS/ex_arc_fault_dataset_validation_f28p55x.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_feature_extract_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","AI","Feature Extract","示例"],
+		"name": "motor_fault_dataset_validation_f28p55x",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/feature_extract/c28/examples/ex_motor_fault_dataset_validation_f28p55x/CCS/ex_motor_fault_dataset_validation_f28p55x.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_target_host_comm_protocol_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","AI","Target Host Comm Protocol"],
+		"name": "浏览 Target Host Comm Protocol 目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/target_host_comm_protocol/c28",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_target_host_comm_protocol_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","AI","Target Host Comm Protocol","文档"],
+		"name": "Target Host Comm Protocol 用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/target_host_comm_protocol/c28/docs/target_host_comm_protocol_lib_user_guide.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ai_target_host_comm_protocol_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","AI","Target Host Comm Protocol","示例"],
+		"name": "target_host_comm_protocol_f28p55x",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/ai/target_host_comm_protocol/c28/examples/ex_target_host_comm_protocol_f28p55x/CCS/ex_target_host_comm_protocol_f28p55x.projectspec",
+		"description": ""
+	}
+]

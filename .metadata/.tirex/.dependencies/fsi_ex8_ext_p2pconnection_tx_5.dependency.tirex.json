@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../../../../../../device_support/f28p65x/common/cmd/28p65x_generic_ram_lnk_cpu1.cmd -> 28p65x_generic_ram_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f28p65x/common/cmd/28p65x_generic_flash_lnk_cpu1.cmd -> 28p65x_generic_flash_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> device/f28p65x_codestartbranch.asm",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../driverlib -> device/driverlib",
+            "+../fsi_ex8_ext_p2pconnection_tx.c -> fsi_ex8_ext_p2pconnection_tx.c",
+            "+../../empty_projects/c2000.syscfg -> c2000.syscfg"
+        ]
+    }
+]

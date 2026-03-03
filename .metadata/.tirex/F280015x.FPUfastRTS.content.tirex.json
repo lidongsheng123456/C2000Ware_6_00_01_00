@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(fpufastrts_category_examples_common)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","FPUfastRTS","Explore Directory","examples","common"],
+		"name": "f280015x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F280015x"],
+		"location": "$(libraries_path)/math/FPUfastRTS/c28/examples/common/f280015x",
+		"description": ""
+	}
+]

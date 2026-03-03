@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../f28p55x_dcsm_ffi_flash_lnk.cmd -> f28p55x_dcsm_ffi_flash_lnk.cmd",
+            "+../f28p55x_dcsm.cmd -> f28p55x_dcsm.cmd",
+            "+../../../../../../driverlib/f28p55x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../sdl_ex_dcsm_ffi.c -> sdl_ex_dcsm_ffi.c",
+            "+../f28p55x_dcsm.asm -> f28p55x_dcsm.asm",
+            "+../../../../../../driverlib/f28p55x/driverlib -> device/driverlib",
+            "+../../../../../../device_support/f28p55x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p55x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p55x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28p55x/common/source/f28p55x_codestartbranch.asm -> device/f28p55x_codestartbranch.asm",
+            "+../../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> TMS320F28P550SJ9.ccxml"
+        ]
+    }
+]

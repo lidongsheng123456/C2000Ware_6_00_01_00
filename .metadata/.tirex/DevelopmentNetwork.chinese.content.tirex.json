@@ -1,0 +1,46 @@
+[
+	{
+		"categories": ["Chinese"],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["开发者网络"],
+		"name": "开发者网络",
+		"image": "development_network/devnet_image.png",
+		"icon": "node_image/DevelopmentNetwork.png",
+		"description": "我们的 MCU 开发者网络提供各种不同领域的宝贵的工具、软件和设计专业技术。 查找最适合的工具以减少您的开发时间。",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": [ ["$(misc_devnet_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["开发者网络"],
+		"name": "设计服务",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "development_network/design_header.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(misc_devnet_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["开发者网络"],
+		"name": "闪存编程",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "development_network/flash_header.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(misc_devnet_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["开发者网络"],
+		"name": "软件开发工具",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "development_network/graphical_header.html",
+		"description": ""
+	}
+]

@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(calibration_category_hrpwm)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Calibration","Explore Directory","hrpwm"],
+		"name": "f280015x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F280015x"],
+		"location": "$(libraries_path)/calibration/hrpwm/f280015x",
+		"description": ""
+	}
+]

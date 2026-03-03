@@ -1,0 +1,397 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>CAN Message RAM API Functions &mdash; F2838x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F2838x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Software Diagnostic Library" href="index.html"/>
+        <link rel="next" title="CPU Registers Test API Functions" href="stl_cpu_reg.html"/>
+        <link rel="prev" title="Software Diagnostic Library" href="index.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F2838x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Software Diagnostic Library</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#overview-of-the-library">Overview of the Library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#using-the-library">Using the Library</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#library-modules">Library Modules</a><ul class="current">
+<li class="toctree-l3 current"><a class="current reference internal" href="#">CAN Message RAM API Functions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#error-injection">Error Injection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#module-details">Module Details</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="stl_cpu_reg.html">CPU Registers Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_hwbist.html">HWBIST API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_march.html">March13N Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_mcan_ram.html">MCAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_hr.html">Oscillator HRPWM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_pie_ram.html">PIE RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_util.html">Utilities API Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F2838x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Software Diagnostic Library</a> &raquo;</li>
+      <li>CAN Message RAM API Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="can-message-ram-api-functions">
+<span id="stl-can-ram"></span><h1>CAN Message RAM API Functions<a class="headerlink" href="#can-message-ram-api-functions" title="Permalink to this headline">¶</a></h1>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">source/stl_can_ram.c</span></code>
+with <code class="docutils literal notranslate"><span class="pre">include/stl_can_ram.h</span></code> containing the API declarations
+for use by applications.</p>
+<div class="section" id="error-injection">
+<h2>Error Injection<a class="headerlink" href="#error-injection" title="Permalink to this headline">¶</a></h2>
+<p>To inject errors to be detected with the <strong>STL_CAN_RAM_testRAM()</strong> and
+<strong>STL_CAN_RAM_checkErrorStatus()</strong> functions, call <strong>STL_CAN_RAM_injectError()</strong> with
+an <em>xorMask</em> value that will cause errors. Note that when running the test
+in “NO_COPY” mode, any injected errors will be overwritten by the first
+pattern written to the RAM location since this triggers a recalculation of the parity.</p>
+</div>
+<div class="section" id="module-details">
+<h2>Module Details<a class="headerlink" href="#module-details" title="Permalink to this headline">¶</a></h2>
+<dl class="group">
+<dt>
+<span class="target" id="group__stl__can__ram"></span><em>group</em> <code class="sig-name descname">stl_can_ram</code></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STL_CAN_RAM_PASS">
+<span class="target" id="group__stl__can__ram_1gad64987788c1dd4da921ff20d9bc0c3d6"></span><code class="sig-name descname">STL_CAN_RAM_PASS</code> 0U<a class="headerlink" href="#c.STL_CAN_RAM_PASS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_CAN_RAM_ERROR">
+<span class="target" id="group__stl__can__ram_1gaa6c29ed0b7445c7d17bc9c16251b6666"></span><code class="sig-name descname">STL_CAN_RAM_ERROR</code> 1U<a class="headerlink" href="#c.STL_CAN_RAM_ERROR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_CAN_RAM_ADDR_OFFSET">
+<span class="target" id="group__stl__can__ram_1ga1231e3a3b1f9d0cb358581180342faf2"></span><code class="sig-name descname">STL_CAN_RAM_ADDR_OFFSET</code> 0x1000U<a class="headerlink" href="#c.STL_CAN_RAM_ADDR_OFFSET" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_CAN_RAM_MAX_ADDR_OFFSET">
+<span class="target" id="group__stl__can__ram_1ga6d6ddbb80596e3b329f56d3674ccf319"></span><code class="sig-name descname">STL_CAN_RAM_MAX_ADDR_OFFSET</code> 0x13F1U<a class="headerlink" href="#c.STL_CAN_RAM_MAX_ADDR_OFFSET" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_CAN_RAM_PARITY_OFF">
+<span class="target" id="group__stl__can__ram_1ga579b1ce84edf96fe901459b96f9a1965"></span><code class="sig-name descname">STL_CAN_RAM_PARITY_OFF</code> (5U &lt;&lt; CAN_CTL_PMD_S)<a class="headerlink" href="#c.STL_CAN_RAM_PARITY_OFF" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_CAN_RAM_NO_COPY">
+<span class="target" id="group__stl__can__ram_1ga76de364f70a5ef17344f3c847f392af1"></span><code class="sig-name descname">STL_CAN_RAM_NO_COPY</code> 0xFFFFFFFFU<a class="headerlink" href="#c.STL_CAN_RAM_NO_COPY" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Value to indicate to <a class="reference internal" href="#group__stl__can__ram_1ga55ba883f4fbc554467e659d5e600316c"><span class="std std-ref">STL_CAN_RAM_testRAM()</span></a> through the <strong>copyAddress</strong> parameter that the test should run a destructive test on the region of CAN message RAM without saving and restoring its contents. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt id="_CPPv419STL_CAN_RAM_testRAMK8uint32_tK17STL_March_PatternK8uint32_tK8uint32_tK8uint32_t">
+<span id="_CPPv319STL_CAN_RAM_testRAMK8uint32_tK17STL_March_PatternK8uint32_tK8uint32_tK8uint32_t"></span><span id="_CPPv219STL_CAN_RAM_testRAMK8uint32_tK17STL_March_PatternK8uint32_tK8uint32_tK8uint32_t"></span><span id="STL_CAN_RAM_testRAM__uint32_tC.STL_March_PatternC.uint32_tC.uint32_tC.uint32_tC"></span><span class="target" id="group__stl__can__ram_1ga55ba883f4fbc554467e659d5e600316c"></span>void <code class="sig-name descname">STL_CAN_RAM_testRAM</code><span class="sig-paren">(</span><em class="property">const</em> uint32_t <em>canBase</em>, <em class="property">const</em> <a class="reference internal" href="stl_march.html#_CPPv417STL_March_Pattern" title="STL_March_Pattern">STL_March_Pattern</a> <em>pattern</em>, <em class="property">const</em> uint32_t <em>startAddress</em>, <em class="property">const</em> uint32_t <em>endAddress</em>, <em class="property">const</em> uint32_t <em>copyAddress</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv419STL_CAN_RAM_testRAMK8uint32_tK17STL_March_PatternK8uint32_tK8uint32_tK8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Performs a March13N memory test on the specified range of CAN message RAM objects. </p>
+<p><p>This function performs a March13N memory test on the range of CAN message RAM objects specified by </p>
+<strong>canBase</strong>, <strong>startAddress</strong> and <strong>endAddress</strong>. The test can save and restore the original contents of the message RAM by passing an address to a back up buffer through the <strong>copyAddress</strong> parameter. The test will copy the original contents of the memory to <strong>copyAddress</strong>, perform the memory test, and then copy the original contents back to the memory under test. To skip the save and restore, use a value of <strong>STL_CAN_RAM_NO_COPY</strong> for the <strong>copyAddress</strong> and a destructive test will be performed instead.<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">canBase</span></code>: is the base address of the CAN controller. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">pattern</span></code>: is the test pattern to use. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">startAddress</span></code>: is the starting address (inclusive) of the CAN message RAM range to test. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">endAddress</span></code>: is the end address (inclusive) of the CAN message RAM range to test. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">copyAddress</span></code>: is the address to copy the original contents of the memory under test. It will be used to restore the original memory at the end of the March13N memory test. If no save and restore is required, use a value of <strong>STL_CAN_RAM_NO_COPY</strong>.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p>The test patterns and the March13N memory test algorithm provided test the memory for stuck-at-faults. The parity bits will show if any were detected. Use <a class="reference internal" href="#group__stl__can__ram_1ga5044c429894ecd3759b20c5e40585427"><span class="std std-ref">STL_CAN_RAM_checkErrorStatus()</span></a> to read the parity status.</p>
+<p><dl>
+<dt><strong>Note</strong></dt><dd><p>Note to take care calculating the size of memory needed for <strong>copyAddress</strong>. The March13N function is not specific to the CAN message RAM and does not take the byte addressability of the memory into account. Use a buffer twice the size of the actual message RAM region you are testing.</p>
+<p>The STL_March functions called by this test disable global CPU interrupts (DINT) and then re-enable them after the test has completed.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv423STL_CAN_RAM_injectErrorK8uint32_tK8uint32_tK8uint32_t">
+<span id="_CPPv323STL_CAN_RAM_injectErrorK8uint32_tK8uint32_tK8uint32_t"></span><span id="_CPPv223STL_CAN_RAM_injectErrorK8uint32_tK8uint32_tK8uint32_t"></span><span id="STL_CAN_RAM_injectError__uint32_tC.uint32_tC.uint32_tC"></span><span class="target" id="group__stl__can__ram_1ga8287926fbff23877d30164710fbf5c1e"></span>void <code class="sig-name descname">STL_CAN_RAM_injectError</code><span class="sig-paren">(</span><em class="property">const</em> uint32_t <em>canBase</em>, <em class="property">const</em> uint32_t <em>address</em>, <em class="property">const</em> uint32_t <em>xorMask</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv423STL_CAN_RAM_injectErrorK8uint32_tK8uint32_tK8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Injects an error into a CAN message RAM address. </p>
+<p><p>This function injects an error at a specific memory </p>
+<strong>address</strong>. <strong>xorMask</strong> specifies which bit to flip in order to corrupt the data or parity bits.<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">canBase</span></code>: is the base address of the CAN controller. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">address</span></code>: is the address of the word in the message RAM where the error will be injected. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">xorMask</span></code>: mask of the bit to flip in <strong>address</strong>.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv428STL_CAN_RAM_checkErrorStatusK8uint32_t">
+<span id="_CPPv328STL_CAN_RAM_checkErrorStatusK8uint32_t"></span><span id="_CPPv228STL_CAN_RAM_checkErrorStatusK8uint32_t"></span><span id="STL_CAN_RAM_checkErrorStatus__uint32_tC"></span><span class="target" id="group__stl__can__ram_1ga5044c429894ecd3759b20c5e40585427"></span>uint16_t <code class="sig-name descname">STL_CAN_RAM_checkErrorStatus</code><span class="sig-paren">(</span><em class="property">const</em> uint32_t <em>canBase</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv428STL_CAN_RAM_checkErrorStatusK8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Returns the status of the CAN message RAM parity error detected bit. </p>
+<p><p>This function checks if any parity errors have been detected by the CAN message RAM parity logic.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">canBase</span></code>: is the base address of the CAN controller.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>If the CAN error status register indicates a parity error the function returns <strong>STL_CAN_RAM_ERROR</strong>. Otherwise, the function returns <strong>STL_CAN_RAM_PASS</strong>.</p>
+</dd>
+<dt><strong>Note</strong></dt><dd><p>Several bits in the CAN error status register (CAN_ES) are cleared on a CPU read of the register which this function performs. If the potential clearing of these bits (see device Technical Reference Manual for details) is undesired behavior for your application, use different means of reading the status. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Software Diagnostic Library" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="stl_cpu_reg.html" class="btn btn-neutral float-right" title="CPU Registers Test API Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

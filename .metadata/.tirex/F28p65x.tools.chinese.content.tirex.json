@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(tools_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","工具","浏览目录"],
+		"name": "usb",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(utilities_path)/tools/usb",
+		"description": ""
+	}
+]

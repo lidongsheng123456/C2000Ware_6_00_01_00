@@ -1,0 +1,47 @@
+[
+	{
+		"categories": [ ["$(sgen_category_ExploreDirectory)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","SGEN","Explore Directory"],
+		"name": "ccs",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/ccs",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(sgen_category_ExploreDirectory)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","SGEN","Explore Directory"],
+		"name": "cmd",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(sgen_category_ExploreDirectory)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","SGEN","Explore Directory"],
+		"name": "examples",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/examples",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(sgen_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","SGEN"],
+		"name": "Library CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/ccs",
+		"description": ""
+	}
+]

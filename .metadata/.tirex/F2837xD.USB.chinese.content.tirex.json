@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(usb_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB"],
+		"name": "浏览 F2837xD 目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/communications/usb/f2837xd/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB"],
+		"name": "F2837xD 库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/communications/usb/f2837xd/ccs/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB","文档"],
+		"name": "F2837xD USB 用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/communications/usb/f2837xd/docs/F2837xD_USBL_UG.pdf",
+		"description": ""
+	}
+]

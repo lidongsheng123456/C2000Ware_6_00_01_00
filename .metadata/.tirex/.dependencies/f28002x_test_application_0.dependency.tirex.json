@@ -1,0 +1,23 @@
+[
+    {
+        "files": [
+            "+../cmd/f28002x_sta_ram_lnk.cmd -> f28002x_sta_ram_lnk.cmd",
+            "+../cmd/f28002x_sta_flash_lnk.cmd -> f28002x_sta_flash_lnk.cmd",
+            "+../../../../../../driverlib/f28002x/driverlib/ccs/Release/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f28002x_diagnostic_stl_debug.lib -> f28002x_diagnostic_stl_debug.lib",
+            "+../../../lib/f28002x_diagnostic_stl_release.lib -> f28002x_diagnostic_stl_release.lib",
+            "+../../../../../calibration/hrpwm/f28002x/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib -> SFO_v8_fpu_lib_build_c28_driverlib.lib",
+            "+../include -> include",
+            "+../sta_main.c -> sta_main.c",
+            "+../sta_comm.c -> sta_comm.c",
+            "+../sta_tests.c -> sta_tests.c",
+            "+../sta_timer.c -> sta_timer.c",
+            "+../sta_user.c -> sta_user.c",
+            "+../sta_util.c -> sta_util.c",
+            "+../../../../../../device_support/f28002x/common/source/device.c -> device.c",
+            "+../../../../../../device_support/f28002x/common/include/device.h -> include/device.h",
+            "+../../../../../../device_support/f28002x/common/source/f28002x_codestartbranch.asm -> f28002x_codestartbranch.asm",
+            "+../../../../../../device_support/f28002x/common/targetConfigs/TMS320F280025C.ccxml -> TMS320F280025C.ccxml"
+        ]
+    }
+]

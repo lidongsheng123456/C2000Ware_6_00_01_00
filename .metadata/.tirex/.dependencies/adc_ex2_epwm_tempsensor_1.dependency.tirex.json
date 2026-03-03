@@ -1,0 +1,23 @@
+[
+    {
+        "files": [
+            "+../../../common/source/f280015x_codestartbranch.asm -> f280015x_codestartbranch.asm",
+            "+../../../common/source/f280015x_defaultisr.c -> f280015x_defaultisr.c",
+            "+../../../common/source/f280015x_adc.c -> f280015x_adc.c",
+            "+../../../common/source/f280015x_epwm.c -> f280015x_epwm.c",
+            "+../../../common/source/f280015x_cputimers.c -> f280015x_cputimers.c",
+            "+../../../common/source/f280015x_gpio.c -> f280015x_gpio.c",
+            "+../../../common/source/f280015x_piectrl.c -> f280015x_piectrl.c",
+            "+../../../common/source/f280015x_pievect.c -> f280015x_pievect.c",
+            "+../../../common/source/f280015x_sysctrl.c -> f280015x_sysctrl.c",
+            "+../../../common/source/f280015x_usdelay.asm -> f280015x_usdelay.asm",
+            "+../../../common/source/f280015x_tempsensorconv.c -> f280015x_tempsensorconv.c",
+            "+../../../headers/cmd/f280015x_headers_nonBIOS.cmd -> f280015x_headers_nonBIOS.cmd",
+            "+../../../headers/source/f280015x_globalvariabledefs.c -> f280015x_globalvariabledefs.c",
+            "+../../../common/targetConfigs/TMS320F2800157.ccxml -> targetConfigs/TMS320F2800157.ccxml",
+            "+../../../common/cmd/280015x_generic_ram_lnk.cmd -> 280015x_generic_ram_lnk.cmd",
+            "+../../../common/cmd/280015x_generic_flash_lnk.cmd -> 280015x_generic_flash_lnk.cmd",
+            "+../adc_ex2_epwm_tempsensor.c -> adc_ex2_epwm_tempsensor.c"
+        ]
+    }
+]

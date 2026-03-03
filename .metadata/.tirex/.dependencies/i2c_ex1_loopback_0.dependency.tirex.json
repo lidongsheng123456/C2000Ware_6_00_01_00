@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../i2c_ex1_loopback.c -> i2c_ex1_loopback.c",
+            "+../i2c_ex1_loopback.syscfg -> i2c_ex1_loopback.syscfg"
+        ]
+    }
+]

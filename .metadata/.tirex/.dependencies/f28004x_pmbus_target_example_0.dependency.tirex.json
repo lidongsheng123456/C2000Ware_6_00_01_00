@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../common/target -> target",
+            "+../common/f28004x/pmbus_examples_setup.c -> pmbus_examples_setup.c",
+            "+../../../../../../device_support/f28004x/common/cmd/28004x_generic_ram_lnk.cmd -> 28004x_generic_ram_lnk.cmd",
+            "+../../../../../../device_support/f28004x/common/cmd/28004x_generic_flash_lnk.cmd -> 28004x_generic_flash_lnk.cmd",
+            "+../../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C.ccxml -> TMS320F280049C.ccxml",
+            "+../../../../../../device_support/f28004x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28004x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28004x/common/source/f28004x_codestartbranch.asm -> f28004x_codestartbranch.asm",
+            "+../../lib/F28004x_PMBus_Communications_Stack.lib -> F28004x_PMBus_Communications_Stack.lib",
+            "+../../../../../../driverlib/f28004x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../driverlib/f28004x/driverlib -> device/driverlib",
+            "+../common/f28004x/pmbus_target.syscfg -> pmbus_target.syscfg"
+        ]
+    }
+]

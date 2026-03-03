@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F28003x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/flash_api/f28003x/docs/F28003x_Flash_API_Reference_Guide.html",
+		"description": ""
+	}
+]

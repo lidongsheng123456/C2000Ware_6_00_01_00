@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../baud_tune_via_uart.c -> baud_tune_via_uart.c",
+            "+../baud_tune_via_uart.syscfg -> baud_tune_via_uart.syscfg"
+        ]
+    }
+]

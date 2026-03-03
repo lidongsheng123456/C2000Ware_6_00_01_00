@@ -1,0 +1,68 @@
+[
+	{
+		"categories": ["English"],
+		"mainCategories": [["English"]],
+		"subCategories": ["Documentation"],
+		"name": "Documentation",
+		"image": "documentation/documentation_image.png",
+		"icon": "node_image/Documentation.png",
+		"description": "C2000Ware package documentation and release notes.",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Documentation"],
+		"name": "C2000Ware Documentation List",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../docs/c2000Ware_documentation.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Documentation"],
+		"name": "C2000Ware Quickstart Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../docs/c2000Ware_quickstart_guide/html/index.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Documentation"],
+		"name": "C2000Ware Reference Articles",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../docs/c2000Ware_reference_articles.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Documentation"],
+		"name": "Release Notes",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../C2000Ware_v6.00.01.00_Release_Notes.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Documentation"],
+		"name": "Manifest",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../C2000Ware_6.00.01.00_manifest.html",
+		"description": ""
+	}
+]

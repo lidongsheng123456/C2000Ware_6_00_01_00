@@ -1,0 +1,13 @@
+[
+    {
+        "files": [
+            "+../../../../../../../device_support/f28p55x/common/targetConfigs -> targetConfigs/targetConfigs",
+            "+../pi_test.h -> pi_test.h",
+            "+../pi_test.c -> pi_test.c",
+            "+../f28p55x_pi.syscfg -> f28p55x_pi.syscfg",
+            "+../data/PI_ctl-1.dat -> data/PI_ctl-1.dat",
+            "+../data/PI_rk-1.dat -> data/PI_rk-1.dat",
+            "+../data/PI_yk-1.dat -> data/PI_yk-1.dat"
+        ]
+    }
+]

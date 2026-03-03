@@ -1,0 +1,23 @@
+[
+    {
+        "files": [
+            "+../cmd/f2838x_sta_ram_lnk_cpu1.cmd -> f2838x_sta_ram_lnk_cpu1.cmd",
+            "+../cmd/f2838x_sta_flash_lnk_cpu1.cmd -> f2838x_sta_flash_lnk_cpu1.cmd",
+            "+../../../../../../driverlib/f2838x/driverlib/ccs/Release/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f2838x_diagnostic_stl_debug.lib -> f2838x_diagnostic_stl_debug.lib",
+            "+../../../lib/f2838x_diagnostic_stl_release.lib -> f2838x_diagnostic_stl_release.lib",
+            "+../../../../../calibration/hrpwm/f2838x/lib/SFO_v8_fpu_lib_build_c28_driverlib_eabi.lib -> SFO_v8_fpu_lib_build_c28_driverlib_eabi.lib",
+            "+../include -> include",
+            "+../sta_main.c -> sta_main.c",
+            "+../sta_comm.c -> sta_comm.c",
+            "+../sta_tests.c -> sta_tests.c",
+            "+../sta_timer.c -> sta_timer.c",
+            "+../sta_user.c -> sta_user.c",
+            "+../sta_util.c -> sta_util.c",
+            "+../../../../../../device_support/f2838x/common/source/device.c -> device.c",
+            "+../../../../../../device_support/f2838x/common/include/device.h -> include/device.h",
+            "+../../../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> f2838x_codestartbranch.asm",
+            "+../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> TMS320F28388D.ccxml"
+        ]
+    }
+]

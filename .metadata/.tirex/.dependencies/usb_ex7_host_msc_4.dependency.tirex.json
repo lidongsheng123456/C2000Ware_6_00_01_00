@@ -1,0 +1,29 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/communications/usb/f28p55x/lib/usblib.lib -> usblib.lib",
+            "+../../../../../device_support/f28p55x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28p55x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28p55x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28p55x/common/source/f28p55x_codestartbranch.asm -> device/f28p55x_codestartbranch.asm",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml -> targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml",
+            "+../../../../../device_support/f28p55x/common/cmd/28p55x_RAM_combined_lnk.cmd -> 28p55x_RAM_combined_lnk.cmd",
+            "+../../../../../device_support/f28p55x/common/cmd/28p55x_generic_flash_lnk.cmd -> 28p55x_generic_flash_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../usb_ex7_host_msc.c -> usb_ex7_host_msc.c",
+            "+../usb_hal.c -> usb_hal.c",
+            "+../usb_hal.h -> usb_hal.h",
+            "+../../../../../utilities/tools/usb/utils/ustdlib.c -> ustdlib.c",
+            "+../../../../../utilities/tools/usb/utils/ustdlib.h -> ustdlib.h",
+            "+../../../../../utilities/tools/usb/utils/scistdio.c -> scistdio.c",
+            "+../../../../../utilities/tools/usb/utils/scistdio.h -> scistdio.h",
+            "+../../../../../utilities/tools/usb/utils/cmdline.c -> cmdline.c",
+            "+../../../../../utilities/tools/usb/utils/cmdline.h -> cmdline.h",
+            "+../../../../../utilities/third_party/usb/fatfs/port/fat_usbmsc.c -> fat_usbmsc.c",
+            "+../../../../../utilities/third_party/usb/fatfs/src/ff.c -> ff.c",
+            "+../usb_ex7_host_msc.syscfg -> usb_ex7_host_msc.syscfg"
+        ]
+    }
+]

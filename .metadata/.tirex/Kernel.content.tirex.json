@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(freertos_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Kernel","FreeRTOS"],
+		"name": "Free RTOS documentation",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../kernel/docs/html/index.html",
+		"description": ""
+	}
+]

@@ -1,0 +1,92 @@
+[
+	{
+		"categories": [ ["$(iqmath_category_C)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","C"],
+		"name": "2838x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/2838x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cpp)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","Cpp"],
+		"name": "2838x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/2838x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","cmd"],
+		"name": "2838x_RAM_lnk_CPPProj_cpu1.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/2838x_RAM_lnk_CPPProj_cpu1.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","cmd"],
+		"name": "2838x_RAM_lnk_CProj_cpu1.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/2838x_RAM_lnk_CProj_cpu1.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","cmd"],
+		"name": "IQmath_2838x.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/IQmath_2838x.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","cmd"],
+		"name": "IQmath_2838x_fpu32.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/IQmath_2838x_fpu32.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Examples"],
+		"name": "2838x Example in C",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/2838x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Examples"],
+		"name": "2838x Example in CPP",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/2838x",
+		"description": ""
+	}
+]

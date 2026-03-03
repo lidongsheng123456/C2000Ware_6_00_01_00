@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F28E12x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/flash_api/f28e12x/docs/F28E12x_Flash_API_Reference_Guide.html",
+		"description": ""
+	}
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f2837xs/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f2837xs/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f2837xs/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f2837xs/common/targetConfigs/TMS320F28379S.ccxml -> targetConfigs/TMS320F28379S.ccxml",
+            "+../linker_cmd/2837xs_freertos_ram_lnk.cmd -> 2837xs_freertos_ram_lnk.cmd",
+            "+../linker_cmd/2837xs_freertos_flash_lnk.cmd -> 2837xs_freertos_flash_lnk.cmd",
+            "+../../../../../driverlib/f2837xs/driverlib -> device/driverlib",
+            "+../../../../../device_support/f2837xs/common/source/F2837xS_CodeStartBranch.asm -> device/F2837xS_CodeStartBranch.asm",
+            "+../../../../../driverlib/f2837xs/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../freertos_ex1_c28x_led_blinky_syscfg.c -> freertos_ex1_c28x_led_blinky_syscfg.c",
+            "+../freertos_ex1_c28x_led_blinky_syscfg.syscfg -> freertos_ex1_c28x_led_blinky_syscfg.syscfg"
+        ]
+    }
+]

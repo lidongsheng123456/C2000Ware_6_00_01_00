@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../fsi_ex3_loopback_dmacontrol.c -> fsi_ex3_loopback_dmacontrol.c",
+            "+../fsi_ex3_loopback_dmacontrol.syscfg -> fsi_ex3_loopback_dmacontrol.syscfg"
+        ]
+    }
+]

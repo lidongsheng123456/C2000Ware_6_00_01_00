@@ -1,0 +1,120 @@
+[
+	{
+		"categories": [ ["$(diagnostic_category_exploreDirectory_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","浏览目录"],
+		"name": "f28003x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f28003x_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","F28003x","文件资料"],
+		"name": "软件诊断库用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x/docs/Diag_Lib_TMS320F28003x_Users_Guide.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f28003x_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","F28003x","例子"],
+		"name": " 在Flash中测试ECC逻辑",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x/examples/sdl_ex_flash_ecc_test/ccs/f28003x_sdl_ex_flash_ecc_test.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f28003x_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","F28003x","例子"],
+		"name": "缺少时钟检测",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x/examples/sdl_ex_mcd_test/ccs/f28003x_sdl_ex_mcd_test.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f28003x_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","F28003x","例子"],
+		"name": "RAM访问保护冲突检测",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x/examples/sdl_ex_ram_access_protect/ccs/f28003x_sdl_ex_ram_access_protect.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f28003x_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","F28003x","例子"],
+		"name": "在SRAM中测试奇偶校验/ ECC逻辑",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x/examples/sdl_ex_ram_ecc_parity_test/ccs/f28003x_sdl_ex_ram_ecc_parity_test.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f28003x_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","F28003x","例子"],
+		"name": "看门狗操作的软件测试",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x/examples/sdl_ex_watchdog/ccs/f28003x_sdl_ex_watchdog.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f28003x_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","F28003x","例子"],
+		"name": "自检应用程序（STA）",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x/examples/test_application/ccs/f28003x_test_application.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f28003x_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","F28003x","例子"],
+		"name": "DCSM不受干扰",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x/examples/sdl_ex_dcsm_ffi/ccs/f28003x_sdl_ex_dcsm_ffi.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f28003x_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断","F28003x","例子"],
+		"name": "闪存预取，数据缓存和等待状态的软件测试",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/diagnostic/f28003x/examples/sdl_ex_flash_prefetch_test/ccs/f28003x_sdl_ex_flash_prefetch_test.projectspec",
+		"description": ""
+	}
+]

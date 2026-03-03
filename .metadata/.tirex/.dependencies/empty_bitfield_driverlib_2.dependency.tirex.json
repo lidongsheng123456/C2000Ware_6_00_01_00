@@ -1,0 +1,24 @@
+[
+    {
+        "files": [
+            "+../../../common/include/driverlib.h -> device/driverlib.h",
+            "+../../../common/include/device.h -> device/device.h",
+            "+../../../common/source/device.c -> device/device.c",
+            "+../../../common/source/f28004x_codestartbranch.asm -> f28004x_codestartbranch.asm",
+            "+../../../common/source/f28004x_defaultisr.c -> f28004x_defaultisr.c",
+            "+../../../common/source/f28004x_gpio.c -> f28004x_gpio.c",
+            "+../../../common/source/f28004x_piectrl.c -> f28004x_piectrl.c",
+            "+../../../common/source/f28004x_pievect.c -> f28004x_pievect.c",
+            "+../../../common/source/f28004x_sysctrl.c -> f28004x_sysctrl.c",
+            "+../../../common/source/f28004x_usdelay.asm -> f28004x_usdelay.asm",
+            "+../../../headers/cmd/f28004x_headers_nonbios.cmd -> f28004x_headers_nonbios.cmd",
+            "+../../../headers/source/f28004x_globalvariabledefs.c -> f28004x_globalvariabledefs.c",
+            "+../../../common/targetConfigs/TMS320F280049C.ccxml -> targetConfigs/TMS320F280049C.ccxml",
+            "+../../../common/cmd/28004x_generic_ram_lnk.cmd -> 28004x_generic_ram_lnk.cmd",
+            "+../../../common/cmd/28004x_generic_flash_lnk.cmd -> 28004x_generic_flash_lnk.cmd",
+            "+../../../../../driverlib/f28004x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../driverlib/f28004x/driverlib -> device/driverlib",
+            "+../empty_bitfield_driverlib_main.c -> empty_bitfield_driverlib_main.c"
+        ]
+    }
+]

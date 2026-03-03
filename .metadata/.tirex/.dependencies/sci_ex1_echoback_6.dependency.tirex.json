@@ -1,0 +1,24 @@
+[
+    {
+        "files": [
+            "+../../../common/source/f28p55x_codestartbranch.asm -> f28p55x_codestartbranch.asm",
+            "+../../../common/source/f28p55x_defaultisr.c -> f28p55x_defaultisr.c",
+            "+../../../common/source/f28p55x_adc.c -> f28p55x_adc.c",
+            "+../../../common/source/f28p55x_epwm.c -> f28p55x_epwm.c",
+            "+../../../common/source/f28p55x_cputimers.c -> f28p55x_cputimers.c",
+            "+../../../common/source/f28p55x_dma.c -> f28p55x_dma.c",
+            "+../../../common/source/f28p55x_gpio.c -> f28p55x_gpio.c",
+            "+../../../common/source/f28p55x_piectrl.c -> f28p55x_piectrl.c",
+            "+../../../common/source/f28p55x_pievect.c -> f28p55x_pievect.c",
+            "+../../../common/source/f28p55x_sysctrl.c -> f28p55x_sysctrl.c",
+            "+../../../common/source/f28p55x_usdelay.asm -> f28p55x_usdelay.asm",
+            "+../../../common/source/f28p55x_tempsensorconv.c -> f28p55x_tempsensorconv.c",
+            "+../../../headers/cmd/f28p55x_headers_nonBIOS.cmd -> f28p55x_headers_nonBIOS.cmd",
+            "+../../../headers/source/f28p55x_globalvariabledefs.c -> f28p55x_globalvariabledefs.c",
+            "+../../../common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../common/cmd/28p55x_generic_ram_lnk.cmd -> 28p55x_generic_ram_lnk.cmd",
+            "+../../../common/cmd/28p55x_generic_flash_lnk.cmd -> 28p55x_generic_flash_lnk.cmd",
+            "+../sci_ex1_echoback.c -> sci_ex1_echoback.c"
+        ]
+    }
+]

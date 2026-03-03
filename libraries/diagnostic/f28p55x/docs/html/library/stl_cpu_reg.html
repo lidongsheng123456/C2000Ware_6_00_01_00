@@ -1,0 +1,895 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>CPU Registers Test API Functions &mdash; F28P55x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28P55x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Software Diagnostic Library" href="index.html"/>
+        <link rel="next" title="CRC API Functions" href="stl_crc.html"/>
+        <link rel="prev" title="Software Diagnostic Library" href="index.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28P55x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Software Diagnostic Library</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#overview-of-the-library">Overview of the Library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#using-the-library">Using the Library</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#library-modules">Library Modules</a><ul class="current">
+<li class="toctree-l3 current"><a class="current reference internal" href="#">CPU Registers Test API Functions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#error-injection">Error Injection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#module-details">Module Details</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#pseudocode">Pseudocode</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_march.html">March13N Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_mcan_ram.html">MCAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_hr.html">Oscillator HRPWM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_util.html">Utilities API Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28P55x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Software Diagnostic Library</a> &raquo;</li>
+      <li>CPU Registers Test API Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="cpu-registers-test-api-functions">
+<span id="stl-cpu-reg"></span><h1>CPU Registers Test API Functions<a class="headerlink" href="#cpu-registers-test-api-functions" title="Permalink to this headline">¶</a></h1>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">source/stl_cpu_reg_s.asm</span></code>
+with <code class="docutils literal notranslate"><span class="pre">include/stl_cpu_reg.h</span></code> containing the API declarations
+for use by applications.</p>
+<p>Note that these tests only check the core registers for stuck bits. If your
+application requires a much more complete CPU test, see STL_HWBIST instead.</p>
+<div class="section" id="error-injection">
+<h2>Error Injection<a class="headerlink" href="#error-injection" title="Permalink to this headline">¶</a></h2>
+<p>The functions in this module all have an <em>injectError</em> parameter that when
+set to true, will overwrite an incorrect test pattern to a register
+instead of the expected pattern in order to generate a failure.</p>
+<p>The CCS Registers view can also be used to inject errors in nearly any of these
+registers while debugging. Place a breakpoint in the assembly function on the
+line after the test pattern is written to the register but before the comparison
+is done. Find that register in the “Core Registers” section of the Registers view
+and flip a bit. Resume the application and confirm that the function return
+value indicates an error was detected.</p>
+</div>
+<div class="section" id="module-details">
+<h2>Module Details<a class="headerlink" href="#module-details" title="Permalink to this headline">¶</a></h2>
+<dl class="group">
+<dt>
+<span class="target" id="group__stl__cpu__reg"></span><em>group</em> <code class="sig-name descname">stl_cpu_reg</code></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STL_CPU_REG_PASS">
+<span class="target" id="group__stl__cpu__reg_1gade757029db2c6d98d3ebbf5ec95a71a2"></span><code class="sig-name descname">STL_CPU_REG_PASS</code> 0x0U<a class="headerlink" href="#c.STL_CPU_REG_PASS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_CPU_REG_FAIL">
+<span class="target" id="group__stl__cpu__reg_1ga5bd849a4dde658c980d714ca93dff356"></span><code class="sig-name descname">STL_CPU_REG_FAIL</code> 0x1U<a class="headerlink" href="#c.STL_CPU_REG_FAIL" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt id="_CPPv428STL_CPU_REG_testCPURegistersb">
+<span id="_CPPv328STL_CPU_REG_testCPURegistersb"></span><span id="_CPPv228STL_CPU_REG_testCPURegistersb"></span><span id="STL_CPU_REG_testCPURegisters__b"></span><span class="target" id="group__stl__cpu__reg_1ga7b60fb1e28bea41cf09c1f163f712499"></span>uint16_t <code class="sig-name descname">STL_CPU_REG_testCPURegisters</code><span class="sig-paren">(</span>bool <em>injectError</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv428STL_CPU_REG_testCPURegistersb" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv428STL_CPU_REG_testFPURegistersb">
+<span id="_CPPv328STL_CPU_REG_testFPURegistersb"></span><span id="_CPPv228STL_CPU_REG_testFPURegistersb"></span><span id="STL_CPU_REG_testFPURegisters__b"></span><span class="target" id="group__stl__cpu__reg_1gae74c783a8c0fa2eb5e2262891d57672c"></span>uint16_t <code class="sig-name descname">STL_CPU_REG_testFPURegisters</code><span class="sig-paren">(</span>bool <em>injectError</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv428STL_CPU_REG_testFPURegistersb" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv429STL_CPU_REG_testVCRCRegistersP8uint32_tb">
+<span id="_CPPv329STL_CPU_REG_testVCRCRegistersP8uint32_tb"></span><span id="_CPPv229STL_CPU_REG_testVCRCRegistersP8uint32_tb"></span><span id="STL_CPU_REG_testVCRCRegisters__uint32_tP.b"></span><span class="target" id="group__stl__cpu__reg_1gaaa6be3fdfe43724956fe2596298ca6a5"></span>uint16_t <code class="sig-name descname">STL_CPU_REG_testVCRCRegisters</code><span class="sig-paren">(</span>uint32_t *<em>scratchRAM</em>, bool <em>injectError</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv429STL_CPU_REG_testVCRCRegistersP8uint32_tb" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv429STL_CPU_REG_checkCPURegistersb">
+<span id="_CPPv329STL_CPU_REG_checkCPURegistersb"></span><span id="_CPPv229STL_CPU_REG_checkCPURegistersb"></span><span id="STL_CPU_REG_checkCPURegisters__b"></span><span class="target" id="group__stl__cpu__reg_1ga3c3de838714215d3f48ae01736fd81bd"></span><em class="property">static</em> uint16_t <code class="sig-name descname">STL_CPU_REG_checkCPURegisters</code><span class="sig-paren">(</span>bool <em>injectError</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv429STL_CPU_REG_checkCPURegistersb" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Tests CPU registers. </p>
+<p><p>This function tests CPU core registers for stuck bits. The following registers are tested:</p>
+<ul class="simple">
+<li><p>ACC</p></li>
+<li><p>P</p></li>
+<li><p>XAR0 to XAR7</p></li>
+<li><p>XT</p></li>
+<li><p>SP</p></li>
+<li><p>IFR, IER and DBGIER</p></li>
+<li><p>ST0</p></li>
+<li><p>ST1 (excluding IDLESTAT and LOOP bits)</p></li>
+<li><p>DP</p></li>
+</ul>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">injectError</span></code>: when <em>false</em> the test writes the test pattern to the registers as expected. When <em>true</em>, the test will write an unexpected error pattern to ACC to simulate a stuck bit, causing the test to fail.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p>The values of ST0, ST1, DP, IER, IFR, and DBGIER and the save-on-entry XAR registers, as defined by the compiler calling convention, are saved and restored in this test.</p>
+<p>Note that the IDLESTAT and LOOP bits of ST1 are not tested by this function as they are read-only. IDLESTAT is set when the IDLE instruction is used to enter a low-power mode. Performing a functional test of the low-power mode will indirectly serve as a test of IDLESTAT.</p>
+<p>The LOOP bit is set by the LOOPZ and LOOPNZ instructions. The C2000 compiler will not generate code that uses these instructions. If an application contains hand-coded assembly that uses them, the LOOP bit may also be tested by performing a functional test of the applicable LOOP instruction.</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>You should disable interrupts before calling this test. Also note this test was written with POST use in mind, particularly before interrupts are enabled even at the PIE or CPU IER level. Keep in mind that INTM being set doesn’t prevent interrupts from propagating to the IFR registers, so although this function saves and restores IFR, an interrupt arriving in IFR during this test will be cleared by the restore or could cause a failure of this test. If this test needs to be used during runtime, you may want to modify <a class="reference internal" href="#group__stl__cpu__reg_1ga7b60fb1e28bea41cf09c1f163f712499"><span class="std std-ref">STL_CPU_REG_testCPURegisters()</span></a> in stl_cpu_reg.asm to remove the IFR test (and related save and restore). Alternatively, you can disable all interrupts at the PIE level (PIEIER) or in the case of non-PIE interrupts (like CPU Timers 1 and 2) at the peripheral level and restore them after <a class="reference internal" href="#group__stl__cpu__reg_1ga3c3de838714215d3f48ae01736fd81bd"><span class="std std-ref">STL_CPU_REG_checkCPURegisters()</span></a> completes.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>If the test passes, the routine returns <strong>STL_CPU_REG_PASS</strong>. Otherwise, it returns <strong>STL_CPU_REG_FAIL</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv429STL_CPU_REG_checkFPURegistersb">
+<span id="_CPPv329STL_CPU_REG_checkFPURegistersb"></span><span id="_CPPv229STL_CPU_REG_checkFPURegistersb"></span><span id="STL_CPU_REG_checkFPURegisters__b"></span><span class="target" id="group__stl__cpu__reg_1ga8dd79bc3e76b2f90ce842fb2fbf8431e"></span><em class="property">static</em> uint16_t <code class="sig-name descname">STL_CPU_REG_checkFPURegisters</code><span class="sig-paren">(</span>bool <em>injectError</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv429STL_CPU_REG_checkFPURegistersb" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Tests FPU registers. </p>
+<p><p>This function tests FPU registers for stuck bits. The following registers are tested:</p>
+<ul class="simple">
+<li><p>R0 to R7</p></li>
+<li><p>RND32, TF, ZI, NI, ZF, NF bits of STF register.</p></li>
+<li><p>Shadow registers for R0 to R7 and STF</p></li>
+</ul>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">injectError</span></code>: when <em>false</em> the test writes the test pattern to the registers as expected. When <em>true</em>, the test will write an unexpected error pattern to R5H to simulate a stuck bit, causing the test to fail.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p>The values of STF and the save-on-entry RnH registers, as defined by the compiler calling convention, are saved and restored in this test.</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>You should disable interrupts before calling this test.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>If the test passes, the routine returns <strong>STL_CPU_REG_PASS</strong>. Otherwise, it returns <strong>STL_CPU_REG_FAIL</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv430STL_CPU_REG_checkVCRCRegistersb">
+<span id="_CPPv330STL_CPU_REG_checkVCRCRegistersb"></span><span id="_CPPv230STL_CPU_REG_checkVCRCRegistersb"></span><span id="STL_CPU_REG_checkVCRCRegisters__b"></span><span class="target" id="group__stl__cpu__reg_1ga5b7fefc3460d679e8162ec0f5bdbade0"></span><em class="property">static</em> uint16_t <code class="sig-name descname">STL_CPU_REG_checkVCRCRegisters</code><span class="sig-paren">(</span>bool <em>injectError</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv430STL_CPU_REG_checkVCRCRegistersb" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Tests VCRC registers. </p>
+<p><p>This function tests VCRC (Cyclic Redundancy Check Unit) registers for stuck bits. The following registers are tested:</p>
+<ul class="simple">
+<li><p>VCRCPOLY</p></li>
+<li><p>VCRCSIZE</p></li>
+<li><p>VCRC</p></li>
+<li><p>VSTATUS</p></li>
+</ul>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">injectError</span></code>: when <em>false</em> the test writes the test pattern to the registers as expected. When <em>true</em>, the test will write an unexpected error pattern to VCRCPOLY to simulate a stuck bit, causing the test to fail.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p>The values of VCRCPOLY, VCRCSIZE, and VSTATUS are saved and restored in this test.</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>You should disable interrupts before calling this test.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>If the test passes, the routine returns <strong>STL_CPU_REG_PASS</strong>. Otherwise, it returns <strong>STL_CPU_REG_FAIL</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+<div class="section" id="pseudocode">
+<h2>Pseudocode<a class="headerlink" href="#pseudocode" title="Permalink to this headline">¶</a></h2>
+<p>Since the functions in this module are written in assembly, it may be hard to
+follow for users who are not will versed in the C28x instruction set. Some
+pseudocode versions of the module functions are provided below to make them
+easier to understand. Some knowledge of the C28x core registers may still be
+helpful however. See the <a class="reference external" href="https://www.ti.com/lit/pdf/spru430">C28x CPU and Instruction Set Guide</a>
+and the <a class="reference external" href="https://www.ti.com/lit/pdf/spruhs1">C28x Extended Instruction Sets Manual</a>
+for more details.</p>
+<div class="section" id="stl-cpu-reg-testcpuregisters">
+<h3>STL_CPU_REG_testCPURegisters<a class="headerlink" href="#stl-cpu-reg-testcpuregisters" title="Permalink to this headline">¶</a></h3>
+<p>This is pseudocode for the <strong>STL_CPU_REG_testCPURegisters()</strong> assembly function
+that is used by C function <strong>STL_CPU_REG_checkCPURegisters()</strong>.</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="c1">//</span>
+<span class="c1">// To keep pseudocode less complicated, adjustment of the length of the</span>
+<span class="c1">// pattern given the size of the register is not shown below. REG_TEST_PATTERN</span>
+<span class="c1">// will either mean 0xAAAA or 0xAAAAAAAA depending on what is appropriate for</span>
+<span class="c1">// the register being tested.</span>
+<span class="c1">//</span>
+<span class="n">REG_TEST_PATTERN</span>    <span class="o">=</span> <span class="mh">0xAAAA</span> <span class="n">or</span> <span class="mh">0xAAAAAAAA</span>
+<span class="n">REG_ERROR_PATTERN</span>   <span class="o">=</span> <span class="mh">0x555D</span>
+
+<span class="n">ST1_CLR_TEST_MASK</span>   <span class="o">=</span> <span class="mh">0xFF5B</span> <span class="c1">// PAGE0 is always 1, IDLESTAT and LOOP not tested</span>
+<span class="n">ST1_SET_TEST_MASK</span>   <span class="o">=</span> <span class="mh">0x0A00</span> <span class="c1">// M0M1MAP and OBJMODE are always 1</span>
+
+<span class="n">TEST_ITERATIONS</span>     <span class="o">=</span> <span class="mi">1</span>
+
+<span class="kt">uint16_t</span> <span class="n">STL_CPU_REG_testCPURegisters</span><span class="p">(</span><span class="kt">bool</span> <span class="n">injectError</span><span class="p">)</span>
+<span class="p">{</span>
+    <span class="p">[</span><span class="n">context</span> <span class="n">save</span> <span class="p">(</span><span class="n">see</span> <span class="n">conventions</span> <span class="n">in</span> <span class="nl">https</span><span class="p">:</span><span class="c1">//www.ti.com/lit/pdf/spru514)]</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Test of the accumulator (ACC, lower half AL, upper half AH)</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">injectError</span> <span class="o">==</span> <span class="nb">true</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="n">AL</span> <span class="o">=</span> <span class="n">REG_ERROR_PATTERN</span>    <span class="c1">// Write incorrect pattern to AL</span>
+    <span class="p">}</span>
+    <span class="k">else</span>
+    <span class="p">{</span>
+        <span class="n">AL</span> <span class="o">=</span> <span class="n">REG_TEST_PATTERN</span>     <span class="c1">// Write usual test pattern to AL</span>
+    <span class="p">}</span>
+
+    <span class="k">if</span><span class="p">(</span><span class="n">AL</span> <span class="o">!=</span> <span class="n">REG_TEST_PATTERN</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="n">AH</span> <span class="o">=</span> <span class="n">REG_TEST_PATTERN</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">AH</span> <span class="o">!=</span> <span class="n">REG_TEST_PATTERN</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="c1">//</span>
+    <span class="c1">// Now repeat the test with the inverted pattern</span>
+    <span class="c1">//</span>
+    <span class="n">AL</span> <span class="o">=</span> <span class="o">~</span><span class="n">REG_TEST_PATTERN</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">AL</span> <span class="o">!=</span> <span class="o">~</span><span class="n">REG_TEST_PATTERN</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="n">AH</span> <span class="o">=</span> <span class="o">~</span><span class="n">REG_TEST_PATTERN</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">AH</span> <span class="o">!=</span> <span class="o">~</span><span class="n">REG_TEST_PATTERN</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Test of the P register</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">P</span> <span class="o">=</span> <span class="n">REG_TEST_PATTERN</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">P</span> <span class="o">!=</span> <span class="n">REG_TEST_PATTERN</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="n">P</span> <span class="o">=</span> <span class="o">~</span><span class="n">REG_TEST_PATTERN</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">P</span> <span class="o">!=</span> <span class="o">~</span><span class="n">REG_TEST_PATTERN</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Test of auxiliary (XARn) and multiplicand (XT) registers</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">iterations</span> <span class="o">=</span> <span class="n">TEST_ITERATIONS</span>
+    <span class="n">pattern</span> <span class="o">=</span> <span class="n">REG_TEST_PATTERN</span>
+
+    <span class="k">while</span><span class="p">(</span><span class="n">iterations</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="n">pattern</span> <span class="o">=</span> <span class="o">~</span><span class="n">pattern</span>
+
+        <span class="n">XAR0</span><span class="p">.</span><span class="mf">.7</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">XAR0</span><span class="p">.</span><span class="mf">.7</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">failCPURegTest</span>
+        <span class="p">}</span>
+
+        <span class="n">XT</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">XT</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">failCPURegTest</span>
+        <span class="p">}</span>
+
+        <span class="n">iterations</span><span class="o">--</span>
+    <span class="p">}</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Test of stack pointer (SP)</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">saveSP</span> <span class="o">=</span> <span class="n">SP</span>
+    <span class="n">SP</span> <span class="o">=</span> <span class="n">pattern</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">SP</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="n">SP</span> <span class="o">=</span> <span class="n">saveSP</span>             <span class="c1">// Restore the SP first</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="n">pattern</span> <span class="o">=</span> <span class="o">~</span><span class="n">pattern</span>
+    <span class="n">SP</span> <span class="o">=</span> <span class="n">pattern</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">SP</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="n">SP</span> <span class="o">=</span> <span class="n">saveSP</span>             <span class="c1">// Restore the SP first</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Test of return program counter (RPC)</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">saveRPC</span> <span class="o">=</span> <span class="n">RPC</span>
+    <span class="n">savePattern</span> <span class="o">=</span> <span class="n">pattern</span>
+
+    <span class="n">pattern</span> <span class="o">&amp;=</span> <span class="mh">0x003F</span>           <span class="c1">// RPC is 22 bits</span>
+
+    <span class="n">RPC</span> <span class="o">=</span> <span class="n">pattern</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">RPC</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="n">RPC</span> <span class="o">=</span> <span class="n">saveRPC</span>           <span class="c1">// Restore the RPC first</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="n">pattern</span> <span class="o">=</span> <span class="o">~</span><span class="n">pattern</span>
+    <span class="n">pattern</span> <span class="o">&amp;=</span> <span class="mh">0x003F</span>
+
+    <span class="n">RPC</span> <span class="o">=</span> <span class="n">pattern</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">RPC</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="n">RPC</span> <span class="o">=</span> <span class="n">saveRPC</span>           <span class="c1">// Restore the RPC first</span>
+        <span class="k">goto</span> <span class="n">failCPURegTest</span>
+    <span class="p">}</span>
+
+    <span class="n">RPC</span> <span class="o">=</span> <span class="n">saveRPC</span>               <span class="c1">// Restore the RPC</span>
+    <span class="n">pattern</span> <span class="o">=</span> <span class="n">savePattern</span>       <span class="c1">// Restore the full pattern</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Test of various 16-bit registers (ST0, ST1, DP, IER, IFR and DBGIER)</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">saveST0</span> <span class="o">=</span> <span class="n">ST0</span>
+    <span class="n">saveST1</span> <span class="o">=</span> <span class="n">ST1</span>
+    <span class="n">saveDP</span> <span class="o">=</span> <span class="n">DP</span>
+    <span class="n">saveIER</span> <span class="o">=</span> <span class="n">IER</span>
+    <span class="n">saveIFR</span> <span class="o">=</span> <span class="n">IFR</span>
+    <span class="n">saveDBGIER</span> <span class="o">=</span> <span class="n">DBGIER</span>
+
+    <span class="n">iterations</span> <span class="o">=</span> <span class="n">TEST_ITERATIONS</span>
+
+    <span class="k">while</span><span class="p">(</span><span class="n">iterations</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="n">DP</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">DP</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>                           <span class="c1">// Note these 16-bit reg tests have a</span>
+            <span class="k">goto</span> <span class="n">fail16BitRegTest</span>   <span class="c1">// different fail path because of the need</span>
+        <span class="p">}</span>                           <span class="c1">// to restore their original values</span>
+
+        <span class="n">ST0</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">ST0</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">fail16BitRegTest</span>
+        <span class="p">}</span>
+
+        <span class="n">IFR</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">IFR</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">fail16BitRegTest</span>
+        <span class="p">}</span>
+
+        <span class="n">DBGIER</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">DBGIER</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">fail16BitRegTest</span>
+        <span class="p">}</span>
+
+        <span class="n">IER</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="k">if</span><span class="p">(</span><span class="n">IER</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">fail16BitRegTest</span>
+        <span class="p">}</span>
+
+        <span class="n">pattern</span> <span class="o">=</span> <span class="o">~</span><span class="n">pattern</span>
+        <span class="n">iterations</span><span class="o">--</span>
+    <span class="p">}</span>
+
+    <span class="c1">//</span>
+    <span class="c1">// ST1 is tested separately because it needs some special bits masked</span>
+    <span class="c1">//</span>
+    <span class="n">savePattern</span> <span class="o">=</span> <span class="n">pattern</span>
+    <span class="n">IER</span> <span class="o">=</span> <span class="mi">0</span>                         <span class="c1">// Clear IER so we can set INTM safely</span>
+
+    <span class="n">pattern</span> <span class="o">&amp;=</span> <span class="n">ST1_CLR_TEST_MASK</span>
+    <span class="n">pattern</span> <span class="o">|=</span> <span class="n">ST1_SET_TEST_MASK</span>
+
+    <span class="n">ST1</span> <span class="o">=</span> <span class="n">pattern</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">ST1</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="k">goto</span> <span class="n">fail16BitRegTest</span>
+    <span class="p">}</span>
+
+    <span class="n">pattern</span> <span class="o">=</span> <span class="o">~</span><span class="n">pattern</span>
+    <span class="n">pattern</span> <span class="o">&amp;=</span> <span class="n">ST1_CLR_TEST_MASK</span>
+    <span class="n">pattern</span> <span class="o">|=</span> <span class="n">ST1_SET_TEST_MASK</span>
+
+    <span class="n">ST1</span> <span class="o">=</span> <span class="n">pattern</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">ST1</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="k">goto</span> <span class="n">fail16BitRegTest</span>
+    <span class="p">}</span>
+
+    <span class="n">pattern</span> <span class="o">=</span> <span class="n">savePattern</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Finally, set PASS/FAIL status and finish context restore</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">status</span> <span class="o">=</span> <span class="n">TEST_PASSED</span>
+    <span class="k">goto</span> <span class="n">restore16BitReg</span>
+
+<span class="nl">fail16BitRegTest</span><span class="p">:</span>
+    <span class="n">status</span> <span class="o">=</span> <span class="n">TEST_FAILED</span>
+
+<span class="nl">restore16BitReg</span><span class="p">:</span>
+    <span class="n">ST0</span> <span class="o">=</span> <span class="n">saveST0</span>
+    <span class="n">ST1</span> <span class="o">=</span> <span class="n">saveST1</span>
+    <span class="n">DP</span> <span class="o">=</span> <span class="n">saveDP</span>
+    <span class="n">IER</span> <span class="o">=</span> <span class="n">saveIER</span>
+    <span class="n">IFR</span> <span class="o">=</span> <span class="n">saveIFR</span>
+    <span class="n">DBGIER</span> <span class="o">=</span> <span class="n">saveDBGIER</span>
+    <span class="k">goto</span> <span class="n">endCPURegTest</span>
+
+<span class="nl">failCPURegTest</span><span class="p">:</span>
+    <span class="n">status</span> <span class="o">=</span> <span class="n">TEST_FAILED</span>
+
+<span class="nl">endCPURegTest</span><span class="p">:</span>
+    <span class="p">[</span><span class="n">context</span> <span class="n">restore</span><span class="p">]</span>
+
+    <span class="k">return</span><span class="p">(</span><span class="n">status</span><span class="p">)</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="section" id="stl-cpu-test-testfpuregisters">
+<h3>STL_CPU_TEST_testFPURegisters<a class="headerlink" href="#stl-cpu-test-testfpuregisters" title="Permalink to this headline">¶</a></h3>
+<p>This is pseudocode for the <strong>STL_CPU_TEST_testFPURegisters()</strong> assembly function
+that is used by C function <strong>STL_CPU_REG_checkFPURegisters()</strong>.</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="c1">//</span>
+<span class="c1">// To keep pseudocode less complicated, adjustment of the length of the</span>
+<span class="c1">// pattern given the size of the register is not shown below. REG_TEST_PATTERN</span>
+<span class="c1">// will either mean 0xAAAA or 0xAAAAAAAA depending on what is appropriate for</span>
+<span class="c1">// the register being tested.</span>
+<span class="c1">//</span>
+<span class="n">REG_TEST_PATTERN</span>    <span class="o">=</span> <span class="mh">0xAAAA</span> <span class="n">or</span> <span class="mh">0xAAAAAAAA</span>
+<span class="n">REG_ERROR_PATTERN</span>   <span class="o">=</span> <span class="mh">0x555D</span>
+
+<span class="n">STF_TEST_MASK_MSB</span>   <span class="o">=</span> <span class="mh">0x0000</span> <span class="c1">// Masks for unwritable or reserved bits</span>
+<span class="n">STF_TEST_MASK_LSB</span>   <span class="o">=</span> <span class="mh">0x027C</span>
+
+<span class="n">TEST_ITERATIONS</span>     <span class="o">=</span> <span class="mi">1</span>
+
+<span class="kt">uint16_t</span> <span class="n">STL_CPU_TEST_testFPURegisters</span><span class="p">(</span><span class="kt">bool</span> <span class="n">injectError</span><span class="p">)</span>
+<span class="p">{</span>
+    <span class="p">[</span><span class="n">context</span> <span class="n">save</span> <span class="p">(</span><span class="n">see</span> <span class="n">conventions</span> <span class="n">in</span> <span class="nl">https</span><span class="p">:</span><span class="c1">//www.ti.com/lit/pdf/spru514)]</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Test of floating-point result and status registers RnH, RnL, and STF</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">iterations</span> <span class="o">=</span> <span class="n">TEST_ITERATIONS</span>
+    <span class="n">pattern</span> <span class="o">=</span> <span class="n">REG_TEST_PATTERN</span>
+
+    <span class="k">while</span><span class="p">(</span><span class="n">iterations</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="n">pattern</span> <span class="o">=</span> <span class="o">~</span><span class="n">pattern</span>
+
+        <span class="n">R0H</span><span class="p">..</span><span class="n">R7H</span> <span class="o">=</span> <span class="n">pattern</span>
+
+        <span class="k">if</span><span class="p">(</span><span class="n">injectError</span> <span class="o">==</span> <span class="nb">true</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="n">R5H</span> <span class="o">=</span> <span class="n">REG_ERROR_PATTERN</span>    <span class="c1">// Write incorrect pattern to R5H</span>
+        <span class="p">}</span>
+
+        <span class="p">[</span><span class="n">trigger</span> <span class="n">a</span> <span class="n">shadow</span> <span class="k">register</span> <span class="n">save</span> <span class="n">and</span> <span class="n">restore</span><span class="p">]</span>
+
+        <span class="k">if</span><span class="p">(</span><span class="n">R0H</span><span class="p">..</span><span class="n">R7H</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">failFPURegTest</span>
+        <span class="p">}</span>
+
+        <span class="c1">//</span>
+        <span class="c1">// STF is tested separately because it needs some special bits masked</span>
+        <span class="c1">//</span>
+        <span class="n">savePattern</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="n">pattern</span> <span class="o">&amp;=</span> <span class="p">((</span><span class="n">STF_TEST_MASK_MSB</span> <span class="o">&lt;&lt;</span> <span class="mi">16</span><span class="p">)</span> <span class="o">|</span> <span class="n">STF_TEST_MASK_LSB</span><span class="p">)</span>
+
+        <span class="n">STF</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="p">[</span><span class="n">trigger</span> <span class="n">a</span> <span class="n">shadow</span> <span class="k">register</span> <span class="n">save</span> <span class="n">and</span> <span class="n">restore</span><span class="p">]</span>
+
+        <span class="k">if</span><span class="p">(</span><span class="n">STF</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">failFPURegTest</span>
+        <span class="p">}</span>
+
+        <span class="n">pattern</span> <span class="o">=</span> <span class="n">savePattern</span>
+
+        <span class="n">iterations</span><span class="o">--</span>
+    <span class="p">}</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Finally, set PASS/FAIL status and finish context restore</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">status</span> <span class="o">=</span> <span class="n">TEST_PASSED</span>
+    <span class="k">goto</span> <span class="n">endFPURegTest</span>
+
+    <span class="nl">failFPURegTest</span><span class="p">:</span>
+        <span class="n">status</span> <span class="o">=</span> <span class="n">TEST_FAILED</span>
+
+    <span class="nl">endFPURegTest</span><span class="p">:</span>
+        <span class="p">[</span><span class="n">context</span> <span class="n">restore</span><span class="p">]</span>
+
+        <span class="k">return</span><span class="p">(</span><span class="n">status</span><span class="p">)</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="section" id="stl-cpu-reg-testvcrcregisters">
+<h3>STL_CPU_REG_testVCRCRegisters<a class="headerlink" href="#stl-cpu-reg-testvcrcregisters" title="Permalink to this headline">¶</a></h3>
+<p>This is pseudocode for the <strong>STL_CPU_REG_testVCRCRegisters()</strong> assembly function
+that is used by C function <strong>STL_CPU_REG_checkVCRCRegisters()</strong>.</p>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="c1">//</span>
+<span class="c1">// To keep pseudocode less complicated, adjustment of the length of the</span>
+<span class="c1">// pattern given the size of the register is not shown below. REG_TEST_PATTERN</span>
+<span class="c1">// will either mean 0xAAAA or 0xAAAAAAAA depending on what is appropriate for</span>
+<span class="c1">// the register being tested.</span>
+<span class="c1">//</span>
+<span class="n">REG_TEST_PATTERN</span>    <span class="o">=</span> <span class="mh">0xAAAA</span> <span class="n">or</span> <span class="mh">0xAAAAAAAA</span>
+<span class="n">REG_ERROR_PATTERN</span>   <span class="o">=</span> <span class="mh">0x555D</span>
+
+<span class="n">VSTATUS_TEST_MASK_MSB</span>   <span class="o">=</span> <span class="mh">0x8000</span>  <span class="c1">// Masks for unwritable or reserved bits</span>
+<span class="n">VSTATUS_TEST_MASK_LSB</span>   <span class="o">=</span> <span class="mh">0x0000</span>
+<span class="n">VCRCSIZE_TEST_MASK_MSB</span>  <span class="o">=</span> <span class="mh">0x001F</span>
+<span class="n">VCRCSIZE_TEST_MASK_LSB</span>  <span class="o">=</span> <span class="mh">0x0007</span>
+
+<span class="n">TEST_ITERATIONS</span>     <span class="o">=</span> <span class="mi">1</span>
+
+<span class="kt">uint16_t</span> <span class="n">STL_CPU_REG_testVCRCRegisters</span><span class="p">(</span><span class="kt">uint32_t</span> <span class="o">*</span><span class="n">scratchRAM</span><span class="p">,</span> <span class="kt">bool</span> <span class="n">injectError</span><span class="p">)</span>
+<span class="p">{</span>
+    <span class="p">[</span><span class="n">context</span> <span class="n">save</span> <span class="p">(</span><span class="n">see</span> <span class="n">conventions</span> <span class="n">in</span> <span class="nl">https</span><span class="p">:</span><span class="c1">//www.ti.com/lit/pdf/spru514)]</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Test of VCRC registers VSTATUS, VCRC, VCRCPOLY, and VCRCSIZE</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">iterations</span> <span class="o">=</span> <span class="n">TEST_ITERATIONS</span>
+    <span class="n">pattern</span> <span class="o">=</span> <span class="n">REG_TEST_PATTERN</span>
+
+    <span class="k">while</span><span class="p">(</span><span class="n">iterations</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">)</span>
+    <span class="p">{</span>
+        <span class="n">pattern</span> <span class="o">=</span> <span class="o">~</span><span class="n">pattern</span>
+
+        <span class="c1">//</span>
+        <span class="c1">// *scratchRAM is used since nearly all of the move instructions for</span>
+        <span class="c1">// the VCRC registers require a memory location as an operand, although</span>
+        <span class="c1">// it may look like an unnecessary intermediate step below.</span>
+        <span class="c1">//</span>
+        <span class="o">*</span><span class="n">scratchRAM</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="n">VCRC</span> <span class="o">=</span> <span class="o">*</span><span class="n">scratchRAM</span>
+        <span class="n">VCRCPOLY</span> <span class="o">=</span> <span class="o">*</span><span class="n">scratchRAM</span>
+
+        <span class="k">if</span><span class="p">(</span><span class="n">injectError</span> <span class="o">==</span> <span class="nb">true</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="n">VCRCPOLY</span> <span class="o">=</span> <span class="n">REG_ERROR_PATTERN</span>    <span class="c1">// Write incorrect pattern to VCRCPOLY</span>
+        <span class="p">}</span>
+
+        <span class="o">*</span><span class="n">scratchRAM</span> <span class="o">=</span> <span class="n">VCRC</span>
+        <span class="k">if</span><span class="p">(</span><span class="o">*</span><span class="n">scratchRAM</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">failVCRCRegTest</span>
+        <span class="p">}</span>
+
+        <span class="o">*</span><span class="n">scratchRAM</span> <span class="o">=</span> <span class="n">VCRCPOLY</span>
+        <span class="k">if</span><span class="p">(</span><span class="o">*</span><span class="n">scratchRAM</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">failVCRCRegTest</span>
+        <span class="p">}</span>
+
+        <span class="c1">//</span>
+        <span class="c1">// VSTATUS is tested separately because it needs some bits masked</span>
+        <span class="c1">//</span>
+        <span class="n">savePattern</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="n">pattern</span> <span class="o">&amp;=</span> <span class="p">((</span><span class="n">VSTATUS_TEST_MASK_MSB</span> <span class="o">&lt;&lt;</span> <span class="mi">16</span><span class="p">)</span> <span class="o">|</span> <span class="n">VSTATUS_TEST_MASK_LSB</span><span class="p">)</span>
+        <span class="o">*</span><span class="n">scratchRAM</span> <span class="o">=</span> <span class="n">pattern</span>
+
+        <span class="n">VSTATUS</span> <span class="o">=</span> <span class="o">*</span><span class="n">scratchRAM</span>
+
+        <span class="o">*</span><span class="n">scratchRAM</span> <span class="o">=</span> <span class="n">VSTATUS</span>
+        <span class="k">if</span><span class="p">(</span><span class="o">*</span><span class="n">scratchRAM</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">failVCRCRegTest</span>
+        <span class="p">}</span>
+
+        <span class="n">pattern</span> <span class="o">=</span> <span class="n">savePattern</span>
+
+        <span class="c1">//</span>
+        <span class="c1">// VCRCSIZE is tested separately because it needs some bits masked</span>
+        <span class="c1">//</span>
+        <span class="n">savePattern</span> <span class="o">=</span> <span class="n">pattern</span>
+        <span class="n">pattern</span> <span class="o">&amp;=</span> <span class="p">((</span><span class="n">VCRCSIZE_TEST_MASK_MSB</span> <span class="o">&lt;&lt;</span> <span class="mi">16</span><span class="p">)</span> <span class="o">|</span> <span class="n">VCRCSIZE_TEST_MASK_LSB</span><span class="p">)</span>
+        <span class="o">*</span><span class="n">scratchRAM</span> <span class="o">=</span> <span class="n">pattern</span>
+
+        <span class="n">VCRCSIZE</span> <span class="o">=</span> <span class="o">*</span><span class="n">scratchRAM</span>
+
+        <span class="o">*</span><span class="n">scratchRAM</span> <span class="o">=</span> <span class="n">VCRCSIZE</span>
+        <span class="k">if</span><span class="p">(</span><span class="o">*</span><span class="n">scratchRAM</span> <span class="o">!=</span> <span class="n">pattern</span><span class="p">)</span>
+        <span class="p">{</span>
+            <span class="k">goto</span> <span class="n">failVCRCRegTest</span>
+        <span class="p">}</span>
+
+        <span class="n">pattern</span> <span class="o">=</span> <span class="n">savePattern</span>
+
+        <span class="n">iterations</span><span class="o">--</span>
+    <span class="p">}</span>
+
+    <span class="c1">//************************************************************************</span>
+    <span class="c1">//</span>
+    <span class="c1">// Finally, set PASS/FAIL status and finish context restore</span>
+    <span class="c1">//</span>
+    <span class="c1">//************************************************************************</span>
+    <span class="n">status</span> <span class="o">=</span> <span class="n">TEST_PASSED</span>
+    <span class="k">goto</span> <span class="n">endVCRCRegTest</span>
+
+    <span class="nl">failVCRCRegTest</span><span class="p">:</span>
+        <span class="n">status</span> <span class="o">=</span> <span class="n">TEST_FAILED</span>
+
+    <span class="nl">endVCRCRegTest</span><span class="p">:</span>
+        <span class="p">[</span><span class="n">context</span> <span class="n">restore</span><span class="p">]</span>
+
+        <span class="k">return</span><span class="p">(</span><span class="n">status</span><span class="p">)</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Software Diagnostic Library" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="stl_crc.html" class="btn btn-neutral float-right" title="CRC API Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

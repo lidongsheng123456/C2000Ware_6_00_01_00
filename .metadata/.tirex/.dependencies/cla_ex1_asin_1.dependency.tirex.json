@@ -1,0 +1,21 @@
+[
+    {
+        "files": [
+            "+../../../../common/source/f2838x_codestartbranch.asm -> f2838x_codestartbranch.asm",
+            "+../../../../common/source/f2838x_defaultisr.c -> f2838x_defaultisr.c",
+            "+../../../../common/source/f2838x_gpio.c -> f2838x_gpio.c",
+            "+../../../../common/source/f2838x_piectrl.c -> f2838x_piectrl.c",
+            "+../../../../common/source/f2838x_pievect.c -> f2838x_pievect.c",
+            "+../../../../common/source/f2838x_sysctrl.c -> f2838x_sysctrl.c",
+            "+../../../../common/source/f2838x_usdelay.asm -> f2838x_usdelay.asm",
+            "+../../../../headers/cmd/f2838x_headers_nonBIOS_cpu1.cmd -> f2838x_headers_nonBIOS_cpu1.cmd",
+            "+../../../../headers/source/f2838x_globalvariabledefs.c -> f2838x_globalvariabledefs.c",
+            "+../../../../common/targetConfigs/TMS320F28388D.ccxml -> targetConfigs/TMS320F28388D.ccxml",
+            "+../../../../common/cmd/2838x_RAM_CLA_lnk_cpu1.cmd -> 2838x_RAM_CLA_lnk_cpu1.cmd",
+            "+../../../../common/cmd/2838x_FLASH_CLA_lnk_cpu1.cmd -> 2838x_FLASH_CLA_lnk_cpu1.cmd",
+            "+../cla_ex1_asin.c -> cla_ex1_asin.c",
+            "+../cla_ex1_asin_cla.cla -> cla_ex1_asin_cla.cla",
+            "+../cla_ex1_asin_shared.h -> cla_ex1_asin_shared.h"
+        ]
+    }
+]

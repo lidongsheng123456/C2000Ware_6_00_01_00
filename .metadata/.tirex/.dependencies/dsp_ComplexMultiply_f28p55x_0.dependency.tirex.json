@@ -1,0 +1,13 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml -> targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml",
+            "+../dsp_ComplexMultiply_f28p55x.c -> dsp_ComplexMultiply_f28p55x.c",
+            "+../dsp_ComplexMultiply.syscfg -> dsp_ComplexMultiply.syscfg",
+            "+../data/data_input_cmplxmul1.h -> data_input_cmplxmul1.h",
+            "+../data/data_input_cmplxmul2.h -> data_input_cmplxmul2.h",
+            "+../data/data_output_cmplxmul.h -> data_output_cmplxmul.h"
+        ]
+    }
+]

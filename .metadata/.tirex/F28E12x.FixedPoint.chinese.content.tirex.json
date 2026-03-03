@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(fixedpoint_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","定点","浏览目录","examples"],
+		"name": "F28E12x_FixedPoint_FIR16",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/FixedPoint/c28/examples/28E12x_FixedPoint_FIR16",
+		"description": ""
+	}
+]

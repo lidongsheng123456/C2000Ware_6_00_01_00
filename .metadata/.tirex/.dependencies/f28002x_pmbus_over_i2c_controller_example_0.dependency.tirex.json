@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../common/pmbus_over_i2c_controller -> pmbus_over_i2c_controller",
+            "+../common/f28002x/pmbus_over_i2c_examples_setup.c -> pmbus_over_i2c_examples_setup.c",
+            "+../../../../../../device_support/f28002x/common/cmd/28002x_generic_ram_lnk.cmd -> 28002x_generic_ram_lnk.cmd",
+            "+../../../../../../device_support/f28002x/common/cmd/28002x_generic_flash_lnk.cmd -> 28002x_generic_flash_lnk.cmd",
+            "+../../../../../../device_support/f28002x/common/targetConfigs/TMS320F280025C.ccxml -> TMS320F280025C.ccxml",
+            "+../../../../../../device_support/f28002x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28002x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28002x/common/source/f28002x_codestartbranch.asm -> f28002x_codestartbranch.asm",
+            "+../../lib/F28002x_PMBus_Communications_Stack_Over_I2C.lib -> F28002x_PMBus_Communications_Stack_Over_I2C.lib",
+            "+../../../../../../driverlib/f28002x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../driverlib/f28002x/driverlib -> device/driverlib"
+        ]
+    }
+]

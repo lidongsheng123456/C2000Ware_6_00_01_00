@@ -1,0 +1,68 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F2802x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2802x"],
+		"location": "$(libraries_path)/flash_api/f2802x/docs/Flash2802x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F2803x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2803x"],
+		"location": "$(libraries_path)/flash_api/f2803x/docs/Flash2803x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F2805x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2805x"],
+		"location": "$(libraries_path)/flash_api/f2805x/docs/Flash2805x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F2806x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2806x"],
+		"location": "$(libraries_path)/flash_api/f2806x/docs/Flash2806x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F2823x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2823x"],
+		"location": "$(libraries_path)/flash_api/f2823x/28235/docs/Flash2823x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F2833x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2833x"],
+		"location": "$(libraries_path)/flash_api/f2833x/28335/docs/Flash2833x_API_Quickstart.pdf",
+		"description": ""
+	}
+]

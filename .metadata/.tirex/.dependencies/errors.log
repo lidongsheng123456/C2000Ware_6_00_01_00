@@ -1,0 +1,165 @@
+File not found: ../../../../headers/cmd/f28p65x_headers_nonbios_cpu1.cmd
+In project: device_support/f28p65x/examples/cpu1/empty_projects/CCS/empty_bitfield_driverlib.projectspec
+
+File not found: ../../../../../device_support/f28003x/common/targetConfigs/TMS320f280039c_LaunchPad.ccxml
+In project: driverlib/f28003x/examples/launchxl_f280039c/CCS/launchxl_ex1_f280039c_demo.projectspec
+
+File not found: ../../../../../device_support/f28004x/headers/cmd/f28004x_headers_nonBIOS.cmd
+In project: driverlib/f28004x/examples/fsi/CCS/fsi_ex2_loopback_clacontrol.projectspec
+
+Error: Invalid attribute name
+Line: 10
+Column: 140
+Char: "
+In project: driverlib/f2807x/examples/cpu1/cla/CCS/cla_ex2_atan.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex10_ppb_pwm_trip.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex11_multiple_soc_epwm.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex12_burst_mode_epwm.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex13_burst_mode_oversampling.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex14_soc_oversampling.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex1_soc_software.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex2_soc_epwm.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex3_temp_sensor.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex4_soc_software_sync.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex5_soc_continuous.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex6_soc_continuous_dma.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex7_ppb_offset.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex8_ppb_limits.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/adc/CCS/adc_ex9_ppb_delay.projectspec
+
+Error: Invalid attribute name
+Line: 10
+Column: 143
+Char: "
+In project: driverlib/f2837xd/examples/cpu1/cla/CCS/cla_ex2_atan.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/hrpwm/CCS/hrpwm_ex1_duty_sfo.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/hrpwm/CCS/hrpwm_ex2_slider.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/hrpwm/CCS/hrpwm_ex3_prd_updown_sfo.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/hrpwm/CCS/hrpwm_ex4_duty_updown_sfo.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/i2c/CCS/i2c_ex4_eeprom_polling.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/i2c/CCS/i2c_ex5_master_slave_interrupt.projectspec
+
+File not found: ../../../../../../libraries/calibration/hrpwm/F2837xD/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib
+In project: driverlib/f2837xd/examples/cpu1/i2c/CCS/i2c_ex6_eeprom_interrupt.projectspec
+
+File not found: ../../../../../../device_support/F2837xD/common/include/driverlib.h
+In project: driverlib/f2837xd/examples/dual/sci/CCS/sci_ex1_echoback.projectspec
+
+File not found: ../../../../../../device_support/F2837xD/common/include/device.h
+In project: driverlib/f2837xd/examples/dual/sci/CCS/sci_ex1_echoback.projectspec
+
+File not found: ../../../../../../device_support/F2837xD/common/source/device.c
+In project: driverlib/f2837xd/examples/dual/sci/CCS/sci_ex1_echoback.projectspec
+
+File not found: ../../../../../../device_support/F2837xD/common/targetConfigs/TMS320F28377D.ccxml
+In project: driverlib/f2837xd/examples/dual/sci/CCS/sci_ex1_echoback.projectspec
+
+File not found: ../../../../../../device_support/F2837xD/common/cmd/2837xD_RAM_lnk_cpu1.cmd
+In project: driverlib/f2837xd/examples/dual/sci/CCS/sci_ex1_echoback.projectspec
+
+File not found: ../../../../../../device_support/F2837xD/common/cmd/2837xD_FLASH_lnk_cpu1.cmd
+In project: driverlib/f2837xd/examples/dual/sci/CCS/sci_ex1_echoback.projectspec
+
+File not found: ../../../../../../device_support/F2837xD/common/source/F2837xD_CodeStartBranch.asm
+In project: driverlib/f2837xd/examples/dual/sci/CCS/sci_ex1_echoback.projectspec
+
+Error: Invalid attribute name
+Line: 10
+Column: 143
+Char: "
+In project: driverlib/f2837xs/examples/cpu1/cla/CCS/cla_ex2_atan.projectspec
+
+File not found: ../../../../../../libraries/boot_rom/f28p65x/rev0/rom_symbol_libs/cpu1/SafeZoneCode/lib/f28P65xCPU1_SecureZoneCodeSymbols_fpu32.lib
+In project: driverlib/f28p65x/examples/c28x/boot/CCS/boot_ex1_cpu1_secure_flash.projectspec
+
+File not found: ../../../../../../device_support/f2837xd/common/source/f2837xd_codestartbranch.asm
+In project: examples/demos/benchmark/aci_motor_benchmark/f2837x/ccs/aci_motor_benchmark_f2837x.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/280015x_pmbus_over_i2c_controller/f280015x_pmbus_over_i2c_controller_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/280015x_pmbus_over_i2c_target/f280015x_pmbus_over_i2c_target_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28002x_pmbus_over_i2c_controller/f28002x_pmbus_over_i2c_controller_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28002x_pmbus_over_i2c_target/f28002x_pmbus_over_i2c_target_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28003x_pmbus_over_i2c_controller/f28003x_pmbus_over_i2c_controller_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28003x_pmbus_over_i2c_target/f28003x_pmbus_over_i2c_target_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28004x_pmbus_over_i2c_controller/f28004x_pmbus_over_i2c_controller_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28004x_pmbus_over_i2c_target/f28004x_pmbus_over_i2c_target_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/2838x_pmbus_over_i2c_controller/f2838x_pmbus_over_i2c_controller_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/2838x_pmbus_over_i2c_target/f2838x_pmbus_over_i2c_target_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28p55x_pmbus_over_i2c_controller/f28p55x_pmbus_over_i2c_controller_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28p55x_pmbus_over_i2c_target/f28p55x_pmbus_over_i2c_target_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28p65x_pmbus_over_i2c_controller/f28p65x_pmbus_over_i2c_controller_example.projectspec
+
+File not found: ../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/examples/28p65x_pmbus_over_i2c_target/f28p65x_pmbus_over_i2c_target_example.projectspec
+
+File not found: COM_TI_C2000WARE_SOFTWARE_PACKAGE_INSTALL_DIR/libraries/dsp/VCU/c28/lib/c28x_vcrc_library_fpu32.lib
+In project: libraries/communications/PMBus/c28/pmbus_stack_over_i2c_project/pmbus_stack_over_i2c_project.projectspec
+
+File not found: ../../../../../../boot_rom/f28p55x/rev0/rom_symbol_libs/CLAROM/F28P55xCPU1_CLAROM_Symbols_fpu32.lib
+In project: libraries/math/CLAmath/c28/examples/acos/ccs/cla_acos.projectspec
+

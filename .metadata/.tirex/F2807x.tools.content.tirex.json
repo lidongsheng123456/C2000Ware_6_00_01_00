@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(tools_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","tools","Explore Directory"],
+		"name": "f2807x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2807x"],
+		"location": "$(utilities_path)/tools/f2807x",
+		"description": ""
+	}
+]

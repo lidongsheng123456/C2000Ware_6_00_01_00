@@ -1,0 +1,11 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml -> targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml",
+            "+../dsp_MaxIndex_f28p55x.c -> dsp_MaxIndex_f28p55x.c",
+            "+../dsp_MaxIndex.syscfg -> dsp_MaxIndex.syscfg",
+            "+../data/data_input_maxidx.h -> data_input_maxidx.h"
+        ]
+    }
+]

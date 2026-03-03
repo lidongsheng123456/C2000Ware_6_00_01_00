@@ -1,0 +1,26 @@
+[
+	{
+		"devices": [ "F28050","F28051","F28052","F28052F","F28052M","F28053","F28054","F28054F","F28054M","F28055" ],
+		"categories": [ ["$(device_examples_bit_c28_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","位域","c28"],
+		"name": "$(f2805x_c28_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2805x_c28_example_set.location)",
+		"description": "$(f2805x_c28_example_set.description)"
+	},
+	{
+		"devices": [ "F28050","F28051","F28052","F28052F","F28052M","F28053","F28054","F28054F","F28054M","F28055" ],
+		"categories": [ ["$(device_examples_bit_cla_category_cn)"] ],
+		"mainCategories":[ ["Chinese","Devices"]],
+		"subCategories": ["示例","位域","位域","cla"],
+		"name": "$(f2805x_cla_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2805x_cla_example_set.location)",
+		"description": "$(f2805x_cla_example_set.description)"
+	}
+]

@@ -1,0 +1,11 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml -> targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml",
+            "+../dsp_icfft_fpu32_f28p55x.c -> dsp_icfft_fpu32_f28p55x.c",
+            "+../dsp_icfft_fpu32.syscfg -> dsp_icfft_fpu32.syscfg",
+            "+../data/data_input_icfft.h -> data_input_icfft.h"
+        ]
+    }
+]

@@ -1,0 +1,60 @@
+[
+	{
+		"categories": [ ["$(ethercat_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/communications/Ethercat",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ethercat_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","文档"],
+		"name": "ETHERCAT 库用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/communications/Ethercat/f28p65x/docs/EtherCAT_SubordinateDevice_Controller_Software_User_Guide.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f28p65x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F28P65x"],
+		"name": "Ethercat CPU1 echoback CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/Ethercat/f28p65x/examples/f28p65x_cpu1_echoback_solution/ccs/f28p65x_cpu1_echoback_solution.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f28p65x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F28P65x"],
+		"name": "Ethercat CPU1 PDI HAL TEST CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/Ethercat/f28p65x/examples/f28p65x_cpu1_pdi_hal_test_app/ccs/f28p65x_cpu1_pdi_hal_test_app.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f28p65x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F28P65x"],
+		"name": "Ethercat CPU1 FoE CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/Ethercat/f28p65x/examples/f28p65x_cpu1_foe_download_solution/ccs/f28p65x_cpu1_foe_download.projectspec",
+		"description": ""
+	}
+]

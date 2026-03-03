@@ -1,0 +1,16 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_FLASH_lnk_cpu1.cmd -> 2838x_FLASH_lnk_cpu1.cmd",
+            "+../../../../../../driverlib/f2838x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f2838x_diagnostic_stl_debug.lib -> f2838x_diagnostic_stl_debug.lib",
+            "+../../../../../../driverlib/f2838x/driverlib -> device/driverlib",
+            "+../sdl_ex_flash_ecc_test.c -> sdl_ex_flash_ecc_test.c",
+            "+../../../../../../device_support/f2838x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f2838x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f2838x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> f2838x_codestartbranch.asm",
+            "+../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> TMS320F28388D.ccxml"
+        ]
+    }
+]

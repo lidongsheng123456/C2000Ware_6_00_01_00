@@ -1,0 +1,48 @@
+[
+	{
+		"categories": [ ["$(usb_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB"],
+		"name": "浏览 F2838x 目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/usb/f2838x/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB"],
+		"name": "F2838x 库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/usb/f2838x/ccs/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB"],
+		"name": "F2838x CM 库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/usb/f2838x/ccs_cm/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB","文档"],
+		"name": "F2838x USB 用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/usb/f2838x/docs/F2838x_USBL_UG.pdf",
+		"description": ""
+	}
+]

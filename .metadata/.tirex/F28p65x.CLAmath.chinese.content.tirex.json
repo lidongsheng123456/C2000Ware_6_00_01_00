@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(clamath_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","CLAmath","浏览目录","cmd"],
+		"name": "f28p65x_cla_c_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/math/CLAmath/c28/cmd/f28p65x_cla_c_lnk.cmd",
+		"description": ""
+	}
+]

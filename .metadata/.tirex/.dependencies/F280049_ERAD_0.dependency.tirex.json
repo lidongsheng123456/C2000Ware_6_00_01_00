@@ -1,0 +1,22 @@
+[
+    {
+        "files": [
+            "+../../../../../../../device_support/f28004x/common/source/f28004x_codestartbranch.asm -> f28004x_codestartbranch.asm",
+            "+../../../../../../../device_support/f28004x/common/source/f28004x_cputimers.c -> f28004x_cputimers.c",
+            "+../../../../../../../device_support/f28004x/common/source/f28004x_defaultisr.c -> f28004x_defaultisr.c",
+            "+../../../../../../../device_support/f28004x/headers/source/f28004x_globalvariabledefs.c -> f28004x_globalvariabledefs.c",
+            "+../../../../../../../device_support/f28004x/common/source/f28004x_gpio.c -> f28004x_gpio.c",
+            "+../../../../../../../device_support/f28004x/common/source/f28004x_piectrl.c -> f28004x_piectrl.c",
+            "+../../../../../../../device_support/f28004x/common/source/f28004x_pievect.c -> f28004x_pievect.c",
+            "+../../../../../../../device_support/f28004x/common/source/f28004x_sysctrl.c -> f28004x_sysctrl.c",
+            "+../../../../../../../device_support/f28004x/common/source/f28004x_usdelay.asm -> f28004x_usdelay.asm",
+            "+../../../../../../../device_support/f28004x/headers/cmd/f28004x_headers_nonbios.cmd -> f28004x_headers_nonbios.cmd",
+            "+../../../cmd/F280049_stdmem.cmd -> F280049_stdmem.cmd",
+            "+../../../cmd/F280049_ERAD.cmd -> F280049_ERAD.cmd",
+            "+../f28004x_usdelay_erad.asm -> f28004x_usdelay_erad.asm",
+            "+../Example_F280049_erad.c -> Example_F280049_erad.c",
+            "+../f28004x_dcl_erad.c -> f28004x_dcl_erad.c",
+            "+../../../source/DCL_error.c -> DCL_error.c"
+        ]
+    }
+]

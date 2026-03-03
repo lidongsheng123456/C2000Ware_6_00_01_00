@@ -1,0 +1,27 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28p55x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28p55x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28p55x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28p55x/common/source/f28p55x_codestartbranch.asm -> device/f28p55x_codestartbranch.asm",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml -> targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml",
+            "+../../../../../device_support/f28p55x/common/cmd/28p55x_generic_ram_lnk.cmd -> 28p55x_generic_ram_lnk.cmd",
+            "+../../../../../device_support/f28p55x/common/cmd/28p55x_generic_flash_lnk.cmd -> 28p55x_generic_flash_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../clb_ex32_led_driver.c -> clb_ex32_led_driver.c",
+            "+../clb_ex32_led_driver.syscfg -> clb_ex32_led_driver.syscfg",
+            "+../clb_ex32_ccsi_hal.c -> clb_ex32_ccsi_hal.c",
+            "+../clb_ex32_ccsi_hal.h -> clb_ex32_ccsi_hal.h",
+            "+../clb_ex32_ccsi_socket.c -> clb_ex32_ccsi_socket.c",
+            "+../clb_ex32_ccsi_socket.h -> clb_ex32_ccsi_socket.h",
+            "+../clb_ex32_lp589x_api.c -> clb_ex32_lp589x_api.c",
+            "+../clb_ex32_lp589x_api.h -> clb_ex32_lp589x_api.h",
+            "+../clb_ex32_lp5891.h -> clb_ex32_lp5891.h",
+            "+../clb_ex32_system_info.c -> clb_ex32_system_info.c",
+            "+../clb_ex32_system_info.h -> clb_ex32_system_info.h"
+        ]
+    }
+]

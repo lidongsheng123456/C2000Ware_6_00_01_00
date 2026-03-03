@@ -1,0 +1,20 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f2837xd/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f2837xd/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f2837xd/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f2837xd/common/targetConfigs/TMS320F28377D.ccxml -> targetConfigs/TMS320F28377D.ccxml",
+            "+../../../../../../device_support/f2837xd/common/cmd/2837xD_RAM_IQMATH_lnk_cpu1.cmd -> 2837xD_RAM_IQMATH_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f2837xd/common/cmd/2837xD_FLASH_IQMATH_lnk_cpu1.cmd -> 2837xD_FLASH_IQMATH_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f2837xd/common/source/F2837xD_CodeStartBranch.asm -> device/F2837xD_CodeStartBranch.asm",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../driverlib -> device/driverlib",
+            "+../../../../../../libraries/math/IQmath/c28/lib/IQmath_fpu32.lib -> IQmath_fpu32.lib",
+            "+../eqep_ex1_calculation.c -> eqep_ex1_calculation.c",
+            "+../eqep_ex1_calculation.h -> eqep_ex1_calculation.h",
+            "+../eqep_ex1_freq_cal.c -> eqep_ex1_freq_cal.c",
+            "+../eqep_ex1_calculation.xls -> eqep_ex1_calculation.xls"
+        ]
+    }
+]

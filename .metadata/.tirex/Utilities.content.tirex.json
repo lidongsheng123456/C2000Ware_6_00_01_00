@@ -1,0 +1,22 @@
+[
+	{
+		"categories": ["English"],
+		"mainCategories": [[]],
+		"subCategories": ["English"],
+		"name": "Utilities",
+		"image": "",
+		"description": "Utilities included in C2000Ware that range from CLB tool, DCSM tool, Flash Programmer, USB PC Applications",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": ["Chinese"],
+		"mainCategories": [[]],
+		"subCategories": ["Chinese"],
+		"name": "公用事业",
+		"image": "",
+		"description": "C2000Ware中包含的实用程序包括CLB工具，DCSM工具，闪存编程器，USB PC应用程序",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	}
+]

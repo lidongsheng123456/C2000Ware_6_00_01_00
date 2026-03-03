@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(sgen_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","SGEN"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(sgen_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","SGEN","Documents"],
+		"name": "SGEN User's Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/docs/sgen_mdl.pdf",
+		"description": ""
+	}
+]

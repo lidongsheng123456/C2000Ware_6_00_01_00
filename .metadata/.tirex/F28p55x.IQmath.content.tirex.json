@@ -1,0 +1,70 @@
+[
+	{
+		"categories": [ ["$(iqmath_category_C)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","C"],
+		"name": "28p55x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/28p55x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cpp)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","Cpp"],
+		"name": "28p55x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/28p55x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","cmd"],
+		"name": "28p55x_IQmath_lnk_CPPProj.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/28p55x_IQmath_lnk_CPPProj.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_category_Cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Explore Directory","examples","cmd"],
+		"name": "28p55x_IQmath_lnk_CProj.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/cmd/28p55x_IQmath_lnk_CProj.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Examples"],
+		"name": "28p55x Example in C",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/C/28p55x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","IQmath","Examples"],
+		"name": "28p55x Example in CPP",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/math/IQmath/c28/examples/Cpp/28p55x",
+		"description": ""
+	}
+]

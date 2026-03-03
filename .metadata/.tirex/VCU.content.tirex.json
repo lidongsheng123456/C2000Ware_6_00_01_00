@@ -1,0 +1,60 @@
+[
+	{
+		"categories": [ ["$(vcu_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU"],
+		"name": "VCU0 CRC Tables Library CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/ccs/c28x_vcu0_crctables_lib/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU"],
+		"name": "VCU0 Library CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/ccs/c28x_vcu0_lib/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU"],
+		"name": "VCU2 Library CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/ccs/c28x_vcu2_lib/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","VCU","Documents"],
+		"name": "VCU Library User's Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/VCU/c28/docs/C28X_VCU_LIB_UG.pdf",
+		"description": ""
+	}
+]

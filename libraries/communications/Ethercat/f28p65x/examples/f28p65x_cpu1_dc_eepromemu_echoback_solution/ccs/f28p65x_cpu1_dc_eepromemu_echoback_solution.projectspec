@@ -1,0 +1,57 @@
+<projectSpec>
+  <project
+        name="f28p65x_cpu1_dc_eepromemu_echoback_solution"
+        device="TMS320F28P650DK9"
+        cgtVersion="22.6.2.LTS"
+        products="sysconfig;c2000ware_software_package"
+        outputFormat="ELF"
+        launchWizard="False"
+        linkerCommandFile=""
+        enableSysConfigTool="true"
+        sysConfigBuildOptions="--product ${C2000WARE_ROOT}/.metadata/sdk.json --device F28P65x --package 256ZEJ --part F28P65x_256ZEJ"
+        postBuildStep="
+           echo &quot;========= Build of the CLB simulation has moved to the CLB Tool. Click the '?' icon by the _Generate CLB Simulation File_ enable for more details (located in the Global Parameters of the Tile Design SysConfig module) =============&quot;
+          ;if ${GENERATE_DIAGRAM} == 1  ${NODE_TOOL} &quot;${C2000WARE_ROOT}/utilities/clb_tool/clb_syscfg/dot_file_libraries/clbDotUtility.js&quot;  &quot;${C2000WARE_ROOT}/utilities/clb_tool/clb_syscfg/&quot; &quot;${BuildDirectory}/syscfg&quot; &quot;${BuildDirectory}/syscfg/clb.dot&quot;
+          ;if ${GENERATE_DIAGRAM} == 1  mkdir &quot;${BuildDirectory}/diagrams&quot;
+          ;if ${GENERATE_DIAGRAM} == 1  ${NODE_TOOL} &quot;${C2000WARE_ROOT}/driverlib/.meta/generate_diagrams.js&quot; &quot;${C2000WARE_ROOT}&quot; &quot;${BuildDirectory}/diagrams&quot; &quot;${BuildDirectory}/syscfg&quot;
+        "
+        >
+
+    <configuration name="RAM" compilerBuildOptions="--opt_level=2 -I${EXAMPLE_ROOT} -I${PROJECT_ROOT}/device -I${C2000WARE_DLIB_ROOT}/f28p65x/driverlib -I${C2000WARE_DEVICE_SUPPORT_ROOT}/f28p65x/common/include -I${ETHERCAT_ROOT}/include -I${FlashAPI_INCLUDE_ROOT} -v28 -ml -mt --cla_support=cla1 --float_support=fpu32  --define=ETHERCAT_STACK --define=RAM --define=CPU1 --diag_warning=225 --diag_suppress=10063 --diag_suppress=770 --display_error_number" linkerBuildOptions="-I${FlashAPI_LIB_ROOT} --define=RAM --entry_point code_start --stack_size=0x200 --heap_size=0x200 --rom_model" />
+    <configuration name="FLASH" compilerBuildOptions="--opt_level=2 -I${EXAMPLE_ROOT} -I${PROJECT_ROOT}/device -I${C2000WARE_DLIB_ROOT}/f28p65x/driverlib -I${C2000WARE_DEVICE_SUPPORT_ROOT}/f28p65x/common/include -I${ETHERCAT_ROOT}/include -I${FlashAPI_INCLUDE_ROOT} -v28 -ml -mt --cla_support=cla1 --float_support=fpu32  --define=ETHERCAT_STACK --define=_FLASH --define=CPU1 --diag_warning=225 --diag_suppress=10063 --diag_suppress=770 --display_error_number" linkerBuildOptions="-I${FlashAPI_LIB_ROOT} --define=_FLASH --entry_point code_start --stack_size=0x200 --heap_size=0x200 --rom_model" />
+    <configuration name="LAUNCHXL_RAM" compilerBuildOptions="--opt_level=2 -I${EXAMPLE_ROOT} -I${PROJECT_ROOT}/device -I${C2000WARE_DLIB_ROOT}/f28p65x/driverlib -I${C2000WARE_DEVICE_SUPPORT_ROOT}/f28p65x/common/include -I${ETHERCAT_ROOT}/include -I${FlashAPI_INCLUDE_ROOT} -v28 -ml -mt --cla_support=cla1 --float_support=fpu32  --define=_LAUNCHXL_F28P65X --define=ETHERCAT_STACK --define=RAM --define=CPU1 --diag_warning=225 --diag_suppress=10063 --diag_suppress=770 --display_error_number" linkerBuildOptions="-I${FlashAPI_LIB_ROOT} --define=RAM --entry_point code_start --stack_size=0x200 --heap_size=0x200 --rom_model" />
+    <configuration name="LAUNCHXL_FLASH" compilerBuildOptions="--opt_level=2 -I${EXAMPLE_ROOT} -I${PROJECT_ROOT}/device -I${C2000WARE_DLIB_ROOT}/f28p65x/driverlib -I${C2000WARE_DEVICE_SUPPORT_ROOT}/f28p65x/common/include -I${ETHERCAT_ROOT}/include -I${FlashAPI_INCLUDE_ROOT} -v28 -ml -mt --cla_support=cla1 --float_support=fpu32  --define=_LAUNCHXL_F28P65X --define=ETHERCAT_STACK --define=_FLASH --define=CPU1 --diag_warning=225 --diag_suppress=10063 --diag_suppress=770 --display_error_number" linkerBuildOptions="-I${FlashAPI_LIB_ROOT} --define=_FLASH --entry_point code_start --stack_size=0x200 --heap_size=0x200 --rom_model" />
+
+    <pathVariable name="FlashAPI_INCLUDE_ROOT" path = "../../../../../../../libraries/flash_api/f28p65x/include/FlashAPI" scope="project" />
+    <pathVariable name="FlashAPI_LIB_ROOT" path = "../../../../../../../libraries/flash_api/f28p65x/lib" scope="project" />
+    <file action="copy" path = "../../../include/F28P65x_EEPROM.c"/>
+    <file action="copy" path = "../../../include/EEPROM_Config.h"/> 
+    <file action="copy" path = "../../../include/flash_programming_f28p65x.h" targetDirectory="" />
+    <file action="copy" path = "../../../include/28p65x_eeprom_lnk_CPU1_FLASH.cmd" targetDirectory="" applicableConfigurations="FLASH, LAUNCHXL_FLASH"/>
+    <file action="copy" path = "../../../include/28p65x_eeprom_lnk_CPU1_RAM.cmd" targetDirectory="" applicableConfigurations="RAM, LAUNCHXL_RAM"/>
+    <file action="copy" path = "../../../../../../../libraries/flash_api/f28p65x/lib/FAPI_F28P65x_EABI_v3.00.02.lib" targetDirectory="" />
+
+    <pathVariable name="C2000WARE_DEVICE_SUPPORT_ROOT" path="../../../../../../../device_support/" scope="project" />
+    <pathVariable name="C2000WARE_DLIB_ROOT" path="../../../../../../../driverlib/" scope="project" />
+    <pathVariable name="C2000WARE_ROOT" path="../../../../../../../" scope="project" />
+    <pathVariable name="CLB_SYSCFG_ROOT" path="../../../../../../../utilities/clb_tool/clb_syscfg/" scope="project" />
+    <pathVariable name="SYSTEMC_INSTALL" path="../../../../../../../utilities/clb_tool/clb_syscfg/systemc-2.3.3" scope="project" />
+    <pathVariable name="CLB_SIM_COMPILER" path="C:/TDM-GCC-64/bin" scope="project" />
+    <buildVariable name="CLB_DEBUG" value="0" scope="project" />
+    <buildVariable name="GENERATE_DIAGRAM" value="0" scope="project" />
+    <pathVariable name="ETHERCAT_ROOT" path="../../../" scope="project" />
+	  <pathVariable name="EXAMPLE_ROOT" path="../" scope="project" />
+
+    <file action="copy" path="EXAMPLE_ROOT" targetDirectory="" />
+    <file action="copy" path="ETHERCAT_ROOT/source/ethercat_dc_eepromemu_subdevice_cpu1_hal.c" targetDirectory="" />
+    <file action="copy" path="C2000WARE_DEVICE_SUPPORT_ROOT/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml" targetDirectory="" />
+    <file action="copy" path="C2000WARE_DEVICE_SUPPORT_ROOT/f28p65x/common/include/driverlib.h" targetDirectory="device"  />
+    <file action="copy" path="C2000WARE_DEVICE_SUPPORT_ROOT/f28p65x/common/include/device.h" targetDirectory="device" />
+    <file action="copy" path="C2000WARE_DEVICE_SUPPORT_ROOT/f28p65x/common/source/device.c" targetDirectory="device" />
+    <file action="copy" path="C2000WARE_DEVICE_SUPPORT_ROOT/f28p65x/common/source/f28p65x_codestartbranch.asm" targetDirectory="" />
+    <file action="link" path="C2000WARE_DLIB_ROOT/f28p65x/driverlib/ccs/Debug/driverlib.lib" targetDirectory="" />
+    <file action="copy" path="C2000WARE_DLIB_ROOT/f28p65x/driverlib/" targetDirectory="device" excludeFromBuild="True" />
+    <file action="copy" path="ETHERCAT_ROOT/source/ecat_dc_synchronization.syscfg" targetDirectory="" />
+
+  </project>
+</projectSpec>

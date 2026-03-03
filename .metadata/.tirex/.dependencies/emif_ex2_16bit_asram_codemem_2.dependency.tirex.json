@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f2837xs/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f2837xs/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f2837xs/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f2837xs/common/targetConfigs/TMS320F28377S.ccxml -> targetConfigs/TMS320F28377S.ccxml",
+            "+../2837xS_RAM_lnk_emif_cpu1.cmd -> 2837xS_RAM_lnk_emif_cpu1.cmd",
+            "+../2837xS_FLASH_lnk_emif_cpu1.cmd -> 2837xS_FLASH_lnk_emif_cpu1.cmd",
+            "+../../../../driverlib -> device/driverlib",
+            "+../../../../../../device_support/f2837xs/common/source/F2837xS_CodeStartBranch.asm -> device/F2837xS_CodeStartBranch.asm",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../emif_asram_pin_setup.c -> emif_asram_pin_setup.c",
+            "+../emif_ex2_16bit_asram_codemem.c -> emif_ex2_16bit_asram_codemem.c"
+        ]
+    }
+]

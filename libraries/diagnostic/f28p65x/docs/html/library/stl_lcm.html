@@ -1,0 +1,393 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>LCM API Functions &mdash; F28P65x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28P65x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Software Diagnostic Library" href="index.html"/>
+        <link rel="next" title="March13N Test API Functions" href="stl_march.html"/>
+        <link rel="prev" title="HWBIST API Functions" href="stl_hwbist.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28P65x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Software Diagnostic Library</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#overview-of-the-library">Overview of the Library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#using-the-library">Using the Library</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#library-modules">Library Modules</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="stl_can_ram.html">CAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_cpu_reg.html">CPU Registers Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_hwbist.html">HWBIST API Functions</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">LCM API Functions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#module-details">Module Details</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="stl_march.html">March13N Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_mcan_ram.html">MCAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_hr.html">Oscillator HRPWM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_pie_ram.html">PIE RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_util.html">Utilities API Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28P65x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Software Diagnostic Library</a> &raquo;</li>
+      <li>LCM API Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="lcm-api-functions">
+<span id="stl-lcm"></span><h1>LCM API Functions<a class="headerlink" href="#lcm-api-functions" title="Permalink to this headline">¶</a></h1>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">source/stl_lcm.c</span></code>, with
+<code class="docutils literal notranslate"><span class="pre">include/stl_lcm.h</span></code> containing the API declarations for use by applications.</p>
+<div class="section" id="module-details">
+<h2>Module Details<a class="headerlink" href="#module-details" title="Permalink to this headline">¶</a></h2>
+<dl class="group">
+<dt>
+<span class="target" id="group__stl__lcm"></span><em>group</em> <code class="sig-name descname">stl_lcm</code></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STL_LCM_PASS">
+<span class="target" id="group__stl__lcm_1gad369a0545a28c9a29599cc847acc1f31"></span><code class="sig-name descname">STL_LCM_PASS</code> 0U<a class="headerlink" href="#c.STL_LCM_PASS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_LCM_FAIL">
+<span class="target" id="group__stl__lcm_1gad0e2fe918aa71dcb35e68bb105faba2c"></span><code class="sig-name descname">STL_LCM_FAIL</code> 3U<a class="headerlink" href="#c.STL_LCM_FAIL" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_LCM_SELF_TEST_TIMEOUT">
+<span class="target" id="group__stl__lcm_1ga440a6d5d956729bffbf91d79c3fc6d64"></span><code class="sig-name descname">STL_LCM_SELF_TEST_TIMEOUT</code> 65U<a class="headerlink" href="#c.STL_LCM_SELF_TEST_TIMEOUT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_LCM_ERROR_FORCE_TIMEOUT">
+<span class="target" id="group__stl__lcm_1ga777061847ca76e311a54d5f5f040895d"></span><code class="sig-name descname">STL_LCM_ERROR_FORCE_TIMEOUT</code> 5U<a class="headerlink" href="#c.STL_LCM_ERROR_FORCE_TIMEOUT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_LCM_PARITY_TIMEOUT">
+<span class="target" id="group__stl__lcm_1ga2a3ab1fa1237df2e185209c7b5bd4b10"></span><code class="sig-name descname">STL_LCM_PARITY_TIMEOUT</code> 10U<a class="headerlink" href="#c.STL_LCM_PARITY_TIMEOUT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_LCM_PARITY_TEST_KEY">
+<span class="target" id="group__stl__lcm_1gad72bc570e336da21c9792dc8839545e1"></span><code class="sig-name descname">STL_LCM_PARITY_TEST_KEY</code> 0xAU<a class="headerlink" href="#c.STL_LCM_PARITY_TEST_KEY" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt id="_CPPv420STL_LCM_parityNMIISRv">
+<span id="_CPPv320STL_LCM_parityNMIISRv"></span><span id="_CPPv220STL_LCM_parityNMIISRv"></span><span id="STL_LCM_parityNMIISR__void"></span><span class="target" id="group__stl__lcm_1gadc9317caa29a9b10c3280e7f39b3046b"></span>void <code class="sig-name descname">STL_LCM_parityNMIISR</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv420STL_LCM_parityNMIISRv" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv426STL_LCM_compareErrorNMIISRv">
+<span id="_CPPv326STL_LCM_compareErrorNMIISRv"></span><span id="_CPPv226STL_LCM_compareErrorNMIISRv"></span><span id="STL_LCM_compareErrorNMIISR__void"></span><span class="target" id="group__stl__lcm_1ga788b8d835694b3999e987dbcab6e7c29"></span>void <code class="sig-name descname">STL_LCM_compareErrorNMIISR</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv426STL_LCM_compareErrorNMIISRv" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv427STL_LCM_checkRegisterParity8uint32_t">
+<span id="_CPPv327STL_LCM_checkRegisterParity8uint32_t"></span><span id="_CPPv227STL_LCM_checkRegisterParity8uint32_t"></span><span id="STL_LCM_checkRegisterParity__uint32_t"></span><span class="target" id="group__stl__lcm_1ga5c724c6cc882aad3d750a320380ae190"></span>uint16_t <code class="sig-name descname">STL_LCM_checkRegisterParity</code><span class="sig-paren">(</span>uint32_t <em>lcmBase</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv427STL_LCM_checkRegisterParity8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Checks the LCM register parity logic.</p>
+<p><p>This function performs a test of the MMR parity logic, using the parity error test functionality in LCM. An error is injected into a byte in each parity-protected LCM register and the function confirms that an NMI is generated and the applicable system error flags are set for each.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">lcmBase</span></code>: is the base address of the LCM module.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>This function temporarily plugs its own NMI handler to clear the NMI flags set by this test. The previous NMI handler is saved beforehand and restored afterward. You may wish to integrate this test NMI handling into your own NMI ISR routine if you’d prefer not to have this function change the vector table.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>If the test passes, it returns <strong>STL_LCM_PASS</strong>. If the test fails, then it returns <strong>STL_LCM_FAIL</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv419STL_LCM_runSelfTest8uint32_t">
+<span id="_CPPv319STL_LCM_runSelfTest8uint32_t"></span><span id="_CPPv219STL_LCM_runSelfTest8uint32_t"></span><span id="STL_LCM_runSelfTest__uint32_t"></span><span class="target" id="group__stl__lcm_1ga70d47638ee8c7b9a9ab41cc238306869"></span>uint16_t <code class="sig-name descname">STL_LCM_runSelfTest</code><span class="sig-paren">(</span>uint32_t <em>lcmBase</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv419STL_LCM_runSelfTest8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Runs the LCM self-test.</p>
+<p><p>This function performs a self-test of the LCM using the built-in self-test capability. The self-test is kicked off and the function waits for it to complete. If the self-test times out or the LCM_STATUS registers indicate that the self-test did not complete and pass, the test fails.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">lcmBase</span></code>: is the base address of the LCM module.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p>In the case of a failed self-test an NMI will be generated. Make sure you have an NMI handler configured before calling this test.</p>
+<p>This test can be run either before or after LCM_CONTROL.CMPEN is set.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>If the test passes, it returns <strong>STL_LCM_PASS</strong>. If the test fails, then it returns <strong>STL_LCM_FAIL</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv425STL_LCM_checkCompareError8uint32_t">
+<span id="_CPPv325STL_LCM_checkCompareError8uint32_t"></span><span id="_CPPv225STL_LCM_checkCompareError8uint32_t"></span><span id="STL_LCM_checkCompareError__uint32_t"></span><span class="target" id="group__stl__lcm_1ga1ac0652b2e643e382e57f1de97f25ce9"></span>uint16_t <code class="sig-name descname">STL_LCM_checkCompareError</code><span class="sig-paren">(</span>uint32_t <em>lcmBase</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv425STL_LCM_checkCompareError8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Checks LCM compare error force.</p>
+<p><p>This function performs a test of the error signaling path between the LCM and the error aggregation logic. For each of the LCM comparators (referred to as CMP1 and CMP2) an error is forced and the function confirms that an NMI is generated and the applicable system error flags are set for each.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">lcmBase</span></code>: is the base address of the LCM module.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p>If not already set by the software, this test sets LCM_CONTROL.CMPEN.</p>
+<p>For the CPU LCM, this test will <strong>not</strong> pass when the debugger is connected. To see it pass, you will need to run your application with the debugger disconnected (e.g. boot from Flash). See the “Debug Mode with LCM” section of the device Technical Reference Manual for more details</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>This function temporarily plugs its own NMI handler to clear the NMI flags set by this test. The previous NMI handler is saved beforehand and restored afterward. You may wish to integrate this test NMI handling into your own NMI ISR routine if you’d prefer not to have this function change the vector table.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>If the test passes, it returns <strong>STL_LCM_PASS</strong>. If the test fails, then it returns <strong>STL_LCM_FAIL</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="stl_hwbist.html" class="btn btn-neutral float-left" title="HWBIST API Functions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="stl_march.html" class="btn btn-neutral float-right" title="March13N Test API Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

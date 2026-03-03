@@ -1,0 +1,127 @@
+[
+	{
+		"categories": [ ["$(pmbus_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples"],
+		"name": "28p55x_pmbus_controller",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p55x_pmbus_controller",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples"],
+		"name": "28p55x_pmbus_over_i2c_controller",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p55x_pmbus_over_i2c_controller",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples"],
+		"name": "28p55x_pmbus_over_i2c_target",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p55x_pmbus_over_i2c_target",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples"],
+		"name": "28p55x_pmbus_target",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p55x_pmbus_target",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples_common)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","examples","common"],
+		"name": "f28p55x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/common/f28p55x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_lib)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","lib"],
+		"name": "F28P55x_PMBus_Communications_Stack.lib",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/lib/F28P55x_PMBus_Communications_Stack.lib",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_lib)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Explore Directory","lib"],
+		"name": "F28P55x_PMBus_Communications_Stack_Over_I2C.lib",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/lib/F28P55x_PMBus_Communications_Stack_Over_I2C.lib",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Examples"],
+		"name": "F28P55x PMBus Controller CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p55x_pmbus_controller/f28p55x_pmbus_controller_example.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Examples"],
+		"name": "F28P55x PMBus Target CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p55x_pmbus_target/f28p55x_pmbus_target_example.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Examples"],
+		"name": "F28P55x PMBus Over I2C Controller CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p55x_pmbus_over_i2c_controller/f28p55x_pmbus_over_i2c_controller_example.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","PMBus","Examples"],
+		"name": "F28P55x PMBus Over I2C Target CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p55x_pmbus_over_i2c_target/f28p55x_pmbus_over_i2c_target_example.projectspec",
+		"description": ""
+	}
+]

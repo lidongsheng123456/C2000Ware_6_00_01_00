@@ -1,0 +1,15 @@
+[
+    {
+        "files": [
+            "+../../../../../../../device_support/f2838x/common/include/driverlib.h -> driverlib.h",
+            "+../../../../../../../device_support/f2838x/common/include/device.h -> device.h",
+            "+../../../../../../../device_support/f2838x/common/source/device.c -> device.c",
+            "+../../../../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> f2838x_codestartbranch.asm",
+            "+../../../../../../../driverlib/f2838x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../Example_F28388D_PIDF64.c -> Example_F28388D_PIDF64.c",
+            "+../../../cmd/F28388D_stdmem_cpu1.cmd -> F28388D_stdmem_cpu1.cmd",
+            "+../../../cmd/F28388D_DCL.cmd -> F28388D_DCL.cmd",
+            "+../../../source/DCL_error.c -> DCL_error.c"
+        ]
+    }
+]

@@ -1,0 +1,374 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Introduction &mdash; F28004x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="genindex.html"/>
+        <link rel="search" title="Search" href="search.html"/>
+    <link rel="top" title="F28004x Software Diagnostic Library Guide" href="index.html"/>
+        <link rel="next" title="Software Diagnostic Library" href="library/index.html"/>
+        <link rel="prev" title="Texas Instruments F28004x Software Diagnostic Library" href="index.html"/> 
+
+  
+  <script src="_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="index.html" class="icon icon-home"> F28004x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Introduction</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#terms-and-abbreviations">Terms and Abbreviations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#references">References</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="library/index.html">Software Diagnostic Library</a></li>
+<li class="toctree-l1"><a class="reference internal" href="sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="index.html">F28004x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home"></a> &raquo;</li>
+      <li>Introduction</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="introduction">
+<span id="intro"></span><h1>Introduction<a class="headerlink" href="#introduction" title="Permalink to this headline">¶</a></h1>
+<p>This is a release of the C2000™ Software Diagnostic
+Library for F28004x devices. The Diagnostic Library is a collection of
+self-test libraries (STL) and examples. This document will provide an overview
+of the Software Diagnostic Library (SDL) and its functions.</p>
+<p>Manufacturers of end equipments must take steps to ensure safe and reliable
+operation of their products in order to meet specific industry safety standards.
+Specific safety measures and diagnostic tests are recommended or required in
+order to meet each particular safety standard. The SDL is designed to enable
+customers to more efficiently and effectively work to meet such safety standards
+by their systems.</p>
+<p><strong>Note that the SDL has not itself undergone any third-party
+assessment or certification to a particular standard.</strong> It is intended to provide
+reference implementations of diagnostics and usage examples of hardware
+diagnostic features. The system integrator should consider which safety
+mechanisms are required by the standard they are targeting and whether the SDL
+will aid in achieving those safety mechanisms.</p>
+<p>Considerations for integrating the SDL should include but are not limited to:</p>
+<ul class="simple">
+<li><p>the safety mechanism as such</p></li>
+<li><p>the targeted faults of the diagnostic test</p></li>
+<li><p>the API definitions (parameters, functionality, return values)</p></li>
+<li><p>the global error flags which could be set on a detected fault</p></li>
+<li><p>the error injection techniques available</p></li>
+<li><p>the memory requirements of the software components</p></li>
+<li><p>the time or cycle requirements for the diagnostic test</p></li>
+<li><p>the effect of the diagnostic test on the state of the peripheral and/or system</p></li>
+<li><p>the interrupt service routines used in the SDL</p></li>
+</ul>
+<p>The source code of the SDL is provided to enable the system integrator to modify
+and test the software components as desired. For instance, a subset of SDL
+components utilize their own interrupt service routines. It may be desirable
+to integrate the functionality of the SDL ISRs into the system ISRs. In this
+case, the same ISR could be used to serve the purpose of the system as well as
+the diagnostic test.</p>
+<div class="section" id="terms-and-abbreviations">
+<h2>Terms and Abbreviations<a class="headerlink" href="#terms-and-abbreviations" title="Permalink to this headline">¶</a></h2>
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 19%" />
+<col style="width: 81%" />
+</colgroup>
+<tbody>
+<tr class="row-odd"><td><p>API</p></td>
+<td><p>Application Programming Interface</p></td>
+</tr>
+<tr class="row-even"><td><p>C2000Ware</p></td>
+<td><p>A cohesive set of development software and documentation designed to
+minimize software development time. From device-specific drivers and
+libraries to device peripheral examples, C2000Ware provides a solid
+foundation to begin development and evaluation of your product.</p></td>
+</tr>
+<tr class="row-odd"><td><p>C28x Driverlib</p></td>
+<td><p>A set of header files describing the hardware and a set of drivers that
+use those header files to access the peripherals. The Driverlib and its
+examples are intended to be used with Code Composer Studio and TI’s
+C2000 C Compiler. They will be delivered within C2000Ware.</p></td>
+</tr>
+<tr class="row-even"><td><p>CCS</p></td>
+<td><p>Code Composer Studio</p></td>
+</tr>
+<tr class="row-odd"><td><p>PEST</p></td>
+<td><p>Periodic Self-Test</p></td>
+</tr>
+<tr class="row-even"><td><p>POST</p></td>
+<td><p>Power-On Self-Test</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDL</p></td>
+<td><p>Software Diagnostic Library</p></td>
+</tr>
+<tr class="row-even"><td><p>SFO</p></td>
+<td><p>Scale Factor Optimization</p></td>
+</tr>
+<tr class="row-odd"><td><p>SM</p></td>
+<td><p>Safety Mechanisms</p></td>
+</tr>
+<tr class="row-even"><td><p>STA</p></td>
+<td><p>Self-Test Application</p></td>
+</tr>
+<tr class="row-odd"><td><p>STL</p></td>
+<td><p>Self-Test Library</p></td>
+</tr>
+<tr class="row-even"><td><p>SW</p></td>
+<td><p>Software</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section" id="references">
+<h2>References<a class="headerlink" href="#references" title="Permalink to this headline">¶</a></h2>
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 49%" />
+<col style="width: 51%" />
+</colgroup>
+<tbody>
+<tr class="row-odd"><td><p><a class="reference external" href="https://www.ti.com/lit/sprs945">SPRS945</a></p></td>
+<td><p>TMS320F28004x Real-Time Microcontrollers datasheet</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference external" href="https://www.ti.com/lit/pdf/sprz439">SPRZ439</a></p></td>
+<td><p>TMS320F28004x MCUs silicon errata</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference external" href="https://www.ti.com/lit/pdf/sprui33">SPRUI33</a></p></td>
+<td><p>TMS320F28004x Microcontrollers Technical Reference Manual</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference external" href="https://www.ti.com/lit/pdf/spruid8">SPRUID8</a></p></td>
+<td><p>Safety Manual for TMS320F28004x</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference external" href="https://www.ti.com/tool/safeti_cqkit">SAFETI_CQKIT</a></p></td>
+<td><p>SafeTI™ Compiler Qualification Kit</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference external" href="https://www.ti.com/lit/pdf/swab013">SWAB013</a></p></td>
+<td><p>Industrial Functional Safety for C2000™ Real-Time
+Microcontrollers</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference external" href="https://www.ti.com/lit/pdf/swab014">SWAB014</a></p></td>
+<td><p>Automotive Functional Safety for C2000™ Real-Time
+Microcontrollers</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Texas Instruments F28004x Software Diagnostic Library" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="library/index.html" class="btn btn-neutral float-right" title="Software Diagnostic Library" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'./',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="_static/jquery.js"></script>
+      <script type="text/javascript" src="_static/underscore.js"></script>
+      <script type="text/javascript" src="_static/doctools.js"></script>
+      <script type="text/javascript" src="_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

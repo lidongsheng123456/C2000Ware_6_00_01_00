@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../spi_ex3_external_loopback.c -> spi_ex3_external_loopback.c",
+            "+../spi_ex3_external_loopback.syscfg -> spi_ex3_external_loopback.syscfg"
+        ]
+    }
+]

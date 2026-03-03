@@ -1,0 +1,79 @@
+[
+	{
+		"categories": [ ["$(calibration_category_hrpwm_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrpwm"],
+		"name": "f2802x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2802x"],
+		"location": "$(libraries_path)/calibration/hrpwm/f2802x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(calibration_category_hrpwm_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrpwm"],
+		"name": "f2803x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2803x"],
+		"location": "$(libraries_path)/calibration/hrpwm/f2803x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(calibration_category_hrpwm_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrpwm"],
+		"name": "f2806x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2806x"],
+		"location": "$(libraries_path)/calibration/hrpwm/f2806x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(calibration_category_hrpwm_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrpwm"],
+		"name": "f2823x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2823x"],
+		"location": "$(libraries_path)/calibration/hrpwm/f2823x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(calibration_category_hrpwm_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrpwm"],
+		"name": "f2833x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2833x"],
+		"location": "$(libraries_path)/calibration/hrpwm/f2833x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(calibration_category_hrcap_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrcap"],
+		"name": "f2803x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2803x"],
+		"location": "$(libraries_path)/calibration/hrcap/f2803x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(calibration_category_hrcap_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrcap"],
+		"name": "f2806x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2806x"],
+		"location": "$(libraries_path)/calibration/hrcap/f2806x",
+		"description": ""
+	}
+]

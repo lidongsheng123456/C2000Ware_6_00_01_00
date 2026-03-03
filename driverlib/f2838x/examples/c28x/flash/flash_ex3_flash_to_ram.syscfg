@@ -1,0 +1,42 @@
+
+/**
+ * Import the modules used in this configuration.
+ */
+const cputimer  = scripting.addModule("/driverlib/cputimer.js", {}, false);
+const cputimer1 = cputimer.addInstance();
+const memcfg    = scripting.addModule("/driverlib/memcfg.js");
+const CMD       = scripting.addModule("/utilities/cmd_tool/cmd_syscfg/source/CMD");
+const CMD1      = CMD.addInstance();
+
+/**
+ * Write custom configuration values to the imported modules.
+ */
+cputimer1.$name       = "myCPUTIMER0";
+cputimer1.timerPeriod = 4294967295;
+
+memcfg.init_MEMCFG_SECT_GS1 = true;
+scripting.suppress("Error checking and code generation are limited for single core SysConfig on a multicore device\\. Add memcfg module on CPU2 for full functionality\\.", memcfg, "init_MEMCFG_SECT_M0");
+
+CMD.activateCMD = true;
+
+CMD1.$name                               = "CMD0";
+CMD1.sectionMemory_text                  = ["FLASH1","FLASH2","FLASH3","FLASH4"];
+CMD1.sectionAlignEnable_text             = true;
+CMD1.sectionMemory_cinit                 = ["FLASH1"];
+CMD1.sectionMemory_switch                = ["FLASH1"];
+CMD1.sectionAlignEnable_bss              = true;
+CMD1.sectionMemory_bss                   = ["RAMLS5"];
+CMD1.sectionAlignEnable_const            = true;
+CMD1.sectionMemory_const                 = ["FLASH5","FLASH6","FLASH7"];
+CMD1.sectionMemory_sysmem                = ["RAMLS5"];
+CMD1.sectionMemory_binit                 = ["FLASH3"];
+CMD1.sectionMemory_ramfunc               = ["FLASH3"];
+CMD1.sectionMemory_stack                 = ["RAMM1"];
+CMD1.sectionMemory_data                  = ["RAMLS5"];
+CMD1.sectionAlignEnable_cinit            = true;
+CMD1.sectionAlignEnable_binit            = true;
+CMD1.sectionAlignEnable_ramfunc          = true;
+CMD1.sectionAlignEnable_switch           = true;
+CMD1.sectionMemory_init_array            = ["RAMGS1"];
+CMD1.sectionRunFromDifferentAddr_ramfunc = true;
+CMD1.sectionRun_ramfunc                  = ["RAMLS0","RAMLS1"];

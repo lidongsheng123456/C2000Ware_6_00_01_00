@@ -1,0 +1,20 @@
+[
+    {
+        "files": [
+            "+../../../../../../../device_support/f28p55x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../../device_support/f28p55x/common/include/device.h -> device/device.h",
+            "+../../../../../../../device_support/f28p55x/common/source/device.c -> device/device.c",
+            "+../../../../../../../device_support/f28p55x/common/source/f28p55x_codestartbranch.asm -> device/f28p55x_codestartbranch.asm",
+            "+../../../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../../../../../driverlib/f28p55x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../Example_DF22.c -> Example_DF22.c",
+            "+../../../source/DCL_error.c -> DCL_error.c",
+            "+../../../source/DCL_clamp_C1.asm -> DCL_clamp_C1.asm",
+            "+../../../source/DCL_DF22_C1.asm -> DCL_DF22_C1.asm",
+            "+../../../source/DCL_DF22_C2C3.asm -> DCL_DF22_C2C3.asm",
+            "+../DF22_edata.dat -> DF22_edata.dat",
+            "+../../../../../../../device_support/f28p55x/common/cmd/28p55x_generic_ram_lnk.cmd -> 28p55x_generic_ram_lnk.cmd",
+            "+../../../cmd/F28P55x_DCL.cmd -> F28P55x_DCL.cmd"
+        ]
+    }
+]

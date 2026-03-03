@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(fixedpoint_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","FixedPoint","Explore Directory","examples"],
+		"name": "28E12x_FixedPoint_FIR16",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/dsp/FixedPoint/c28/examples/28E12x_FixedPoint_FIR16",
+		"description": ""
+	}
+]

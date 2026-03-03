@@ -1,0 +1,25 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/flash_api/f280015x/lib/FAPI_F280015x_EABI_v2.00.10.lib -> FAPI_F280015x_EABI_v2.00.10.lib",
+            "+../../../../../device_support/f280015x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f280015x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f280015x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f280015x/common/targetConfigs/TMS320F2800157.ccxml -> targetConfigs/TMS320F2800157.ccxml",
+            "+../../../../../device_support/f280015x/common/cmd/280015x_generic_ram_lnk.cmd -> 280015x_generic_ram_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../ex_5_cpu1bootrom.h -> ex_5_cpu1bootrom.h",
+            "+../cpu1brom_utils.h -> cpu1brom_utils.h",
+            "+../cpu1brom_boot_modes.h -> cpu1brom_boot_modes.h",
+            "+../bootloader_can_timing.h -> bootloader_can_timing.h",
+            "+../bootloader_can.h -> bootloader_can.h",
+            "+../flash_programming_f280015x.h -> flash_programming_f280015x.h",
+            "+../flash_kernel_ex5_codestartbranch.asm -> flash_kernel_ex5_codestartbranch.asm",
+            "+../flash_kernel_ex5_dcan_flash_kernel.c -> flash_kernel_ex5_dcan_flash_kernel.c",
+            "+../flash_kernel_ex5_boot.c -> flash_kernel_ex5_boot.c",
+            "+../DCAN_Boot.c -> DCAN_Boot.c",
+            "+../flash_kernel_ex3_commands.h -> flash_kernel_ex3_commands.h"
+        ]
+    }
+]

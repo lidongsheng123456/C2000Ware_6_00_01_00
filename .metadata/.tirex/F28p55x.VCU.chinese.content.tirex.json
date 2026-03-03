@@ -1,0 +1,172 @@
+[
+	{
+		"categories": [ ["$(vcu_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","examples","crc"],
+		"name": "28p55x_vcrc_config_poly",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_config_poly",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","examples","crc"],
+		"name": "28p55x_vcrc_crc_16",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_crc_16",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","examples","crc"],
+		"name": "28p55x_vcrc_crc_24",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_crc_24",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","examples","crc"],
+		"name": "28p55x_vcrc_crc_32",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_crc_32",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","examples","crc"],
+		"name": "28p55x_vcrc_crc_8",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_crc_8",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","cmd"],
+		"name": "28p55x_RAM_lnk_cpu1_configpoly.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28p55x_RAM_lnk_cpu1_configpoly.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","cmd"],
+		"name": "28p55x_RAM_lnk_cpu1_crc16.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28p55x_RAM_lnk_cpu1_crc16.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","cmd"],
+		"name": "28p55x_RAM_lnk_cpu1_crc24.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28p55x_RAM_lnk_cpu1_crc24.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","cmd"],
+		"name": "28p55x_RAM_lnk_cpu1_crc32.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28p55x_RAM_lnk_cpu1_crc32.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","浏览目录","cmd"],
+		"name": "28p55x_RAM_lnk_cpu1_crc8.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/cmd/28p55x_RAM_lnk_cpu1_crc8.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","示例"],
+		"name": "28p55x_vcrc_config_poly",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_config_poly",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","示例"],
+		"name": "28p55x_vcrc_crc_16",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_crc_16",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","示例"],
+		"name": "28p55x_vcrc_crc_24",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_crc_24",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","示例"],
+		"name": "28p55x_vcrc_crc_32",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_crc_32",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(vcu_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","VCU","示例"],
+		"name": "28p55x_vcrc_crc_8",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/dsp/VCU/c28/examples/crc/28p55x_vcrc_crc_8",
+		"description": ""
+	}
+]

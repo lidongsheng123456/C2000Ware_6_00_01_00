@@ -1,0 +1,15 @@
+DCSM Tool Release Notes 2/28/2024
+===================================================
+
+
+1. Differences w.r.t. previous version
+----------------------------
+
+a. Added support for F28P55x
+
+
+
+2. Limitations of this Release
+------------------------------------
+
+This release requires CCS12.7 for F28P55x support

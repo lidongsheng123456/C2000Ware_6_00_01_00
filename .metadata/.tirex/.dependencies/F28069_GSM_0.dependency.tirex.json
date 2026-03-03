@@ -1,0 +1,14 @@
+[
+    {
+        "files": [
+            "+../../../../../../../device_support/f2806x/common/source/F2806x_DefaultIsr.c -> F2806x_DefaultIsr.c",
+            "+../../../../../../../device_support/f2806x/headers/source/F2806x_GlobalVariableDefs.c -> F2806x_GlobalVariableDefs.c",
+            "+../../../../../../../device_support/f2806x/common/source/F2806x_SysCtrl.c -> F2806x_SysCtrl.c",
+            "+../../../../../../../device_support/f2806x/common/source/F2806x_usDelay.asm -> F2806x_usDelay.asm",
+            "+../../../../../../../device_support/f2806x/headers/cmd/F2806x_Headers_nonBIOS.cmd -> F2806x_Headers_nonBIOS.cmd",
+            "+../../../cmd/F28069_stdmem.cmd -> F28069_stdmem.cmd",
+            "+../../../cmd/F28069_DCL.cmd -> F28069_DCL.cmd",
+            "+../Example_F28069_GSM.c -> Example_F28069_GSM.c"
+        ]
+    }
+]

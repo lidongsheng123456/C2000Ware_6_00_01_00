@@ -1,0 +1,24 @@
+[
+    {
+        "files": [
+            "+../../../../../../libraries/communications/usb/f28p65x/lib/usblib.lib -> usblib.lib",
+            "+../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../../../../../../device_support/f28p65x/common/cmd/28p65x_RAM_combined_lnk_cpu1.cmd -> 28p65x_RAM_combined_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f28p65x/common/cmd/28p65x_FLASH_combined_lnk_cpu1.cmd -> 28p65x_FLASH_combined_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> device/f28p65x_codestartbranch.asm",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../driverlib -> device/driverlib",
+            "+../usb_ex4_dev_bulk.c -> usb_ex4_dev_bulk.c",
+            "+../usb_hal.c -> usb_hal.c",
+            "+../usb_hal.h -> usb_hal.h",
+            "+../../../../../../utilities/tools/usb/utils/ustdlib.c -> ustdlib.c",
+            "+../../../../../../utilities/tools/usb/utils/ustdlib.h -> ustdlib.h",
+            "+../../../../../../utilities/tools/usb/utils/scistdio.c -> scistdio.c",
+            "+../../../../../../utilities/tools/usb/utils/scistdio.h -> scistdio.h",
+            "+../usb_ex4_dev_bulk.syscfg -> usb_ex4_dev_bulk.syscfg"
+        ]
+    }
+]

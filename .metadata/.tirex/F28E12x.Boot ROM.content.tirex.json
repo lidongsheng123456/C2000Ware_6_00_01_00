@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(bootrom_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Boot ROM","Explore Directory"],
+		"name": "f28e12x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/boot_rom/f28e12x",
+		"description": ""
+	}
+]

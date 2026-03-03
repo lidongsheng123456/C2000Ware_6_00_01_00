@@ -1,0 +1,22 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f2837xd/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f2837xd/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f2837xd/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f2837xd/common/targetConfigs/TMS320F28377D.ccxml -> targetConfigs/TMS320F28377D.ccxml",
+            "+../../../../../../device_support/f2837xd/common/source/F2837xD_Gpio.c -> F2837xD_Gpio.c",
+            "+../../../../../../device_support/f2837xd/common/source/F2837xD_Ipc.c -> F2837xD_Ipc.c",
+            "+../../../../../../device_support/f2837xd/common/source/F2837xD_Ipc_Driver_Util.c -> F2837xD_Ipc_Driver_Util.c",
+            "+../../../../../../device_support/f2837xd/common/source/F2837xD_SysCtrl.c -> F2837xD_SysCtrl.c",
+            "+../../../../../../device_support/f2837xd/common/cmd/2837xD_RAM_lnk_shared_cpu1.cmd -> 2837xD_RAM_lnk_shared_cpu1.cmd",
+            "+../../../../../../device_support/f2837xd/headers/cmd/F2837xD_Headers_nonBIOS_cpu1.cmd -> F2837xD_Headers_nonBIOS_cpu1.cmd",
+            "+../../../../../../device_support/f2837xd/headers/source/F2837xD_GlobalVariableDefs.c -> F2837xD_GlobalVariableDefs.c",
+            "+../../../../driverlib -> device/driverlib",
+            "+../../../../../../device_support/f2837xd/common/source/F2837xD_CodeStartBranch.asm -> device/F2837xD_CodeStartBranch.asm",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../ram_ex1_management_cpu1.c -> ram_ex1_management_cpu1.c",
+            "+../ram_ex1_isr_cpu1.cmd -> ram_ex1_isr_cpu1.cmd"
+        ]
+    }
+]

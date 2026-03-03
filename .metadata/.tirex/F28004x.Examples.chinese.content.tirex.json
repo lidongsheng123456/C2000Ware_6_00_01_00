@@ -1,0 +1,74 @@
+[
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "aci_motor_benchmark",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/benchmark/aci_motor_benchmark/f28004x/ccs/aci_motor_benchmark.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "clb_amc_failsafe_monitor",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/clb_amc_failsafe_monitor/f28004x/ccs/clb_amc_failsafe_monitor.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "fsi_daisy_epwmsync_lead",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/f28004x_fsi_daisychain_epwmsync/fsi_daisy_epwmsync_lead/fsi_daisy_epwmsync_lead.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "fsi_daisy_epwmsync_node",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/f28004x_fsi_daisychain_epwmsync/fsi_daisy_epwmsync_node/fsi_daisy_epwmsync_node.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "receiver",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/hrcap_hrpwm_data_transfer/cross_device_data_transfer/Receiver/receiver.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "device_loopback_example",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/hrcap_hrpwm_data_transfer/device_loopback/device_loopback_example.projectspec",
+		"description": ""
+	}
+]

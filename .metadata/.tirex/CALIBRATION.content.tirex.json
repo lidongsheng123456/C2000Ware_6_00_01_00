@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(calibration_category_hrcap)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Calibration","Explore Directory","hrcap"],
+		"name": "common",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/calibration/hrcap/common",
+		"description": ""
+	}
+]

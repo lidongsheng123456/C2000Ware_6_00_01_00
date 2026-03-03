@@ -1,0 +1,615 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>STA_User Functions &mdash; F28003x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28003x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Self-Test Application" href="index.html"/>
+        <link rel="next" title="Safety Feature and Diagnostic Examples" href="../examples/index.html"/>
+        <link rel="prev" title="STA_Util Functions" href="sta_util.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28003x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../library/index.html">Software Diagnostic Library</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Self-Test Application</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#getting-started">Getting Started</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#example-behavior">Example Behavior</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#sta-utility-functions">STA Utility Functions</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="sta_tests.html">STA_Tests Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_timer.html">STA_Timer Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_comm.html">STA_Comm Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_util.html">STA_Util Functions</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">STA_User Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28003x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Self-Test Application</a> &raquo;</li>
+      <li>STA_User Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="sta-user-functions">
+<span id="sta-user"></span><h1>STA_User Functions<a class="headerlink" href="#sta-user-functions" title="Permalink to this headline">¶</a></h1>
+<dl class="group">
+<dt>
+<span class="target" id="group__sta__user"></span><em>group</em> <code class="sig-name descname">sta_user</code></dt>
+<dd><p>This module contains the declaration and initialization of the various objects and handles required by SDL modules tested in this application.</p>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">sta_user.c</span></code>, with <code class="docutils literal notranslate"><span class="pre">sta_user.h</span></code> containing the API declarations. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STA_USER_MARCH_DATA_SIZE">
+<span class="target" id="group__sta__user_1ga32318cc1aeddcf5ebe69de8ea7dd8f2d"></span><code class="sig-name descname">STA_USER_MARCH_DATA_SIZE</code> 16U<a class="headerlink" href="#c.STA_USER_MARCH_DATA_SIZE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MARCH_COPY_SIZE">
+<span class="target" id="group__sta__user_1gae70ac732e74ec4048ecebbc6878d4838"></span><code class="sig-name descname">STA_USER_MARCH_COPY_SIZE</code> 320U<a class="headerlink" href="#c.STA_USER_MARCH_COPY_SIZE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MARCH_CAN_SIZE">
+<span class="target" id="group__sta__user_1ga6e7da9115bb5c29d41ce8a6f8377cf58"></span><code class="sig-name descname">STA_USER_MARCH_CAN_SIZE</code> 320U<a class="headerlink" href="#c.STA_USER_MARCH_CAN_SIZE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MARCH_CANA_OBJ32_START_ADDR">
+<span class="target" id="group__sta__user_1ga6a085e6875ce9bca51a1fad35a9b27f9"></span><code class="sig-name descname">STA_USER_MARCH_CANA_OBJ32_START_ADDR</code> (CANA_BASE + <a class="reference internal" href="../library/stl_can_ram.html#group__stl__can__ram_1ga1231e3a3b1f9d0cb358581180342faf2"><span class="std std-ref">STL_CAN_RAM_ADDR_OFFSET</span></a>)<a class="headerlink" href="#c.STA_USER_MARCH_CANA_OBJ32_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MARCH_CANA_OBJ4_END_ADDR">
+<span class="target" id="group__sta__user_1gaabe98ca423be40cdd296842be14d6534"></span><code class="sig-name descname">STA_USER_MARCH_CANA_OBJ4_END_ADDR</code> (CANA_BASE + <a class="reference internal" href="../library/stl_can_ram.html#group__stl__can__ram_1ga1231e3a3b1f9d0cb358581180342faf2"><span class="std std-ref">STL_CAN_RAM_ADDR_OFFSET</span></a> + (0x20U * 4U) + 0x10U)<a class="headerlink" href="#c.STA_USER_MARCH_CANA_OBJ4_END_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MARCH_CANA_OBJ6_START_ADDR">
+<span class="target" id="group__sta__user_1ga550fa800a34bc1145461fcc62f42be47"></span><code class="sig-name descname">STA_USER_MARCH_CANA_OBJ6_START_ADDR</code> (CANA_BASE + <a class="reference internal" href="../library/stl_can_ram.html#group__stl__can__ram_1ga1231e3a3b1f9d0cb358581180342faf2"><span class="std std-ref">STL_CAN_RAM_ADDR_OFFSET</span></a> + (0x20U * 6U))<a class="headerlink" href="#c.STA_USER_MARCH_CANA_OBJ6_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MARCH_CANA_OBJ15_END_ADDR">
+<span class="target" id="group__sta__user_1ga2d10978af8d0d2cda0cd59741d46b2ed"></span><code class="sig-name descname">STA_USER_MARCH_CANA_OBJ15_END_ADDR</code> (CANA_BASE + <a class="reference internal" href="../library/stl_can_ram.html#group__stl__can__ram_1ga1231e3a3b1f9d0cb358581180342faf2"><span class="std std-ref">STL_CAN_RAM_ADDR_OFFSET</span></a> + (0x20U * 15U) + 0x10U)<a class="headerlink" href="#c.STA_USER_MARCH_CANA_OBJ15_END_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_STD_ID_FILT_START_ADDR">
+<span class="target" id="group__sta__user_1ga453ab62ad45f87f08a4149265269e844"></span><code class="sig-name descname">STA_USER_MCAN_STD_ID_FILT_START_ADDR</code> 0x0U<a class="headerlink" href="#c.STA_USER_MCAN_STD_ID_FILT_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_STD_ID_FILTER_NUM">
+<span class="target" id="group__sta__user_1ga8172cb896b10c9a5918a0674162adcc3"></span><code class="sig-name descname">STA_USER_MCAN_STD_ID_FILTER_NUM</code> 1U<a class="headerlink" href="#c.STA_USER_MCAN_STD_ID_FILTER_NUM" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_EXT_ID_FILT_START_ADDR">
+<span class="target" id="group__sta__user_1gac67d47871db4c93ace052c5e5bbd461c"></span><code class="sig-name descname">STA_USER_MCAN_EXT_ID_FILT_START_ADDR</code> 0x14U<a class="headerlink" href="#c.STA_USER_MCAN_EXT_ID_FILT_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_EXT_ID_FILTER_NUM">
+<span class="target" id="group__sta__user_1gae25577e3e31bc7abbe8ebd616cbc084e"></span><code class="sig-name descname">STA_USER_MCAN_EXT_ID_FILTER_NUM</code> 1U<a class="headerlink" href="#c.STA_USER_MCAN_EXT_ID_FILTER_NUM" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_TX_BUFF_START_ADDR">
+<span class="target" id="group__sta__user_1ga0f0d3283cac25434b07cd131d2add756"></span><code class="sig-name descname">STA_USER_MCAN_TX_BUFF_START_ADDR</code> 0x80U<a class="headerlink" href="#c.STA_USER_MCAN_TX_BUFF_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_TX_BUFF_SIZE">
+<span class="target" id="group__sta__user_1ga6bb076b4ef95a1e02f0bf2457f219c79"></span><code class="sig-name descname">STA_USER_MCAN_TX_BUFF_SIZE</code> 10U<a class="headerlink" href="#c.STA_USER_MCAN_TX_BUFF_SIZE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_FIFO_1_START_ADDR">
+<span class="target" id="group__sta__user_1gae6f8248870ad6076028876ef04874676"></span><code class="sig-name descname">STA_USER_MCAN_FIFO_1_START_ADDR</code> 0xc0U<a class="headerlink" href="#c.STA_USER_MCAN_FIFO_1_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_FIFO_1_NUM">
+<span class="target" id="group__sta__user_1ga22ff6d04e8156a36ce4f253bb083397b"></span><code class="sig-name descname">STA_USER_MCAN_FIFO_1_NUM</code> 10U<a class="headerlink" href="#c.STA_USER_MCAN_FIFO_1_NUM" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_TX_EVENT_START_ADDR">
+<span class="target" id="group__sta__user_1ga1fe5203f26e33af81dd0610979dcbd99"></span><code class="sig-name descname">STA_USER_MCAN_TX_EVENT_START_ADDR</code> 0x100U<a class="headerlink" href="#c.STA_USER_MCAN_TX_EVENT_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_TX_EVENT_SIZE">
+<span class="target" id="group__sta__user_1gaa12dc5d1ee7eb10a512709624fed054a"></span><code class="sig-name descname">STA_USER_MCAN_TX_EVENT_SIZE</code> 10U<a class="headerlink" href="#c.STA_USER_MCAN_TX_EVENT_SIZE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_EXT_ID_AND_MASK">
+<span class="target" id="group__sta__user_1gac183f2fddb6b88bdb754fba278c1c417"></span><code class="sig-name descname">STA_USER_MCAN_EXT_ID_AND_MASK</code> 0x1FFFFFFFUL<a class="headerlink" href="#c.STA_USER_MCAN_EXT_ID_AND_MASK" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_RX_BUFF_START_ADDR">
+<span class="target" id="group__sta__user_1gae6d35517489b4e4a5d43d5548a68dcc4"></span><code class="sig-name descname">STA_USER_MCAN_RX_BUFF_START_ADDR</code> 948U<a class="headerlink" href="#c.STA_USER_MCAN_RX_BUFF_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_FIFO_0_START_ADDR">
+<span class="target" id="group__sta__user_1ga8d5c7507c708bc1cbb228ee61d9dadbd"></span><code class="sig-name descname">STA_USER_MCAN_FIFO_0_START_ADDR</code> 548U<a class="headerlink" href="#c.STA_USER_MCAN_FIFO_0_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_FIFO_0_NUM">
+<span class="target" id="group__sta__user_1ga67ada6b73eb7ca2c8901ffeffad31e16"></span><code class="sig-name descname">STA_USER_MCAN_FIFO_0_NUM</code> 5U<a class="headerlink" href="#c.STA_USER_MCAN_FIFO_0_NUM" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MCAN_MSG_INT">
+<span class="target" id="group__sta__user_1gac5b09332851d95ee25584d5b2388033a"></span><code class="sig-name descname">STA_USER_MCAN_MSG_INT</code> 0x81200UL<a class="headerlink" href="#c.STA_USER_MCAN_MSG_INT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MARCH_MCAN_START_ADDR">
+<span class="target" id="group__sta__user_1ga080c433257c6c868242678c436200871"></span><code class="sig-name descname">STA_USER_MARCH_MCAN_START_ADDR</code> MCANA_DRIVER_BASE<a class="headerlink" href="#c.STA_USER_MARCH_MCAN_START_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_MARCH_MCAN_END_ADDR">
+<span class="target" id="group__sta__user_1ga8b1a2775e3c570cb33087b0169e12f7d"></span><code class="sig-name descname">STA_USER_MARCH_MCAN_END_ADDR</code> <p>(MCANA_DRIVER_BASE +                  \</p>
+<a class="reference internal" href="../library/stl_mcan_ram.html#group__stl__mcan__ram_1ga460c7db5a864665f5b3456e4d29df260"><span class="std std-ref">STL_MCAN_RAM_MAX_ADDR_OFFSET</span></a>)<a class="headerlink" href="#c.STA_USER_MARCH_MCAN_END_ADDR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_PIE_RAM_ENTRY">
+<span class="target" id="group__sta__user_1ga3f3844a73baed460cad022604ab5c139"></span><code class="sig-name descname">STA_USER_PIE_RAM_ENTRY</code> ((INT_FLASH_CORR_ERR &gt;&gt; <a class="reference internal" href="../library/stl_pie_ram.html#group__stl__pie__ram_1gae9d84383cf2ee1b6ee268c0dac5d2c5f"><span class="std std-ref">STL_PIE_RAM_VECT_ID_S</span></a>)*2)<a class="headerlink" href="#c.STA_USER_PIE_RAM_ENTRY" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_PIE_TEST_INT">
+<span class="target" id="group__sta__user_1ga421167249037476ff456f1199f3efa1d"></span><code class="sig-name descname">STA_USER_PIE_TEST_INT</code> INT_EPWM7<a class="headerlink" href="#c.STA_USER_PIE_TEST_INT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_PIE_TEST_INT_GROUP_M">
+<span class="target" id="group__sta__user_1ga6c78dfc3032f20d4b1f8e01f19aea618"></span><code class="sig-name descname">STA_USER_PIE_TEST_INT_GROUP_M</code> <p>(1U &lt;&lt; (((uint16_t)(STA_USER_PIE_TEST_INT &amp; STL_PIE_RAM_TABLE_COL_M) &gt;&gt;    \</p>
+<p>             STL_PIE_RAM_TABLE_COL_S) - 1U))</p>
+<a class="headerlink" href="#c.STA_USER_PIE_TEST_INT_GROUP_M" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_GOLDEN_CRC">
+<span class="target" id="group__sta__user_1ga9f1d94d7411fb1aa1cdc4a8e827cec4b"></span><code class="sig-name descname">STA_USER_GOLDEN_CRC</code> 0xE4990204UL<a class="headerlink" href="#c.STA_USER_GOLDEN_CRC" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_CRC_DATA_SIZE">
+<span class="target" id="group__sta__user_1ga1db76006b4a9bdd4c38bc12b90ec117e"></span><code class="sig-name descname">STA_USER_CRC_DATA_SIZE</code> 16U<a class="headerlink" href="#c.STA_USER_CRC_DATA_SIZE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_OSC_DELAY_US">
+<span class="target" id="group__sta__user_1ga250a88ce04c0408459ec513864d33d50"></span><code class="sig-name descname">STA_USER_OSC_DELAY_US</code> (13107000UL / (DEVICE_SYSCLK_FREQ / 1000000UL))<a class="headerlink" href="#c.STA_USER_OSC_DELAY_US" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_OSC_MIN_COUNT">
+<span class="target" id="group__sta__user_1ga871b355344bce0dd59309bbea08bee1b"></span><code class="sig-name descname">STA_USER_OSC_MIN_COUNT</code> 13100000UL<a class="headerlink" href="#c.STA_USER_OSC_MIN_COUNT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_OSC_MAX_COUNT">
+<span class="target" id="group__sta__user_1ga4432c5250608cf571ef8ad562138690b"></span><code class="sig-name descname">STA_USER_OSC_MAX_COUNT</code> 13115000UL<a class="headerlink" href="#c.STA_USER_OSC_MAX_COUNT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_OSC_HR_MEP">
+<span class="target" id="group__sta__user_1ga9c01a9bfdad21e940de6939cc238c2e5"></span><code class="sig-name descname">STA_USER_OSC_HR_MEP</code> (6666666666L / (DEVICE_SYSCLK_FREQ))<a class="headerlink" href="#c.STA_USER_OSC_HR_MEP" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_OSC_HR_MEP_MIN">
+<span class="target" id="group__sta__user_1gaf72acd2a331276e3b507ab4355f361d2"></span><code class="sig-name descname">STA_USER_OSC_HR_MEP_MIN</code> (<a class="reference internal" href="#group__sta__user_1ga9c01a9bfdad21e940de6939cc238c2e5"><span class="std std-ref">STA_USER_OSC_HR_MEP</span></a> - 10U)<a class="headerlink" href="#c.STA_USER_OSC_HR_MEP_MIN" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_USER_OSC_HR_MEP_MAX">
+<span class="target" id="group__sta__user_1ga2591d4fd9806625bece9261b757f53ce"></span><code class="sig-name descname">STA_USER_OSC_HR_MEP_MAX</code> (<a class="reference internal" href="#group__sta__user_1ga9c01a9bfdad21e940de6939cc238c2e5"><span class="std std-ref">STA_USER_OSC_HR_MEP</span></a> + 10U)<a class="headerlink" href="#c.STA_USER_OSC_HR_MEP_MAX" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt id="_CPPv418STA_User_initMarchv">
+<span id="_CPPv318STA_User_initMarchv"></span><span id="_CPPv218STA_User_initMarchv"></span><span id="STA_User_initMarch__void"></span><span class="target" id="group__sta__user_1gab8f83e55214fc8a5c6ad8542588c4d3e"></span>void <code class="sig-name descname">STA_User_initMarch</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv418STA_User_initMarchv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>This function initializes the inject error object for March13N test.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv426STA_User_initOSCTimer2Testv">
+<span id="_CPPv326STA_User_initOSCTimer2Testv"></span><span id="_CPPv226STA_User_initOSCTimer2Testv"></span><span id="STA_User_initOSCTimer2Test__void"></span><span class="target" id="group__sta__user_1ga0ed7703f95add6d91db5ac7bb4401b1d"></span>void <code class="sig-name descname">STA_User_initOSCTimer2Test</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv426STA_User_initOSCTimer2Testv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>This function initializes the Oscillator Timer2 test objects.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv422STA_User_initOSCHRTestv">
+<span id="_CPPv322STA_User_initOSCHRTestv"></span><span id="_CPPv222STA_User_initOSCHRTestv"></span><span id="STA_User_initOSCHRTest__void"></span><span class="target" id="group__sta__user_1gadf5fe52ac385f340118b3323de5f3214"></span>void <code class="sig-name descname">STA_User_initOSCHRTest</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv422STA_User_initOSCHRTestv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>This function initializes the object for the Oscillator HRPWM test.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv424STA_User_initMCANRAMTestv">
+<span id="_CPPv324STA_User_initMCANRAMTestv"></span><span id="_CPPv224STA_User_initMCANRAMTestv"></span><span id="STA_User_initMCANRAMTest__void"></span><span class="target" id="group__sta__user_1gaecb1a63998a5e6c29e7f32e7ae81838c"></span>void <code class="sig-name descname">STA_User_initMCANRAMTest</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv424STA_User_initMCANRAMTestv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>This function initializes the object for the MCAN RAM March test.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv421STA_User_pieVectErrorv">
+<span id="_CPPv321STA_User_pieVectErrorv"></span><span id="_CPPv221STA_User_pieVectErrorv"></span><span id="STA_User_pieVectError__void"></span><span class="target" id="group__sta__user_1gaadc3d17fa73feda1c472af712d828867"></span>void <code class="sig-name descname">STA_User_pieVectError</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv421STA_User_pieVectErrorv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Default handler for PIE Vector Table errors like a parity error or double RAM mismatch depending on your device’s features.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt>
+<span class="target" id="group__sta__user_1ga6a140ec9d96f5254b3b543c86cff6ca2"></span><code class="sig-name descname">__interrupt void STA_User_canParityErrorISR(void)</code></dt>
+<dd><p>CAN ISR to execute upon parity error detection in CAN message RAM.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt>
+<span class="target" id="group__sta__user_1ga2822520bbf54af040cb1b1be91e09007"></span><code class="sig-name descname">__interrupt void STA_User_mcanECCErrorISR(void)</code></dt>
+<dd><p>MMCAN ISR to execute upon ECC error correction in MCAN message RAM.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt>
+<span class="target" id="group__sta__user_1gaf19de3639fa3429440d6ff8a4f917bac"></span><code class="sig-name descname">__interrupt void STA_User_nmiISR(void)</code></dt>
+<dd><p>NMI ISR for the CAN ECC logic test for uncorrectable errors.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Variables</p>
+<dl class="cpp member">
+<dt id="_CPPv422STA_User_marchErrorObj">
+<span id="_CPPv322STA_User_marchErrorObj"></span><span id="_CPPv222STA_User_marchErrorObj"></span><span id="STA_User_marchErrorObj__STL_March_InjectErrorObj"></span><span class="target" id="group__sta__user_1gabdafc805b6c88d53e99f892e029805f8"></span><a class="reference internal" href="../library/stl_march.html#_CPPv424STL_March_InjectErrorObj" title="STL_March_InjectErrorObj">STL_March_InjectErrorObj</a> <code class="sig-name descname">STA_User_marchErrorObj</code><a class="headerlink" href="#_CPPv422STA_User_marchErrorObj" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv425STA_User_marchErrorHandle">
+<span id="_CPPv325STA_User_marchErrorHandle"></span><span id="_CPPv225STA_User_marchErrorHandle"></span><span id="STA_User_marchErrorHandle__STL_March_InjectErrorHandle"></span><span class="target" id="group__sta__user_1ga7a059e3aa75f89f2dea747475ecb2562"></span><a class="reference internal" href="../library/stl_march.html#_CPPv427STL_March_InjectErrorHandle" title="STL_March_InjectErrorHandle">STL_March_InjectErrorHandle</a> <code class="sig-name descname">STA_User_marchErrorHandle</code><a class="headerlink" href="#_CPPv425STA_User_marchErrorHandle" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv422STA_User_marchTestData">
+<span id="_CPPv322STA_User_marchTestData"></span><span id="_CPPv222STA_User_marchTestData"></span><span id="STA_User_marchTestData__uint16_tA"></span><span class="target" id="group__sta__user_1ga1b5616ab6cc06836465d0e1905017049"></span>uint16_t <code class="sig-name descname">STA_User_marchTestData</code>[16U]<a class="headerlink" href="#_CPPv422STA_User_marchTestData" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv426STA_User_marchTestDataCopy">
+<span id="_CPPv326STA_User_marchTestDataCopy"></span><span id="_CPPv226STA_User_marchTestDataCopy"></span><span id="STA_User_marchTestDataCopy__uint16_tA"></span><span class="target" id="group__sta__user_1ga645a2a24ef800c2383c2709fa6ed07b7"></span>uint16_t <code class="sig-name descname">STA_User_marchTestDataCopy</code>[320U]<a class="headerlink" href="#_CPPv426STA_User_marchTestDataCopy" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv425STA_User_canInterruptFlag">
+<span id="_CPPv325STA_User_canInterruptFlag"></span><span id="_CPPv225STA_User_canInterruptFlag"></span><span id="STA_User_canInterruptFlag__b"></span><span class="target" id="group__sta__user_1ga9c92081d12fe7e52298b38e27d5bbc78"></span>bool <code class="sig-name descname">STA_User_canInterruptFlag</code><a class="headerlink" href="#_CPPv425STA_User_canInterruptFlag" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv424STA_User_parityErrorCode">
+<span id="_CPPv324STA_User_parityErrorCode"></span><span id="_CPPv224STA_User_parityErrorCode"></span><span id="STA_User_parityErrorCode__uint16_t"></span><span class="target" id="group__sta__user_1gae935e04a8cff075ae3918663125320bb"></span>uint16_t <code class="sig-name descname">STA_User_parityErrorCode</code><a class="headerlink" href="#_CPPv424STA_User_parityErrorCode" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv426STA_User_canErrorReturnVal">
+<span id="_CPPv326STA_User_canErrorReturnVal"></span><span id="_CPPv226STA_User_canErrorReturnVal"></span><span id="STA_User_canErrorReturnVal__uint16_t"></span><span class="target" id="group__sta__user_1gad910ff00cabe9668005771180976f24c"></span>uint16_t <code class="sig-name descname">STA_User_canErrorReturnVal</code><a class="headerlink" href="#_CPPv426STA_User_canErrorReturnVal" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv425STA_User_mcanSECReturnVal">
+<span id="_CPPv325STA_User_mcanSECReturnVal"></span><span id="_CPPv225STA_User_mcanSECReturnVal"></span><span id="STA_User_mcanSECReturnVal__uint16_t"></span><span class="target" id="group__sta__user_1gad736d7c6aa7e02d00235d569fc571600"></span>uint16_t <code class="sig-name descname">STA_User_mcanSECReturnVal</code><a class="headerlink" href="#_CPPv425STA_User_mcanSECReturnVal" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv425STA_User_mcanDEDReturnVal">
+<span id="_CPPv325STA_User_mcanDEDReturnVal"></span><span id="_CPPv225STA_User_mcanDEDReturnVal"></span><span id="STA_User_mcanDEDReturnVal__uint16_t"></span><span class="target" id="group__sta__user_1ga95d85b173f36ecba0ddf92a560b80fc6"></span>uint16_t <code class="sig-name descname">STA_User_mcanDEDReturnVal</code><a class="headerlink" href="#_CPPv425STA_User_mcanDEDReturnVal" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv416STA_User_crcData">
+<span id="_CPPv316STA_User_crcData"></span><span id="_CPPv216STA_User_crcData"></span><span id="STA_User_crcData__float32_tCA"></span><span class="target" id="group__sta__user_1ga0b0365fe9bf3567820f21f81991a8e45"></span><em class="property">const</em> float32_t <code class="sig-name descname">STA_User_crcData</code>[16U]<a class="headerlink" href="#_CPPv416STA_User_crcData" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv421STA_User_oscTimer2Obj">
+<span id="_CPPv321STA_User_oscTimer2Obj"></span><span id="_CPPv221STA_User_oscTimer2Obj"></span><span id="STA_User_oscTimer2Obj__STL_OSC_CT_Obj"></span><span class="target" id="group__sta__user_1gaa4c2afc94fb3378aed8821bd5d9bcc4b"></span><a class="reference internal" href="../library/stl_osc_ct.html#_CPPv414STL_OSC_CT_Obj" title="STL_OSC_CT_Obj">STL_OSC_CT_Obj</a> <code class="sig-name descname">STA_User_oscTimer2Obj</code><a class="headerlink" href="#_CPPv421STA_User_oscTimer2Obj" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv424STA_User_oscTimer2Handle">
+<span id="_CPPv324STA_User_oscTimer2Handle"></span><span id="_CPPv224STA_User_oscTimer2Handle"></span><span id="STA_User_oscTimer2Handle__STL_OSC_CT_Handle"></span><span class="target" id="group__sta__user_1gaf1a4ebb7958df454a5951700bc9c9b3b"></span><a class="reference internal" href="../library/stl_osc_ct.html#_CPPv417STL_OSC_CT_Handle" title="STL_OSC_CT_Handle">STL_OSC_CT_Handle</a> <code class="sig-name descname">STA_User_oscTimer2Handle</code><a class="headerlink" href="#_CPPv424STA_User_oscTimer2Handle" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv417STA_User_oscHRObj">
+<span id="_CPPv317STA_User_oscHRObj"></span><span id="_CPPv217STA_User_oscHRObj"></span><span id="STA_User_oscHRObj__STL_OSC_HR_Obj"></span><span class="target" id="group__sta__user_1ga101a675d8f24e5e042b1088b8c19b6b9"></span><a class="reference internal" href="../library/stl_osc_hr.html#_CPPv414STL_OSC_HR_Obj" title="STL_OSC_HR_Obj">STL_OSC_HR_Obj</a> <code class="sig-name descname">STA_User_oscHRObj</code><a class="headerlink" href="#_CPPv417STA_User_oscHRObj" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv420STA_User_oscHRHandle">
+<span id="_CPPv320STA_User_oscHRHandle"></span><span id="_CPPv220STA_User_oscHRHandle"></span><span id="STA_User_oscHRHandle__STL_OSC_HR_Handle"></span><span class="target" id="group__sta__user_1gabd5d4e066c80684eb262a30036db575d"></span><a class="reference internal" href="../library/stl_osc_hr.html#_CPPv417STL_OSC_HR_Handle" title="STL_OSC_HR_Handle">STL_OSC_HR_Handle</a> <code class="sig-name descname">STA_User_oscHRHandle</code><a class="headerlink" href="#_CPPv420STA_User_oscHRHandle" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="sta_util.html" class="btn btn-neutral float-left" title="STA_Util Functions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../examples/index.html" class="btn btn-neutral float-right" title="Safety Feature and Diagnostic Examples" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

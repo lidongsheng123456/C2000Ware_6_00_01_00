@@ -1,0 +1,16 @@
+[
+    {
+        "files": [
+            "+../source/stl_can_ram.c -> stl_can_ram.c",
+            "+../source/stl_cpu_reg.asm -> stl_cpu_reg.asm",
+            "+../source/stl_crc.c -> stl_crc.c",
+            "+../source/stl_march.c -> stl_march.c",
+            "+../source/stl_march_s.asm -> stl_march_s.asm",
+            "+../source/stl_osc_ct.c -> stl_osc_ct.c",
+            "+../source/stl_osc_hr.c -> stl_osc_hr.c",
+            "+../source/stl_pie_ram.c -> stl_pie_ram.c",
+            "+../source/stl_sp.c -> stl_sp.c",
+            "+../source/stl_util.c -> stl_util.c"
+        ]
+    }
+]

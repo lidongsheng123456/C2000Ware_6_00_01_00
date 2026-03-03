@@ -1,0 +1,20 @@
+[
+    {
+        "files": [
+            "+../../aes/source/aes_ecb.c -> src/aes_ecb.c",
+            "+../../aes/source/aes_common.c -> src/aes_common.c",
+            "+../../aes/include/aes_ecb.h -> inc/aes_ecb.h",
+            "+../../aes/include/aes_common.h -> inc/aes_common.h",
+            "+../aes_ex5_ecb_fast.c -> aes_ex5_ecb_fast.c",
+            "+../../../../../../device_support/f2838x/common/include/driverlib.h -> f2838x/driverlib.h",
+            "+../../../../../../device_support/f2838x/common/include/device.h -> f2838x/device.h",
+            "+../../../../../../device_support/f2838x/common/source/device.c -> f2838x/device.c",
+            "+../../../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> f2838x/f2838x_codestartbranch.asm",
+            "+../../../../../../driverlib/f2838x/driverlib/ccs/Debug/driverlib.lib -> f2838x/driverlib.lib",
+            "+../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> f2838x/TMS320F28388D.ccxml",
+            "+../2838x_RAM_lnk_cpu1.cmd -> f2838x/2838x_RAM_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_FLASH_lnk_cpu1.cmd -> f2838x/2838x_FLASH_lnk_cpu1.cmd",
+            "+../../../../../../driverlib/f2838x/driverlib -> f2838x/driverlib"
+        ]
+    }
+]

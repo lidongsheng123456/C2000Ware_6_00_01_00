@@ -1,0 +1,23 @@
+[
+    {
+        "files": [
+            "+../cmd/f280015x_sta_ram_lnk.cmd -> f280015x_sta_ram_lnk.cmd",
+            "+../cmd/f280015x_sta_flash_lnk.cmd -> f280015x_sta_flash_lnk.cmd",
+            "+../../../../../../driverlib/f280015x/driverlib/ccs/Release/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f280015x_diagnostic_stl_debug.lib -> f280015x_diagnostic_stl_debug.lib",
+            "+../../../lib/f280015x_diagnostic_stl_release.lib -> f280015x_diagnostic_stl_release.lib",
+            "+../../../../../calibration/hrpwm/f280015x/lib/SFO_v8_fpu_lib_build_c28_driverlib.lib -> SFO_v8_fpu_lib_build_c28_driverlib.lib",
+            "+../include -> include",
+            "+../sta_main.c -> sta_main.c",
+            "+../sta_comm.c -> sta_comm.c",
+            "+../sta_tests.c -> sta_tests.c",
+            "+../sta_timer.c -> sta_timer.c",
+            "+../sta_user.c -> sta_user.c",
+            "+../sta_util.c -> sta_util.c",
+            "+../../../../../../device_support/f280015x/common/source/device.c -> device.c",
+            "+../../../../../../device_support/f280015x/common/include/device.h -> include/device.h",
+            "+../../../../../../device_support/f280015x/common/source/f280015x_codestartbranch.asm -> f280015x_codestartbranch.asm",
+            "+../../../../../../device_support/f280015x/common/targetConfigs/TMS320F2800157.ccxml -> TMS320F2800157.ccxml"
+        ]
+    }
+]

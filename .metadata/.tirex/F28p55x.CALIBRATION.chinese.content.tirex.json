@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(calibration_category_hrpwm_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrpwm"],
+		"name": "f28p55x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P55x"],
+		"location": "$(libraries_path)/calibration/hrpwm/f28p55x",
+		"description": ""
+	}
+]

@@ -1,0 +1,33 @@
+[
+    {
+        "files": [
+            "+../../sha/source/sha256.c -> src/sha256.c",
+            "+../../sha/include/sha256.h -> inc/sha256.h",
+            "+../../aes/source/aes_common.c -> src/aes_common.c",
+            "+../../aes/include/aes_common.h -> inc/aes_common.h",
+            "+../../aes/source/aes_ctr.c -> src/aes_ctr.c",
+            "+../../aes/include/aes_ctr.h -> inc/aes_ctr.h",
+            "+../../rsa/source/emsa_pss.c -> src/emsa_pss.c",
+            "+../../rsa/include/emsa_pss.h -> inc/emsa_pss.h",
+            "+../../rsa/source/mpi.c -> src/mpi.c",
+            "+../../rsa/include/mpi.h -> inc/mpi.h",
+            "+../../rsa/source/rsassa_pss.c -> src/rsassa_pss.c",
+            "+../../rsa/include/rsassa_pss.h -> inc/rsassa_pss.h",
+            "+../../rsa/source/yarrow.c -> src/yarrow.c",
+            "+../../rsa/include/yarrow.h -> inc/yarrow.h",
+            "+../../rsa/include/logtab.h -> inc/logtab.h",
+            "+../../rsa/include/mpi-config.h -> inc/mpi-config.h",
+            "+../../rsa/include/mpi-types.h -> inc/mpi-types.h",
+            "+../rsassapss_ex14.c -> rsassapss_ex14.c",
+            "+../280049M_RAM_lnk.cmd -> f28004x/280049M_RAM_lnk.cmd",
+            "+../280049M_FLASH_lnk.cmd -> f28004x/280049M_FLASH_lnk.cmd",
+            "+../../../../../../device_support/f28004x/common/include/driverlib.h -> f28004x/driverlib.h",
+            "+../../../../../../device_support/f28004x/common/include/device.h -> f28004x/device.h",
+            "+../../../../../../device_support/f28004x/common/source/device.c -> f28004x/device.c",
+            "+../../../../../../device_support/f28004x/common/source/f28004x_codestartbranch.asm -> f28004x/f28004x_codestartbranch.asm",
+            "+../../../../../../driverlib/f28004x/driverlib/ccs/Debug/driverlib.lib -> f28004x/driverlib.lib",
+            "+../../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C.ccxml -> f28004x/TMS320F280049C.ccxml",
+            "+../../../../../../driverlib/f28004x/driverlib -> f28004x/driverlib"
+        ]
+    }
+]

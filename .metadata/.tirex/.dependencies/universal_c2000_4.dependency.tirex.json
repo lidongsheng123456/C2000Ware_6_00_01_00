@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../main.c -> main.c",
+            "+../universal_c2000.syscfg -> universal_c2000.syscfg"
+        ]
+    }
+]

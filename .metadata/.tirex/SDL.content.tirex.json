@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(diagnostic_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/diagnostic/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic"],
+		"name": "Release notes",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/diagnostic/release_notes.html",
+		"description": ""
+	}
+]

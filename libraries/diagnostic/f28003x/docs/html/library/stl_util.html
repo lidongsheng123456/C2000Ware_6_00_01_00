@@ -1,0 +1,486 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Utilities API Functions &mdash; F28003x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28003x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Software Diagnostic Library" href="index.html"/>
+        <link rel="next" title="Self-Test Application" href="../sta/index.html"/>
+        <link rel="prev" title="PIE RAM API Functions" href="stl_pie_ram.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28003x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Software Diagnostic Library</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#overview-of-the-library">Overview of the Library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#using-the-library">Using the Library</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#library-modules">Library Modules</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="stl_can_ram.html">CAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_cpu_reg.html">CPU Registers Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_hwbist.html">HWBIST API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_march.html">March13N Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_mcan_ram.html">MCAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_hr.html">Oscillator HRPWM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_pie_ram.html">PIE RAM API Functions</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">Utilities API Functions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#module-details">Module Details</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28003x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Software Diagnostic Library</a> &raquo;</li>
+      <li>Utilities API Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="utilities-api-functions">
+<span id="stl-util"></span><h1>Utilities API Functions<a class="headerlink" href="#utilities-api-functions" title="Permalink to this headline">¶</a></h1>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">source/stl_util.c</span></code> and
+<code class="docutils literal notranslate"><span class="pre">source/stl_util_s.asm</span></code>, with <code class="docutils literal notranslate"><span class="pre">include/stl_util.h</span></code> containing
+the API declarations for use by applications.</p>
+<div class="section" id="module-details">
+<h2>Module Details<a class="headerlink" href="#module-details" title="Permalink to this headline">¶</a></h2>
+<dl class="group">
+<dt>
+<span class="target" id="group__stl__util"></span><em>group</em> <code class="sig-name descname">stl_util</code></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STL_UTIL_CPU_RATE">
+<span class="target" id="group__stl__util_1gae48d7c606fa1dbb6a2b1be030382a76b"></span><code class="sig-name descname">STL_UTIL_CPU_RATE</code> ((1.0f/120.0f) * 1000.0f)<a class="headerlink" href="#c.STL_UTIL_CPU_RATE" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_UTIL_PIEVECTTABLE_NMI">
+<span class="target" id="group__stl__util_1gaeedeb6815c6968899f00d79515aedb98"></span><code class="sig-name descname">STL_UTIL_PIEVECTTABLE_NMI</code> ((INT_NMI &gt;&gt; 16) * 2U)<a class="headerlink" href="#c.STL_UTIL_PIEVECTTABLE_NMI" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Enums</p>
+<dl class="cpp enum">
+<dt id="_CPPv418STL_Util_ErrorFlag">
+<span id="_CPPv318STL_Util_ErrorFlag"></span><span id="_CPPv218STL_Util_ErrorFlag"></span><span class="target" id="group__stl__util_1ga5616669216982377268bcd646a3c6a50"></span><em class="property">enum </em><code class="sig-name descname">STL_Util_ErrorFlag</code><a class="headerlink" href="#_CPPv418STL_Util_ErrorFlag" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Values to be passed to <a class="reference internal" href="#group__stl__util_1ga3fb639a824e3d9be02aed80da16af11a"><span class="std std-ref">STL_Util_setErrorFlag()</span></a> and <a class="reference internal" href="#group__stl__util_1gada0048e7e914feb518f82b6fcf47a23e"><span class="std std-ref">STL_Util_clearErrorFlag()</span></a>. These correspond to different errors in the STL. </p>
+<p><em>Values:</em></p>
+<dl class="cpp enumerator">
+<dt id="_CPPv412STL_UTIL_CRC">
+<span id="_CPPv312STL_UTIL_CRC"></span><span id="_CPPv212STL_UTIL_CRC"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50afb8292d47ecc013a2b9c4e1336a52878"></span><code class="sig-name descname">STL_UTIL_CRC</code> = 0x00000001UL<a class="headerlink" href="#_CPPv412STL_UTIL_CRC" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>CRC check. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv416STL_UTIL_CPU_REG">
+<span id="_CPPv316STL_UTIL_CPU_REG"></span><span id="_CPPv216STL_UTIL_CPU_REG"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a161eaa005f6fdae927fd424f9c78c0cf"></span><code class="sig-name descname">STL_UTIL_CPU_REG</code> = 0x00000002UL<a class="headerlink" href="#_CPPv416STL_UTIL_CPU_REG" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>CPU register test. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv416STL_UTIL_FPU_REG">
+<span id="_CPPv316STL_UTIL_FPU_REG"></span><span id="_CPPv216STL_UTIL_FPU_REG"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a18dc461f86d7876ad7c13788308b3ce9"></span><code class="sig-name descname">STL_UTIL_FPU_REG</code> = 0x00000004UL<a class="headerlink" href="#_CPPv416STL_UTIL_FPU_REG" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>FPU register test. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv417STL_UTIL_VCRC_REG">
+<span id="_CPPv317STL_UTIL_VCRC_REG"></span><span id="_CPPv217STL_UTIL_VCRC_REG"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50aa18924795cdebc5efe153fb7b3edf05a"></span><code class="sig-name descname">STL_UTIL_VCRC_REG</code> = 0x00000008UL<a class="headerlink" href="#_CPPv417STL_UTIL_VCRC_REG" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>VCRC register test. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv425STL_UTIL_PIE_RAM_MISMATCH">
+<span id="_CPPv325STL_UTIL_PIE_RAM_MISMATCH"></span><span id="_CPPv225STL_UTIL_PIE_RAM_MISMATCH"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50ab57810c86688d003fe7f9ba86653ee21"></span><code class="sig-name descname">STL_UTIL_PIE_RAM_MISMATCH</code> = 0x00000010UL<a class="headerlink" href="#_CPPv425STL_UTIL_PIE_RAM_MISMATCH" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>PIE RAM. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv420STL_UTIL_PIE_RAM_INT">
+<span id="_CPPv320STL_UTIL_PIE_RAM_INT"></span><span id="_CPPv220STL_UTIL_PIE_RAM_INT"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a1cb75b102b7a25639dc27ad662cc7b43"></span><code class="sig-name descname">STL_UTIL_PIE_RAM_INT</code> = 0x00000020UL<a class="headerlink" href="#_CPPv420STL_UTIL_PIE_RAM_INT" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>PIE RAM handler failed to execute. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv419STL_UTIL_OSC_TIMER2">
+<span id="_CPPv319STL_UTIL_OSC_TIMER2"></span><span id="_CPPv219STL_UTIL_OSC_TIMER2"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a0567e9e97b634cae35ad9d2c61313b94"></span><code class="sig-name descname">STL_UTIL_OSC_TIMER2</code> = 0x00000040UL<a class="headerlink" href="#_CPPv419STL_UTIL_OSC_TIMER2" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>OSC timer 2. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv425STL_UTIL_OSC_HR_MEP_RANGE">
+<span id="_CPPv325STL_UTIL_OSC_HR_MEP_RANGE"></span><span id="_CPPv225STL_UTIL_OSC_HR_MEP_RANGE"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a267c0c103ec53313988a9e4a7bfe4222"></span><code class="sig-name descname">STL_UTIL_OSC_HR_MEP_RANGE</code> = 0x00000080UL<a class="headerlink" href="#_CPPv425STL_UTIL_OSC_HR_MEP_RANGE" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>MEP out of range. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv419STL_UTIL_OSC_HR_SFO">
+<span id="_CPPv319STL_UTIL_OSC_HR_SFO"></span><span id="_CPPv219STL_UTIL_OSC_HR_SFO"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50aafb525627e5a526f091c1f27cc98422e"></span><code class="sig-name descname">STL_UTIL_OSC_HR_SFO</code> = 0x00000100UL<a class="headerlink" href="#_CPPv419STL_UTIL_OSC_HR_SFO" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>SFO calibration error. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv421STL_UTIL_OSC_HR_DELAY">
+<span id="_CPPv321STL_UTIL_OSC_HR_DELAY"></span><span id="_CPPv221STL_UTIL_OSC_HR_DELAY"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50afae517658c51aba4ece2cf7071755a5f"></span><code class="sig-name descname">STL_UTIL_OSC_HR_DELAY</code> = 0x00000200UL<a class="headerlink" href="#_CPPv421STL_UTIL_OSC_HR_DELAY" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>SFO delay error. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv414STL_UTIL_MARCH">
+<span id="_CPPv314STL_UTIL_MARCH"></span><span id="_CPPv214STL_UTIL_MARCH"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a87974140278e81af6e33563eb07341c3"></span><code class="sig-name descname">STL_UTIL_MARCH</code> = 0x00000400UL<a class="headerlink" href="#_CPPv414STL_UTIL_MARCH" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>March RAM test. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv423STL_UTIL_CAN_RAM_PARITY">
+<span id="_CPPv323STL_UTIL_CAN_RAM_PARITY"></span><span id="_CPPv223STL_UTIL_CAN_RAM_PARITY"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a32a9c1ff5a17497a2f68255213209890"></span><code class="sig-name descname">STL_UTIL_CAN_RAM_PARITY</code> = 0x00000800UL<a class="headerlink" href="#_CPPv423STL_UTIL_CAN_RAM_PARITY" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>March test for CAN message RAM. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv421STL_UTIL_MCAN_RAM_ECC">
+<span id="_CPPv321STL_UTIL_MCAN_RAM_ECC"></span><span id="_CPPv221STL_UTIL_MCAN_RAM_ECC"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a9920e74d4345e0ecf8fb607dcac475b5"></span><code class="sig-name descname">STL_UTIL_MCAN_RAM_ECC</code> = 0x00010000UL<a class="headerlink" href="#_CPPv421STL_UTIL_MCAN_RAM_ECC" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>March test for MCAN message RAM. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv424STL_UTIL_HWBIST_NMI_TEST">
+<span id="_CPPv324STL_UTIL_HWBIST_NMI_TEST"></span><span id="_CPPv224STL_UTIL_HWBIST_NMI_TEST"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a9efaa20edb047e875d7405b03efa75fc"></span><code class="sig-name descname">STL_UTIL_HWBIST_NMI_TEST</code> = 0x00001000UL<a class="headerlink" href="#_CPPv424STL_UTIL_HWBIST_NMI_TEST" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>HWBIST NMI test. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv420STL_UTIL_HWBIST_FAIL">
+<span id="_CPPv320STL_UTIL_HWBIST_FAIL"></span><span id="_CPPv220STL_UTIL_HWBIST_FAIL"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a086102c7b601549a4a6e551dca4cade8"></span><code class="sig-name descname">STL_UTIL_HWBIST_FAIL</code> = 0x00002000UL<a class="headerlink" href="#_CPPv420STL_UTIL_HWBIST_FAIL" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>HWBIST fail. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv423STL_UTIL_HWBIST_NMI_INT">
+<span id="_CPPv323STL_UTIL_HWBIST_NMI_INT"></span><span id="_CPPv223STL_UTIL_HWBIST_NMI_INT"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a9eb9874313ab3318f899c9a32b4f3c85"></span><code class="sig-name descname">STL_UTIL_HWBIST_NMI_INT</code> = 0x00004000UL<a class="headerlink" href="#_CPPv423STL_UTIL_HWBIST_NMI_INT" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>HWBIST NMI interrupt. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv423STL_UTIL_HWBIST_OVERRUN">
+<span id="_CPPv323STL_UTIL_HWBIST_OVERRUN"></span><span id="_CPPv223STL_UTIL_HWBIST_OVERRUN"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50a4be70515b4346d9cb624fb79025dffab"></span><code class="sig-name descname">STL_UTIL_HWBIST_OVERRUN</code> = 0x00008000UL<a class="headerlink" href="#_CPPv423STL_UTIL_HWBIST_OVERRUN" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>HWBIST over-run. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv419STL_UTIL_ALL_ERRORS">
+<span id="_CPPv319STL_UTIL_ALL_ERRORS"></span><span id="_CPPv219STL_UTIL_ALL_ERRORS"></span><span class="target" id="group__stl__util_1gga5616669216982377268bcd646a3c6a50abff08d888b0e826d2cb4114c417938ea"></span><code class="sig-name descname">STL_UTIL_ALL_ERRORS</code> = 0xFFFFFFFFUL<a class="headerlink" href="#_CPPv419STL_UTIL_ALL_ERRORS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt id="_CPPv416STL_Util_delayUS8uint32_t">
+<span id="_CPPv316STL_Util_delayUS8uint32_t"></span><span id="_CPPv216STL_Util_delayUS8uint32_t"></span><span id="STL_Util_delayUS__uint32_t"></span><span class="target" id="group__stl__util_1ga7e12b5b429dfd28d9b17353416bbd7dc"></span><em class="property">static</em> void <code class="sig-name descname">STL_Util_delayUS</code><span class="sig-paren">(</span>uint32_t <em>microseconds</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv416STL_Util_delayUS8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Delay for a specified number of microseconds</p>
+<p><p>This function calls SysCtl_delay() to achieve a delay in microseconds. The function will convert the desired delay in microseconds to the count value expected by the function. </p>
+<em>microseconds</em> is the number of microseconds to delay.<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">microseconds</span></code>: is the number of microseconds to delay.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>If this function does not get inlined (for instance, if the optimizer is turned off) the delay will be made less accurate by the overhead of the additional function call.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv421STL_Util_setErrorFlagK18STL_Util_ErrorFlag">
+<span id="_CPPv321STL_Util_setErrorFlagK18STL_Util_ErrorFlag"></span><span id="_CPPv221STL_Util_setErrorFlagK18STL_Util_ErrorFlag"></span><span id="STL_Util_setErrorFlag__STL_Util_ErrorFlagC"></span><span class="target" id="group__stl__util_1ga3fb639a824e3d9be02aed80da16af11a"></span>void <code class="sig-name descname">STL_Util_setErrorFlag</code><span class="sig-paren">(</span><em class="property">const</em> <a class="reference internal" href="#_CPPv418STL_Util_ErrorFlag" title="STL_Util_ErrorFlag">STL_Util_ErrorFlag</a> <em>errorFlag</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv421STL_Util_setErrorFlagK18STL_Util_ErrorFlag" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Sets a global error flag.</p>
+<p><p>This function sets an error flag in the global globalErrorFlags.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">errorFlag</span></code>: is a STL_Util_ErrorFlag that will be set in globalErrorFlags.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv421STL_Util_getErrorFlagv">
+<span id="_CPPv321STL_Util_getErrorFlagv"></span><span id="_CPPv221STL_Util_getErrorFlagv"></span><span id="STL_Util_getErrorFlag__void"></span><span class="target" id="group__stl__util_1gaaca2ebd0dfe2ab6d7c3b74d0589adc61"></span>uint32_t <code class="sig-name descname">STL_Util_getErrorFlag</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv421STL_Util_getErrorFlagv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Gets the error flag status of globalErrorFlags.</p>
+<p>This function returns the global globalErrorFlags.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>Returns the global globalErrorFlags. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv423STL_Util_clearErrorFlagK18STL_Util_ErrorFlag">
+<span id="_CPPv323STL_Util_clearErrorFlagK18STL_Util_ErrorFlag"></span><span id="_CPPv223STL_Util_clearErrorFlagK18STL_Util_ErrorFlag"></span><span id="STL_Util_clearErrorFlag__STL_Util_ErrorFlagC"></span><span class="target" id="group__stl__util_1gada0048e7e914feb518f82b6fcf47a23e"></span>void <code class="sig-name descname">STL_Util_clearErrorFlag</code><span class="sig-paren">(</span><em class="property">const</em> <a class="reference internal" href="#_CPPv418STL_Util_ErrorFlag" title="STL_Util_ErrorFlag">STL_Util_ErrorFlag</a> <em>errorFlag</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv423STL_Util_clearErrorFlagK18STL_Util_ErrorFlag" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Clears a flag of globalErrorFlags.</p>
+<p><p>This function clears a flag of globalErrorFlags.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">errorFlag</span></code>: is a STL_Util_ErrorFlag that will be cleared in globalErrorFlags.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="stl_pie_ram.html" class="btn btn-neutral float-left" title="PIE RAM API Functions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../sta/index.html" class="btn btn-neutral float-right" title="Self-Test Application" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

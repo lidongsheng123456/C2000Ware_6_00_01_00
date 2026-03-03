@@ -1,0 +1,24 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f2837xd/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f2837xd/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f2837xd/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f2837xd/common/targetConfigs/TMS320F28377D.ccxml -> targetConfigs/TMS320F28377D.ccxml",
+            "+../../../../../../device_support/f2837xd/common/cmd/2837xD_RAM_lnk_cpu1_USB.cmd -> 2837xD_RAM_lnk_cpu1_USB.cmd",
+            "+../../../../../../device_support/f2837xd/common/cmd/2837xD_FLASH_lnk_cpu1_USB.cmd -> 2837xD_FLASH_lnk_cpu1_USB.cmd",
+            "+../../../../../../device_support/f2837xd/common/source/F2837xD_CodeStartBranch.asm -> device/F2837xD_CodeStartBranch.asm",
+            "+../../../../../../libraries/communications/usb/f2837xd/lib/usblib.lib -> usblib.lib",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../driverlib -> device/driverlib",
+            "+../usb_ex4_dev_bulk.c -> usb_ex4_dev_bulk.c",
+            "+../usb_hal.c -> usb_hal.c",
+            "+../usb_hal.h -> usb_hal.h",
+            "+../../../../../../utilities/tools/f2837xd/utils/ustdlib.c -> ustdlib.c",
+            "+../../../../../../utilities/tools/f2837xd/utils/ustdlib.h -> ustdlib.h",
+            "+../../../../../../utilities/tools/f2837xd/utils/scistdio.c -> scistdio.c",
+            "+../../../../../../utilities/tools/f2837xd/utils/scistdio.h -> scistdio.h",
+            "+../usb_ex4_dev_bulk.syscfg -> usb_ex4_dev_bulk.syscfg"
+        ]
+    }
+]

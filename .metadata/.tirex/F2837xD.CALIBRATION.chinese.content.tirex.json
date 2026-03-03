@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(calibration_category_hrpwm_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrpwm"],
+		"name": "f2837xd",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/calibration/hrpwm/f2837xd",
+		"description": ""
+	}
+]

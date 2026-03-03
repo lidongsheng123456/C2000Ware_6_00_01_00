@@ -1,0 +1,46 @@
+[
+	{
+		"categories": [ ["$(fpu_category_examples_fft)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","FPU","Explore Directory","examples","fft"],
+		"name": "28e12x_cfft_fpu32",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/dsp/FPU/c28/examples/fft/28e12x_cfft_fpu32",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fpu_category_examples_fft)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","FPU","Explore Directory","examples","fft"],
+		"name": "28e12x_icftt_fpu32",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/dsp/FPU/c28/examples/fft/28e12x_icftt_fpu32",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fpu_category_examples_fft)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","FPU","Explore Directory","examples","fft"],
+		"name": "28E12x_rfft_fpu32",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/dsp/FPU/c28/examples/fft/28E12x_rfft_fpu32",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fpu_category_examples_filter)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","dsp","FPU","Explore Directory","examples","filter"],
+		"name": "28E12x_fir_f32",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28E12x"],
+		"location": "$(libraries_path)/dsp/FPU/c28/examples/filter/28E12x_fir_f32",
+		"description": ""
+	}
+]

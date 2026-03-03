@@ -1,0 +1,14 @@
+[
+	{
+		"metadataVersion": "3.1.0",
+		"type": "software",
+		"id": "C2000WARE",
+		"name": "C2000Ware",
+		"version": "6.00.01.00",
+		"license": "./license/license.txt",
+		"image": "./package/c2000ware.jpg",
+		"allowPartialDownload": "false",
+		"devices": ["C2000"],
+		"description": "Welcome to C2000Ware! C2000Ware for C2000 microcontrollers is a cohesive set of development software and documentation designed to minimize software development time. From device-specific drivers and libraries to device peripheral examples, C2000Ware provides a solid foundation to begin development and evaluation of your product."
+	}
+]

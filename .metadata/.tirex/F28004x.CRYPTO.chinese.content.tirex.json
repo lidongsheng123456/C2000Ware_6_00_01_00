@@ -1,0 +1,90 @@
+[
+	{
+		"categories": [ ["$(crypto_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","浏览目录","examples"],
+		"name": "28004x_generic_flash_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/security/crypto/c28/examples/28004x_generic_flash_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","浏览目录","examples"],
+		"name": "28004x_generic_ram_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/security/crypto/c28/examples/28004x_generic_ram_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","浏览目录","examples"],
+		"name": "280049M_FLASH_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/security/crypto/c28/examples/280049M_FLASH_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","浏览目录","examples"],
+		"name": "280049M_RAM_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/security/crypto/c28/examples/280049M_RAM_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","浏览目录","examples","ccs"],
+		"name": "aes_ex11_cbc_packed.projectspec",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/examples/ccs/aes_ex11_cbc_packed.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","浏览目录","examples","ccs"],
+		"name": "rsassapss_ex14.projectspec",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/examples/ccs/rsassapss_ex14.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","浏览目录","examples","ccs"],
+		"name": "sha384_ex12_bytewise.projectspec",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/examples/ccs/sha384_ex12_bytewise.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","浏览目录","examples","ccs"],
+		"name": "sha384_ex13_wordwise.projectspec",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/examples/ccs/sha384_ex13_wordwise.projectspec",
+		"description": ""
+	}
+]

@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(fpufastrts_category_examples_common_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","FPUfastRTS","浏览目录","examples","common"],
+		"name": "f280015x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F280015x"],
+		"location": "$(libraries_path)/math/FPUfastRTS/c28/examples/common/f280015x",
+		"description": ""
+	}
+]

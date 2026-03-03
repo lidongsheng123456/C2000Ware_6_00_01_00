@@ -1,0 +1,25 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../../../../../../libraries/flash_api/f28p65x/lib/FAPI_F28P65x_EABI_v3.00.02.lib -> FAPI_F28P65x_EABI_v3.00.02.lib",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../driverlib -> device/driverlib",
+            "+../ex_5_bootloader_can.h -> ex_5_bootloader_can.h",
+            "+../ex_5_bootloader_can_timing.h -> ex_5_bootloader_can_timing.h",
+            "+../ex_5_cpu1bootrom.h -> ex_5_cpu1bootrom.h",
+            "+../ex_5_cpu1brom_boot_modes.h -> ex_5_cpu1brom_boot_modes.h",
+            "+../ex_5_cpu1brom_utils.h -> ex_5_cpu1brom_utils.h",
+            "+../ex_5_f28p65x_kernel_commands_cpu1.h -> ex_5_f28p65x_kernel_commands_cpu1.h",
+            "+../28p65x_flash_programming_cpu1tocpu2_RAM_28p65.cmd -> 28p65x_flash_programming_cpu1tocpu2_RAM_28p65.cmd",
+            "+../flash_kernel_ex5_can_flash_kernel.c -> flash_kernel_ex5_can_flash_kernel.c",
+            "+../512_bit_flash_kernel_ex5_boot.c -> 512_bit_flash_kernel_ex5_boot.c",
+            "+../DCAN_Boot.c -> DCAN_Boot.c",
+            "+../flash_programming_f28p65x.h -> flash_programming_f28p65x.h",
+            "+../f28p65x_codestartbranch_cpu1.asm -> f28p65x_codestartbranch_cpu1.asm"
+        ]
+    }
+]

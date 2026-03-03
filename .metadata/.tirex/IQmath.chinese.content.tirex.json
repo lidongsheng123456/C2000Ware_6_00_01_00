@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(iqmath_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/math/IQmath/c28/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(iqmath_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","IQmath","文档"],
+		"name": "IQmath 用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/math/IQmath/c28/docs/IQmath_Quickstart.pdf",
+		"description": ""
+	}
+]

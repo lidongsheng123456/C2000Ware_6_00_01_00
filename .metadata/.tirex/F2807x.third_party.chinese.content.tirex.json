@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(third_party_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","第三方","浏览目录"],
+		"name": "f2807x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2807x"],
+		"location": "$(utilities_path)/third_party/f2807x",
+		"description": ""
+	}
+]

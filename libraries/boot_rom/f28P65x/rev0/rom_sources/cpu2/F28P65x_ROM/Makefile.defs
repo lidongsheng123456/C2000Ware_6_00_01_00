@@ -1,0 +1,56 @@
+# Makefile to build source files
+ROOT=/project
+include $(ROOT)/Makefile.defs
+
+#******************************************************************************
+############################ SOURCE, DESTINATION FILES ########################
+KLOCWORK_TRACE_CPU2 = $(SRC_DIR_CPU2)/temp_build/build.trace
+KLOCWORK_BUILD_SPEC_TEMPLATE_CPU2 = $(SRC_DIR_CPU2)/temp_build/f28006x_ROM.tpl
+############################ SOURCES BUILD VARIABLES ##########################
+SOURCES = $(shell echo $$(find $(BOOT_DIR_CPU2)/** -name '*.c') \
+                       $$(find $(DRIVERLIB_DIR_CPU2)/** -name '*.c') \
+                       $$(find $(OTP_DIR_CPU2)/** -name '*.c') \
+                       $$(find $(SECUREROM_DIR_CPU2)/** -name '*.c') \
+                       $$(find $(COMMON_DIR_CPU2)/** -name '*.c')) 
+
+SOURCE_HEADERS = $(shell echo $$(find $(BOOT_DIR_CPU2)/** -name '*.h') \
+                              $$(find $(DRIVERLIB_DIR_CPU2)/** -name '*.h') \
+                              $$(find $(OTP_DIR_CPU2)/** -name '*.h') \
+                              $$(find $(SECUREROM_DIR_CPU2)/** -name '*.h') \
+                              $$(find $(COMMON_DIR_CPU2)/** -name '*.h')) 
+
+ASM_SOURCES = $(shell echo $$(find $(BOOT_DIR_CPU2)/** -name '*.asm') \
+                           $$(find $(DRIVERLIB_DIR_CPU2)/** -name '*.asm') \
+                           $$(find $(SECUREROM_DIR_CPU2)/** -name '*.asm') \
+                           $$(find $(STLROM_DIR_CPU2)/** -name 'c28x_stl_s.asm')) 
+
+OBJECTS = $(SOURCES:.c=.$(OBJSUFFIX))
+ASM_OBJECTS = $(ASM_SOURCES:.asm=.$(OBJSUFFIX))
+LINKOBJS = $(shell echo $$(find $(SOURCE_BUILD_DIR_CPU2)/* -name '*$(OBJSUFFIX)'))
+############################ BUILD VARIABLES ##################################
+DEVICE_FLAGS = -v28 -ml --cla_support=cla0 --float_support=fpu32 --tmu_support=tmu1 --vcu_support=vcrc
+STACK_SIZE = 0xE0
+HEAP_SIZE = 0x0
+OBJSUFFIX = obj
+CC = $(CCS_C2000COMPILER)/bin/cl2000
+HEX = $(CCS_C2000COMPILER)/bin/hex2000
+AR = $(CCS_C2000COMPILER)/bin/ar2000
+PREDEFINED_SYMBOLS =
+OPTIMIZATION_FLAGS = -Ooff
+DEBUG_FLAGS = --advice:performance=all -g --gcc --diag_warning=225 --display_error_number --verbose_diagnostics --abi=eabi
+CFLAGS = $(DEVICE_FLAGS) $(OPTIMIZATION_FLAGS) \
+-I$(CCS_C2000COMPILER)/include -I$(SRC_DIR_CPU2) -I$(BOOT_HEADERS_CPU2) -I$(DRIVERLIB_HEADERS_CPU2)\
+-I$(SECUREROM_HEADERS_CPU2) -I$(SECUREROM_DIR_CPU2) -I$(HW_HEADERS_CPU2) -I$(TABLES_DIR_CPU2) -I$(COMMON_HEADERS_CPU2) $(PREDEFINED_SYMBOLS)\
+$(DEBUG_FLAGS)
+LIBRARY_SEARCH_PATH = -i$(CCS_C2000COMPILER)/lib -i$(CCS_C2000COMPILER)/include \
+                      -i$(BOOT_DIR_CPU2)/source/IQmath -i$(BOOT_DIR_CPU2)/../../handoffs_to_ROM/c28x_stl_rom_lib/build/lib
+LDFLAGS = $(DEVICE_FLAGS) $(OPTIMIZATION_FLAGS) $(DEBUG_FLAGS) \
+-z -m"$(SOURCE_BUILD_DIR_CPU2)/$(EXECUTABLE_CPU2).map" --heap_size=0 --stack_size=0xE0 --warn_sections\
+$(LIBRARY_SEARCH_PATH) \
+--reread_libs --disable_auto_rts --diag_suppress=10063 --xml_link_info=$(SOURCE_BUILD_DIR_CPU2)/$(EXECUTABLE_CPU2)_link_info.xml --entry_point=InitBoot --rom_model \
+$(LINKER_FILES_DIR_CPU2)/F28006x_cpu02_boot_rom_lnk.cmd $(LINKER_FILES_DIR_CPU2)/F28006x_cpu02_secure_rom_lnk.cmd -lrts2800_fpu32_eabi.lib \
+$(LINKER_FILES_DIR_CPU2)/iqfuncs_lnk.cmd -lIQmath_fpu32_eabi.lib -llibc.a -lF28006x_C28x_STL_ROM_DEBUG.lib
+# Prints 79 column separator, useful for breaking up Makefiles
+define print_sep
+    echo "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%"
+endef

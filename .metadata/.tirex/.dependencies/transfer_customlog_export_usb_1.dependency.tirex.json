@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../transfer_customlog_export_usb.c -> transfer_customlog_export_usb.c",
+            "+../transfer_customlog_export_usb.syscfg -> transfer_customlog_export_usb.syscfg"
+        ]
+    }
+]

@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F28P65x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/flash_api/f28p65x/docs/F28P65x_Flash_API_Reference_Guide.html",
+		"description": ""
+	}
+]

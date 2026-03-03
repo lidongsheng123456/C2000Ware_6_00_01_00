@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(usb_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB"],
+		"name": "Explore F2837xS Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2837xS"],
+		"location": "$(libraries_path)/communications/usb/f2837xs/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB"],
+		"name": "F2837xS Library CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2837xS"],
+		"location": "$(libraries_path)/communications/usb/f2837xs/ccs/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Communications","USB","Documents"],
+		"name": "F2837xS USB User's Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2837xS"],
+		"location": "$(libraries_path)/communications/usb/f2837xs/docs/F2837xS_USBL_UG.pdf",
+		"description": ""
+	}
+]

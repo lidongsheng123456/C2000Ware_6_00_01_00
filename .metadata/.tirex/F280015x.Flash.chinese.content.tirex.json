@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F280015x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F280015x"],
+		"location": "$(libraries_path)/flash_api/f280015x/docs/F280015x_Flash_API_Reference_Guide.html",
+		"description": ""
+	}
+]

@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Flash"],
+		"name": "F28P65x Flash API Reference Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/flash_api/f28p65x/docs/F28P65x_Flash_API_Reference_Guide.html",
+		"description": ""
+	}
+]

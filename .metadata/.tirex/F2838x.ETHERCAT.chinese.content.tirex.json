@@ -1,0 +1,132 @@
+[
+	{
+		"categories": [ ["$(ethercat_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/communications/Ethercat",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(ethercat_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","文档"],
+		"name": "ETHERCAT 库用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/docs/EtherCAT_Slave_Controller_User_Guide.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f2838x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F2838x"],
+		"name": "Ethercat CM echoback CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/examples/f2838x_cm_echoback_solution/ccs/f2838x_cm_echoback_solution.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f2838x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F2838x"],
+		"name": "Ethercat CM PDI HAL TEST CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/examples/f2838x_cm_pdi_hal_test_app/ccs/f2838x_cm_pdi_hal_test_app.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f2838x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F2838x"],
+		"name": "Ethercat CPU1 echoback CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/examples/f2838x_cpu1_echoback_solution/ccs/f2838x_cpu1_echoback_solution.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f2838x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F2838x"],
+		"name": "Ethercat CPU1 PDI HAL TEST CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/examples/f2838x_cpu1_pdi_hal_test_app/ccs/f2838x_cpu1_pdi_hal_test_app.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f2838x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F2838x"],
+		"name": "Ethercat Allocate ECAT to CM CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/examples/f2838x_cpu1_allocate_ecat_to_cm/ccs/f2838x_cpu1_allocate_ecat_to_cm.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f2838x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F2838x"],
+		"name": "Ethercat CM CIA402 CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/examples/f2838x_cm_cia402_solution/ccs/f2838x_cm_cia402_solution.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f2838x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F2838x"],
+		"name": "Ethercat CPU1 分配给CM CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/examples/f2838x_cpu1_allocate_ecat_to_cm/ccs/f2838x_cpu1_allocate_ecat_to_cm.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f2838x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F2838x"],
+		"name": "Ethercat CM FoE CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/examples/f2838x_cm_foe_download/ccs/f2838x_cm_foe_download.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(f2838x_ethercat_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","Ethercat","示例","F2838x"],
+		"name": "Ethercat CPU1 FoE CCS项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838xD"],
+		"location": "$(libraries_path)/communications/Ethercat/f2838x/examples/f2838x_cpu1_foe_download_solution/ccs/f2838x_cpu1_foe_download.projectspec",
+		"description": ""
+	}
+]

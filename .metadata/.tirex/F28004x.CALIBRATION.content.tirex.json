@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(calibration_category_hrpwm)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Calibration","Explore Directory","hrpwm"],
+		"name": "f28004x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28004x"],
+		"location": "$(libraries_path)/calibration/hrpwm/f28004x",
+		"description": ""
+	}
+]

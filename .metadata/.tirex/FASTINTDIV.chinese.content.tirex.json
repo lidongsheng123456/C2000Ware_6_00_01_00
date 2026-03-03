@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(fastintdiv_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","FastIntDiv"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fastintdiv_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","FastIntDiv","文档"],
+		"name": "FASTINTDIV 库用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/docs/FASTINTDIV-SW-UG.pdf",
+		"description": ""
+	}
+]

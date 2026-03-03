@@ -1,0 +1,30 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f2838x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f2838x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f2838x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> targetConfigs/TMS320F28388D.ccxml",
+            "+../linker_cmd/2838x_FreeRTOS_FLASH_lnk_cpu1.cmd -> 2838x_FreeRTOS_FLASH_lnk_cpu1.cmd",
+            "+../linker_cmd/2838x_FreeRTOS_RAM_lnk_cpu1.cmd -> 2838x_FreeRTOS_RAM_lnk_cpu1.cmd",
+            "+../../../../../driverlib/f2838x/driverlib -> device/driverlib",
+            "+../../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> device/f2838x_codestartbranch.asm",
+            "+../../../../../driverlib/f2838x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../Source/include -> FreeRTOS/Source/include",
+            "+../../../Source/portable/CCS/C2000_C28x -> FreeRTOS/Source/portable/CCS/C2000_C28x",
+            "+../../../Source/portable/MemMang/heap_4.c -> FreeRTOS/Source/portable/MemMang/heap_4.c",
+            "+../../../Source/croutine.c -> FreeRTOS/Source/croutine.c",
+            "+../../../Source/event_groups.c -> FreeRTOS/Source/event_groups.c",
+            "+../../../Source/list.c -> FreeRTOS/Source/list.c",
+            "+../../../Source/queue.c -> FreeRTOS/Source/queue.c",
+            "+../../../Source/stream_buffer.c -> FreeRTOS/Source/stream_buffer.c",
+            "+../../../Source/tasks.c -> FreeRTOS/Source/tasks.c",
+            "+../../../Source/timers.c -> FreeRTOS/Source/timers.c",
+            "+../print_support/uart_drv.c -> print_support/uart_drv.c",
+            "+../print_support/uart_drv.h -> print_support/uart_drv.h",
+            "+../print_support/printf-stdarg.c -> print_support/printf-stdarg.c",
+            "+../freertos_config/FreeRTOSConfig_ex4_interrupt_latency.h -> FreeRTOSConfig_ex4_interrupt_latency.h",
+            "+../freertos_ex4_c28x_interrupt_latency.c -> freertos_ex4_c28x_interrupt_latency.c"
+        ]
+    }
+]

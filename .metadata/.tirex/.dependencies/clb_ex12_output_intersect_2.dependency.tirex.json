@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28004x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28004x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28004x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28004x/common/source/f28004x_codestartbranch.asm -> device/f28004x_codestartbranch.asm",
+            "+../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C.ccxml -> targetConfigs/TMS320F280049C.ccxml",
+            "+../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C_LaunchPad.ccxml -> targetConfigs/TMS320F280049C_LaunchPad.ccxml",
+            "+../../../../../device_support/f28004x/common/cmd/28004x_generic_ram_lnk.cmd -> 28004x_generic_ram_lnk.cmd",
+            "+../../../../../device_support/f28004x/common/cmd/28004x_generic_flash_lnk.cmd -> 28004x_generic_flash_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../clb_ex12_output_intersect.c -> clb_ex12_output_intersect.c",
+            "+../clb_ex12_output_intersect.syscfg -> clb_ex12_output_intersect.syscfg"
+        ]
+    }
+]

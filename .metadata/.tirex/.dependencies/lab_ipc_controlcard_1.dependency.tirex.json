@@ -1,0 +1,16 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f2838x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f2838x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f2838x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> device/f2838x_codestartbranch.asm",
+            "+../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> targetConfigs/TMS320F28388D.ccxml",
+            "+../../../../../device_support/f2838x/common/cmd/2838x_RAM_lnk_cpu1.cmd -> 2838x_RAM_lnk_cpu1.cmd",
+            "+../../../../../device_support/f2838x/common/cmd/2838x_FLASH_lnk_cpu1.cmd -> 2838x_FLASH_lnk_cpu1.cmd",
+            "+../../../../../driverlib/f2838x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../driverlib/f2838x/driverlib -> device/driverlib",
+            "+../../../../src/advance_topics/ipc_lab/lab_main_cpu1.c -> lab_main_cpu1.c"
+        ]
+    }
+]

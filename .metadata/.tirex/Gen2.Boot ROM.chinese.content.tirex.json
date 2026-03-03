@@ -1,0 +1,101 @@
+[
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f28m35x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/boot_rom/f28m35x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f28m36x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/boot_rom/f28m36x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f2802x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2802x"],
+		"location": "$(libraries_path)/boot_rom/f2802x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f2803x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2803x"],
+		"location": "$(libraries_path)/boot_rom/f2803x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f2805x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2805x"],
+		"location": "$(libraries_path)/boot_rom/f2805x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f2806x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2806x"],
+		"location": "$(libraries_path)/boot_rom/f2806x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f2823x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2823x"],
+		"location": "$(libraries_path)/boot_rom/f2823x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f2833x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2833x"],
+		"location": "$(libraries_path)/boot_rom/f2833x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f2834x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/boot_rom/f2834x",
+		"description": ""
+	}
+]

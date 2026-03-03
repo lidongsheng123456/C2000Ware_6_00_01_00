@@ -1,0 +1,34 @@
+[
+    {
+        "files": [
+            "+../adc.c -> adc.c",
+            "+../asysctl.c -> asysctl.c",
+            "+../can.c -> can.c",
+            "+../cla.c -> cla.c",
+            "+../clb.c -> clb.c",
+            "+../cmpss.c -> cmpss.c",
+            "+../cputimer.c -> cputimer.c",
+            "+../dac.c -> dac.c",
+            "+../dcsm.c -> dcsm.c",
+            "+../dma.c -> dma.c",
+            "+../ecap.c -> ecap.c",
+            "+../emif.c -> emif.c",
+            "+../epwm.c -> epwm.c",
+            "+../eqep.c -> eqep.c",
+            "+../flash.c -> flash.c",
+            "+../gpio.c -> gpio.c",
+            "+../hrpwm.c -> hrpwm.c",
+            "+../i2c.c -> i2c.c",
+            "+../interrupt.c -> interrupt.c",
+            "+../mcbsp.c -> mcbsp.c",
+            "+../memcfg.c -> memcfg.c",
+            "+../sci.c -> sci.c",
+            "+../sdfm.c -> sdfm.c",
+            "+../spi.c -> spi.c",
+            "+../sysctl.c -> sysctl.c",
+            "+../usb.c -> usb.c",
+            "+../version.c -> version.c",
+            "+../xbar.c -> xbar.c"
+        ]
+    }
+]

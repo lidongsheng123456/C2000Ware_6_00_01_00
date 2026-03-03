@@ -1,0 +1,478 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>PIE RAM API Functions &mdash; F2838x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F2838x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Software Diagnostic Library" href="index.html"/>
+        <link rel="next" title="Utilities API Functions" href="stl_util.html"/>
+        <link rel="prev" title="Oscillator HRPWM API Functions" href="stl_osc_hr.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F2838x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Software Diagnostic Library</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#overview-of-the-library">Overview of the Library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#using-the-library">Using the Library</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#library-modules">Library Modules</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="stl_can_ram.html">CAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_cpu_reg.html">CPU Registers Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_hwbist.html">HWBIST API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_march.html">March13N Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_mcan_ram.html">MCAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_hr.html">Oscillator HRPWM API Functions</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">PIE RAM API Functions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#error-injection">Error Injection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#module-details">Module Details</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="stl_util.html">Utilities API Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F2838x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Software Diagnostic Library</a> &raquo;</li>
+      <li>PIE RAM API Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="pie-ram-api-functions">
+<span id="stl-pie-ram"></span><h1>PIE RAM API Functions<a class="headerlink" href="#pie-ram-api-functions" title="Permalink to this headline">¶</a></h1>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">source/stl_pie_ram.c</span></code>,
+with <code class="docutils literal notranslate"><span class="pre">include/stl_pie_ram.h</span></code> containing the API declarations for use
+by applications.</p>
+<div class="section" id="error-injection">
+<h2>Error Injection<a class="headerlink" href="#error-injection" title="Permalink to this headline">¶</a></h2>
+<p>To inject an error for <strong>STL_PIE_RAM_testRAM()</strong> to detect, call
+<strong>STL_PIE_RAM_injectFault()</strong> to bit-flip an entry of the redundant PIE RAM
+vector table.</p>
+<p>To inject an error for <strong>STL_PIE_RAM_testHandler()</strong>, can disable global interrupts
+with the DINT macro.</p>
+</div>
+<div class="section" id="module-details">
+<h2>Module Details<a class="headerlink" href="#module-details" title="Permalink to this headline">¶</a></h2>
+<dl class="group">
+<dt>
+<span class="target" id="group__stl__pie__ram"></span><em>group</em> <code class="sig-name descname">stl_pie_ram</code></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_PASS">
+<span class="target" id="group__stl__pie__ram_1ga576ec631e09ed1ee041f71f661bd53c4"></span><code class="sig-name descname">STL_PIE_RAM_PASS</code> 0U<a class="headerlink" href="#c.STL_PIE_RAM_PASS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_FAIL_HANDLER">
+<span class="target" id="group__stl__pie__ram_1gacec6510e60d700195f7f01dd18f4ca60"></span><code class="sig-name descname">STL_PIE_RAM_FAIL_HANDLER</code> 1U<a class="headerlink" href="#c.STL_PIE_RAM_FAIL_HANDLER" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_MIN_INDEX">
+<span class="target" id="group__stl__pie__ram_1ga550edf4905deddab0dd8bf12c0f70879"></span><code class="sig-name descname">STL_PIE_RAM_MIN_INDEX</code> 0x6U<a class="headerlink" href="#c.STL_PIE_RAM_MIN_INDEX" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_MAX_INDEX">
+<span class="target" id="group__stl__pie__ram_1gabfaf6efe4d123176f11b74f9b2e377aa"></span><code class="sig-name descname">STL_PIE_RAM_MAX_INDEX</code> 0x1C0U<a class="headerlink" href="#c.STL_PIE_RAM_MAX_INDEX" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_REDUNDANT_PIE_ADDRESS">
+<span class="target" id="group__stl__pie__ram_1gab79c2f93aebacfd93cb5d579284d8a1c"></span><code class="sig-name descname">STL_PIE_RAM_REDUNDANT_PIE_ADDRESS</code> 0x1000D00UL<a class="headerlink" href="#c.STL_PIE_RAM_REDUNDANT_PIE_ADDRESS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_TABLE_ROW_M">
+<span class="target" id="group__stl__pie__ram_1ga84584cc0876de7744ea7b47159d4d293"></span><code class="sig-name descname">STL_PIE_RAM_TABLE_ROW_M</code> 0x00FFU<a class="headerlink" href="#c.STL_PIE_RAM_TABLE_ROW_M" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_TABLE_COL_M">
+<span class="target" id="group__stl__pie__ram_1gafff32d5dce99bac851b62006168d5462"></span><code class="sig-name descname">STL_PIE_RAM_TABLE_COL_M</code> 0xFF00U<a class="headerlink" href="#c.STL_PIE_RAM_TABLE_COL_M" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_TABLE_COL_S">
+<span class="target" id="group__stl__pie__ram_1ga7112762e488c8135000f40921cf00445"></span><code class="sig-name descname">STL_PIE_RAM_TABLE_COL_S</code> 8U<a class="headerlink" href="#c.STL_PIE_RAM_TABLE_COL_S" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_VECT_ID_M">
+<span class="target" id="group__stl__pie__ram_1gae3e55e8abfeb749a891117191eaee70b"></span><code class="sig-name descname">STL_PIE_RAM_VECT_ID_M</code> 0xFFFF0000UL<a class="headerlink" href="#c.STL_PIE_RAM_VECT_ID_M" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_PIE_RAM_VECT_ID_S">
+<span class="target" id="group__stl__pie__ram_1gae9d84383cf2ee1b6ee268c0dac5d2c5f"></span><code class="sig-name descname">STL_PIE_RAM_VECT_ID_S</code> 16U<a class="headerlink" href="#c.STL_PIE_RAM_VECT_ID_S" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt id="_CPPv419STL_PIE_RAM_handlerv">
+<span id="_CPPv319STL_PIE_RAM_handlerv"></span><span id="_CPPv219STL_PIE_RAM_handlerv"></span><span id="STL_PIE_RAM_handler__void"></span><span class="target" id="group__stl__pie__ram_1ga5e2b24bdd152cb22c5a5ed09c38a131c"></span>void <code class="sig-name descname">STL_PIE_RAM_handler</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv419STL_PIE_RAM_handlerv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>PIE RAM mismatch error handler used by <a class="reference internal" href="#group__stl__pie__ram_1gac98fc63d5a62a2c2b97ae50f21d9269e"><span class="std std-ref">STL_PIE_RAM_testHandler()</span></a>.</p>
+<p>This function sets a static global flag for <a class="reference internal" href="#group__stl__pie__ram_1gac98fc63d5a62a2c2b97ae50f21d9269e"><span class="std std-ref">STL_PIE_RAM_testHandler()</span></a> and also sets the global error flag for the STL library.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv425STL_PIE_RAM_configHandlerPKv">
+<span id="_CPPv325STL_PIE_RAM_configHandlerPKv"></span><span id="_CPPv225STL_PIE_RAM_configHandlerPKv"></span><span id="STL_PIE_RAM_configHandler__voidCP"></span><span class="target" id="group__stl__pie__ram_1ga4bec7ed72d225a90df9481a582392e02"></span>void <code class="sig-name descname">STL_PIE_RAM_configHandler</code><span class="sig-paren">(</span><em class="property">const</em> void *<em>handlerPtr</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv425STL_PIE_RAM_configHandlerPKv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Configures a vector mismatch handler.</p>
+<p><p>This function configures a PIE RAM mismatch error handler for the users application. On a vector fetch mismatch, an exception will be taken and the error handler will be executed.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">handlerPtr</span></code>: is a pointer or address of the PIE RAM vector mismatch error exception handler.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv423STL_PIE_RAM_injectFaultK8uint16_t">
+<span id="_CPPv323STL_PIE_RAM_injectFaultK8uint16_t"></span><span id="_CPPv223STL_PIE_RAM_injectFaultK8uint16_t"></span><span id="STL_PIE_RAM_injectFault__uint16_tC"></span><span class="target" id="group__stl__pie__ram_1gae923dc692525263551dcf25b1f56a7ca"></span>void <code class="sig-name descname">STL_PIE_RAM_injectFault</code><span class="sig-paren">(</span><em class="property">const</em> uint16_t <em>entry</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv423STL_PIE_RAM_injectFaultK8uint16_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Injects a fault by bit-flipping an entry in the redundant PIE RAM vector table.</p>
+<p><p>This function bit-flips an entry of the redundant PIE RAM vector table in order to inject a fault. The </p>
+<strong>entry</strong> parameter must be within the boundaries <strong>STL_PIE_RAM_MIN_INDEX</strong> and <strong>STL_PIE_RAM_MAX_INDEX</strong>.<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">entry</span></code>: is an index of the PIE RAM and should be a multiple of 2 for 32-bit alignment.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><p>Data writes to the redundant PIE vector table write only to the redundant table. This is how a fault may be injected. For more details see the device’s Technical Reference Manual chapter on “Vector Address Validity</p>
+<p>Check.”</p>
+</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv425STL_PIE_RAM_restoreVectorK8uint16_t">
+<span id="_CPPv325STL_PIE_RAM_restoreVectorK8uint16_t"></span><span id="_CPPv225STL_PIE_RAM_restoreVectorK8uint16_t"></span><span id="STL_PIE_RAM_restoreVector__uint16_tC"></span><span class="target" id="group__stl__pie__ram_1gaa31b69db20de1566f8b4f65d82467863"></span>void <code class="sig-name descname">STL_PIE_RAM_restoreVector</code><span class="sig-paren">(</span><em class="property">const</em> uint16_t <em>entry</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv425STL_PIE_RAM_restoreVectorK8uint16_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Restores a PIE RAM redundant vector entry from the PIE RAM vector table.</p>
+<p><p>This function restores the PIE RAM vector entry and consequently the redundant PIE RAM vector table.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">entry</span></code>: is an index of the PIE RAM and should be a multiple of 2 for 32-bit alignment.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>This function can be used to restore the fault injected by <strong><a class="reference internal" href="#group__stl__pie__ram_1gae923dc692525263551dcf25b1f56a7ca"><span class="std std-ref">STL_PIE_RAM_injectFault()</span></a></strong>.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv424STL_PIE_RAM_restoreTablePK8uint32_t">
+<span id="_CPPv324STL_PIE_RAM_restoreTablePK8uint32_t"></span><span id="_CPPv224STL_PIE_RAM_restoreTablePK8uint32_t"></span><span id="STL_PIE_RAM_restoreTable__uint32_tCP"></span><span class="target" id="group__stl__pie__ram_1ga6a202f34767855f0d1a956ae2c64f574"></span>void <code class="sig-name descname">STL_PIE_RAM_restoreTable</code><span class="sig-paren">(</span><em class="property">const</em> uint32_t *<em>pieTableSourcePtr</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv424STL_PIE_RAM_restoreTablePK8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Restores the PIE RAM from the initialization source.</p>
+<p><p>This function restores the PIE RAM vector table and consequently the redundant PIE RAM vector table.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">pieTableSourcePtr</span></code>: is a pointer to the source of the PIE vector table in the user’s application.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>This function restores the entire PIE RAM table and not just a single vector entry.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv419STL_PIE_RAM_testRAMv">
+<span id="_CPPv319STL_PIE_RAM_testRAMv"></span><span id="_CPPv219STL_PIE_RAM_testRAMv"></span><span id="STL_PIE_RAM_testRAM__void"></span><span class="target" id="group__stl__pie__ram_1ga4e1ea880371056ccc07024272c5452d7"></span>uint16_t <code class="sig-name descname">STL_PIE_RAM_testRAM</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv419STL_PIE_RAM_testRAMv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Tests PIE RAM integrity.</p>
+<p>This function checks the integrity of PIE RAM vector by comparing the entries in the main PIE vector with the redundant PIE vector located at a higher memory address location. There is a redundant PIE RAM vector table starting at 0X1000D00 which is used for data integrity of the PIE. Data writes to the PIE vector table also write to the redundant PIE vector table. For more details see the device’s Technical Reference Manual chapter on “PIE Vector Address Validity Check.”</p>
+<p><dl>
+<dt><strong>Note</strong></dt><dd><p>The user may call <a class="reference internal" href="#group__stl__pie__ram_1ga4bec7ed72d225a90df9481a582392e02"><span class="std std-ref">STL_PIE_RAM_configHandler()</span></a> in order to register an error handler for PIE RAM mismatch. </p>
+<p>A failure of this test will not trigger the PIE RAM mismatch handler. Only when a vector is fetched in the PIE and there is a mismatch will the handler be serviced.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>If the test passes, it returns <strong>STL_PIE_RAM_TEST_PASS</strong>. If the test fails, it returns the address in the PIE vector table of the last failure. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv423STL_PIE_RAM_testHandlerK8uint32_t">
+<span id="_CPPv323STL_PIE_RAM_testHandlerK8uint32_t"></span><span id="_CPPv223STL_PIE_RAM_testHandlerK8uint32_t"></span><span id="STL_PIE_RAM_testHandler__uint32_tC"></span><span class="target" id="group__stl__pie__ram_1gac98fc63d5a62a2c2b97ae50f21d9269e"></span>uint16_t <code class="sig-name descname">STL_PIE_RAM_testHandler</code><span class="sig-paren">(</span><em class="property">const</em> uint32_t <em>interruptNumber</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv423STL_PIE_RAM_testHandlerK8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Tests PIE RAM integrity.</p>
+<p><p>This function checks the functionality of the PIE RAM mismatch error handler. It will inject an error for the input interrupt, enable the interrupt, and force the interrupt. It will then check to see that the error handler was serviced properly. Afterward, it will restore the PIE RAM and and restore the original error handler. It will also acknowledge the PIE so that further interrupts from that group can be serviced.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">interruptNumber</span></code>: is the 32-bit interrupt value used in the interrupt driver found in hw_ints.h.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Note</strong></dt><dd><p>This test only covers PIE interrupts. This test does not cover CPU interrupts.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>If the test passes, it returns <strong>STL_PIE_RAM_PASS</strong>. If the test fails, and the error handler was not serviced, then it returns <strong>STL_PIE_RAM_FAIL_HANDLER</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="stl_osc_hr.html" class="btn btn-neutral float-left" title="Oscillator HRPWM API Functions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="stl_util.html" class="btn btn-neutral float-right" title="Utilities API Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+[
+    {
+        "files": [
+            "+../../../common/include/driverlib.h -> device/driverlib.h",
+            "+../../../common/include/device.h -> device/device.h",
+            "+../../../common/source/device.c -> device/device.c",
+            "+../../../common/source/f280015x_codestartbranch.asm -> f280015x_codestartbranch.asm",
+            "+../../../common/source/f280015x_defaultisr.c -> f280015x_defaultisr.c",
+            "+../../../common/source/f280015x_gpio.c -> f280015x_gpio.c",
+            "+../../../common/source/f280015x_piectrl.c -> f280015x_piectrl.c",
+            "+../../../common/source/f280015x_pievect.c -> f280015x_pievect.c",
+            "+../../../common/source/f280015x_sysctrl.c -> f280015x_sysctrl.c",
+            "+../../../common/source/f280015x_usdelay.asm -> f280015x_usdelay.asm",
+            "+../../../headers/cmd/f280015x_headers_nonBIOS.cmd -> f280015x_headers_nonBIOS.cmd",
+            "+../../../headers/source/f280015x_globalvariabledefs.c -> f280015x_globalvariabledefs.c",
+            "+../../../common/targetConfigs/TMS320F2800157.ccxml -> targetConfigs/TMS320F2800157.ccxml",
+            "+../../../common/cmd/280015x_generic_ram_lnk.cmd -> 280015x_generic_ram_lnk.cmd",
+            "+../../../common/cmd/280015x_generic_flash_lnk.cmd -> 280015x_generic_flash_lnk.cmd",
+            "+../../../../../driverlib/f280015x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../driverlib/f280015x/driverlib -> device/driverlib",
+            "+../empty_bitfield_driverlib_main.c -> empty_bitfield_driverlib_main.c"
+        ]
+    }
+]

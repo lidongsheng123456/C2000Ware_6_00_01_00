@@ -1,0 +1,47 @@
+[
+	{
+		"categories": [ ["$(fastintdiv_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","FASTINTDIV","Explore Directory","cmd"],
+		"name": "2838x_FLASH_lnk_cpu1.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/cmd/2838x_FLASH_lnk_cpu1.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fastintdiv_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","FASTINTDIV","Explore Directory","cmd"],
+		"name": "2838x_RAM_lnk_cpu1.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/cmd/2838x_RAM_lnk_cpu1.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fastintdiv_category_examples)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","FASTINTDIV","Explore Directory","examples"],
+		"name": "f2838x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/examples/f2838x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(fastintdiv_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","math","FASTINTDIV","Examples"],
+		"name": "F2838xD FAST INTDIV CCS Project",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/math/FASTINTDIV/c28/examples/f2838x/CCS/fastintdiv_example.projectspec",
+		"description": ""
+	}
+]

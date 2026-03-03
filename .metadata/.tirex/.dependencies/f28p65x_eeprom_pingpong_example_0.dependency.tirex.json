@@ -1,0 +1,21 @@
+[
+    {
+        "files": [
+            "+../../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../F28P65x_EEPROM_PingPong.c -> F28P65x_EEPROM_PingPong.c",
+            "+../F28P65x_EEPROM_PingPong_Example.c -> F28P65x_EEPROM_PingPong_Example.c",
+            "+../EEPROM_PingPong_Config.h -> EEPROM_PingPong_Config.h",
+            "+../flash_programming_f28p65x.h -> flash_programming_f28p65x.h",
+            "+../28p65x_eeprom_lnk_CPU1_FLASH.cmd -> 28p65x_eeprom_lnk_CPU1_FLASH.cmd",
+            "+../28p65x_eeprom_lnk_CPU1_RAM.cmd -> 28p65x_eeprom_lnk_CPU1_RAM.cmd",
+            "+../../../../driverlib/sysctl.c -> sysctl.c",
+            "+../../../../driverlib/sysctl.h -> sysctl.h",
+            "+../../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../../libraries/flash_api/f28p65x/lib/FAPI_F28P65x_EABI_v3.00.02.lib -> FAPI_F28P65x_EABI_v3.00.02.lib",
+            "+../../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> device/f28p65x_codestartbranch.asm"
+        ]
+    }
+]

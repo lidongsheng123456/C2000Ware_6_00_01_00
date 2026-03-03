@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../../../../../../driverlib/f2838x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../lib/f2838x_diagnostic_stl_debug.lib -> f2838x_diagnostic_stl_debug.lib",
+            "+../../../../../../driverlib/f2838x/driverlib -> device/driverlib",
+            "+../f2838x_ram_access_protect_ram_lnk_cpu1.cmd -> f2838x_ram_access_protect_ram_lnk_cpu1.cmd",
+            "+../f2838x_ram_access_protect_flash_lnk_cpu1.cmd -> f2838x_ram_access_protect_flash_lnk_cpu1.cmd",
+            "+../sdl_ex_ram_access_protect.c -> sdl_ex_ram_access_protect.c",
+            "+../f2838x_sdl_ex_ram_access_cla_read.cla -> f2838x_sdl_ex_ram_access_cla_read.cla",
+            "+../../../../../../device_support/f2838x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f2838x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f2838x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> f2838x_codestartbranch.asm",
+            "+../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> TMS320F28388D.ccxml"
+        ]
+    }
+]

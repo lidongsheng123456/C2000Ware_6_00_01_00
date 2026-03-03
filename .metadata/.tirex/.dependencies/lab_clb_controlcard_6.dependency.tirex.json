@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28p65x/headers/include -> device/include",
+            "+../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> device/f28p65x_codestartbranch.asm",
+            "+../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../../../../../device_support/f28p65x/common/cmd/28p65x_generic_ram_lnk_cpu1.cmd -> 28p65x_generic_ram_lnk_cpu1.cmd",
+            "+../../../../../device_support/f28p65x/common/cmd/28p65x_generic_flash_lnk_cpu1.cmd -> 28p65x_generic_flash_lnk_cpu1.cmd",
+            "+../../../../../driverlib/f28p65x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../driverlib/f28p65x/driverlib -> device/driverlib",
+            "+../../../../src/advance_topics/clb_lab/lab_main.c -> lab_main.c",
+            "+lab_clb_controlcard.syscfg -> lab_clb_controlcard.syscfg"
+        ]
+    }
+]

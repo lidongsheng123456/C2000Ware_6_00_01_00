@@ -1,0 +1,26 @@
+[
+	{
+		"devices": [ "F28030","F28031","F28032","F28033","F28034","F28035" ],
+		"categories": [ ["$(device_examples_bit_c28_category)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","c28"],
+		"name": "$(f2803x_c28_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2803x_c28_example_set.location)",
+		"description": "$(f2803x_c28_example_set.description)"
+	},
+	{
+		"devices": [ "F28030","F28031","F28032","F28033","F28034","F28035" ],
+		"categories": [ ["$(device_examples_bit_cla_category)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples","Bitfield","cla"],
+		"name": "$(f2803x_cla_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2803x_cla_example_set.location)",
+		"description": "$(f2803x_cla_example_set.description)"
+	}
+]

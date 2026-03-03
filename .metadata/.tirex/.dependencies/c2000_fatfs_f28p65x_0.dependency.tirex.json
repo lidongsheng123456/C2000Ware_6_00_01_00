@@ -1,0 +1,22 @@
+[
+    {
+        "files": [
+            "+../fatfs/diskio.c -> fatfs/diskio.c",
+            "+../fatfs/diskio.h -> fatfs/diskio.h",
+            "+../fatfs/ff.c -> fatfs/ff.c",
+            "+../fatfs/ff.h -> fatfs/ff.h",
+            "+../fatfs/ffcio.c -> fatfs/ffcio.c",
+            "+../fatfs/ffcio.h -> fatfs/ffcio.h",
+            "+../fatfs/ffconf.h -> fatfs/ffconf.h",
+            "+../fatfs/ffunicode.c -> fatfs/ffunicode.c",
+            "+../fatfs/integer.h -> fatfs/integer.h",
+            "+../fatfs/ramdisk.c -> fatfs/ramdisk.c",
+            "+../fatfs/00history.txt -> fatfs/00history.txt",
+            "+../fatfs/00readme.txt -> fatfs/00readme.txt",
+            "+../fatfs/TI_README.md -> fatfs/TI_README.md",
+            "+../fatfs/ffsystem.c -> fatfs/ffsystem.c",
+            "+../fatfs/utils -> fatfs/utils",
+            "+../sdspi -> sdspi"
+        ]
+    }
+]

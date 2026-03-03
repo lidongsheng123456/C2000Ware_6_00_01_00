@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(diagnostic_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/diagnostic/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","诊断"],
+		"name": "发行说明",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/diagnostic/release_notes.html",
+		"description": ""
+	}
+]

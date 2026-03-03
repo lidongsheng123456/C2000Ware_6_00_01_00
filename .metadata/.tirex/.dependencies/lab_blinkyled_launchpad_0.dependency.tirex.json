@@ -1,0 +1,16 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f280013x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f280013x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f280013x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f280013x/common/source/f280013x_codestartbranch.asm -> device/f280013x_codestartbranch.asm",
+            "+../../../../../device_support/f280013x/common/targetConfigs/TMS320F2800137_LaunchPad.ccxml -> targetConfigs/TMS320F2800137_LaunchPad.ccxml",
+            "+../../../../../device_support/f280013x/common/cmd/280013x_generic_ram_lnk.cmd -> 280013x_generic_ram_lnk.cmd",
+            "+../../../../../device_support/f280013x/common/cmd/280013x_generic_flash_lnk.cmd -> 280013x_generic_flash_lnk.cmd",
+            "+../../../../../driverlib/f280013x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../driverlib/f280013x/driverlib -> device/driverlib",
+            "+../../../../src/getting_started/lab_driverlib/lab_main.c -> lab_main.c"
+        ]
+    }
+]

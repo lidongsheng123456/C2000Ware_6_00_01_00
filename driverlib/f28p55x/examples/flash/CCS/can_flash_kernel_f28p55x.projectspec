@@ -1,0 +1,38 @@
+<projectSpec>
+  <project
+        name="flash_kernel_ex4_can_flash_kernel"
+        device="TMS320F28P550SJ9"
+        cgtVersion="22.6.2.LTS"
+        launchWizard="False"
+        enableHexTool="True"
+        linkerCommandFile=""
+        outputFormat="ELF"
+		    postBuildStep="&quot;${CG_TOOL_HEX}&quot; &quot;${BuildArtifactFileName}&quot; -boot -sci8 -a -o &quot;${BuildArtifactFileBaseName}.txt&quot;"
+        >
+    <configuration name="CPU1_RAM" compilerBuildOptions="--opt_level=off -I${PROJECT_ROOT}/device -I${C2000WARE_DLIB_ROOT} -I${C2000WARE_DLIB_INC} -I${FlashAPI_INCLUDE_ROOT} -v28 -ml -mt --define=CPU1 --define=RAM --cla_support=cla2 --float_support=fpu32 --define=CPU1 --diag_warning=225  --diag_suppress=10063" linkerBuildOptions="-I${FlashAPI_LIB_ROOT} --entry_point code_start --stack_size=0x200 --heap_size=0x100" hexBuildOptions="--boot --sci8 --ascii --outfile=${BuildArtifactFileBaseName}.txt" />
+     <pathVariable name="C2000WARE_DLIB_ROOT" path="../../../../f28p55x/driverlib" scope="project"/>
+    <pathVariable name="C2000WARE_DLIB_INC" path="../../../../f28p55x/driverlib/inc" scope="project"/>
+    <pathVariable name="FlashAPI_INCLUDE_ROOT" path="../../../../../libraries/flash_api/f28p55x/include/FlashAPI" scope="project"/>
+    <pathVariable name="FlashAPI_LIB_ROOT" path="../../../../../libraries/flash_api/f28p55x/lib" scope="project" />
+    <file action="copy" path="../../../../../libraries/flash_api/f28p55x/lib/FAPI_F28P55x_EABI_v4.00.00.lib" targetDirectory="" />
+    <file action="copy" path="../../../../../device_support/f28p55x/common/include/driverlib.h" targetDirectory="device"/>
+    <file action="copy" path="../../../../../device_support/f28p55x/common/include/device.h" targetDirectory="device"/>
+    <file action="copy" path="../../../../../device_support/f28p55x/common/source/device.c" targetDirectory="device"/>
+    <file action="copy" path="../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml" targetDirectory="targetConfigs" />
+    <file action="link" path="../../../../../driverlib/f28p55x/driverlib/ccs/Debug/driverlib.lib" targetDirectory=""/>
+    <file action="copy" path="../../../../../driverlib/f28p55x/driverlib/" targetDirectory="device" excludeFromBuild="True"/>
+    <file action="copy" path = "../flash_programming_f28p55x.h"/>
+    <file action="copy" path="../ex_4_ram_lnk.cmd" targetDirectory="" />
+    <file action="copy" path="../flash_kernel_ex4_codestartbranch.asm" targetDirectory="" />
+    <file action="copy" path="../flash_kernel_ex4_can_flash_kernel.c" targetDirectory=""/>
+    <file action="copy" path="../flash_kernel_ex4_boot.c" targetDirectory="" />
+    <file action="copy" path="../MCAN_Boot.c" targetDirectory="" />
+    <file action="copy" path="../ex_4_cpu1brom_pll.c" targetDirectory="" />
+    <file action="copy" path="../ex_4_cpu1bootrom.h" targetDirectory="" />
+    <file action="copy" path="../ex_4_cpu1brom_utils.h" targetDirectory="" />
+    <file action="copy" path="../ex_4_cpu1brom_boot_modes.h" targetDirectory="" />
+    <file action="copy" path="../ex_4_bootloader_mcan.h" targetDirectory="" />
+    <file action="copy" path="../flash_kernel_ex3_commands.h" targetDirectory="" />
+    
+      </project>
+</projectSpec>

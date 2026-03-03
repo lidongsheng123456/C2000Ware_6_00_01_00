@@ -1,0 +1,35 @@
+[
+	{
+		"categories": [ ["$(crypto_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","security","Crypto"],
+		"name": "Explore Directory",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","security","Crypto","Documents"],
+		"name": "C2000 Crypto AES and SHA Library User's Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/docs/C2000_AES_SHA_Library_User_Guide.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","security","Crypto","Documents"],
+		"name": "C2000 Crypto RSA Library User's Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/docs/C2000_RSA_Library_User_Guide.pdf",
+		"description": ""
+	}
+]

@@ -1,0 +1,120 @@
+[
+	{
+		"categories": [ ["$(diagnostic_category_exploreDirectory)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","Explore Directory"],
+		"name": "f2838x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f2838x_documents_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","F2838x","Documents"],
+		"name": "Software Diagnostic Library User's Guide",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x/docs/Diag_Lib_TMS320F2838x_Users_Guide.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f2838x_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","F2838x","Examples"],
+		"name": "Test of ECC logic in Flash",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x/examples/sdl_ex_flash_ecc_test/ccs/f2838x_sdl_ex_flash_ecc_test.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f2838x_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","F2838x","Examples"],
+		"name": "Missing clock detection",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x/examples/sdl_ex_mcd_test/ccs/f2838x_sdl_ex_mcd_test.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f2838x_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","F2838x","Examples"],
+		"name": "RAM access protection violation detection",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x/examples/sdl_ex_ram_access_protect/ccs/f2838x_sdl_ex_ram_access_protect.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f2838x_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","F2838x","Examples"],
+		"name": "Test of parity/ECC logic in SRAM",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x/examples/sdl_ex_ram_ecc_parity_test/ccs/f2838x_sdl_ex_ram_ecc_parity_test.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f2838x_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","F2838x","Examples"],
+		"name": "Software test of watchdog operation",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x/examples/sdl_ex_watchdog/ccs/f2838x_sdl_ex_watchdog.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f2838x_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","F2838x","Examples"],
+		"name": "Self-test application (STA)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x/examples/test_application/ccs/f2838x_test_application.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f2838x_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","F2838x","Examples"],
+		"name": "DCSM Freedom From Interference",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x/examples/sdl_ex_dcsm_ffi/ccs/f2838x_sdl_ex_dcsm_ffi.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(diagnostic_f2838x_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Diagnostic","F2838x","Examples"],
+		"name": "Software Test of Flash Prefetch, Data Cache and Wait-States",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F2838x"],
+		"location": "$(libraries_path)/diagnostic/f2838x/examples/sdl_ex_flash_prefetch_test/ccs/f2838x_sdl_ex_flash_prefetch_test.projectspec",
+		"description": ""
+	}
+]

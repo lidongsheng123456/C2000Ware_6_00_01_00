@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../transfer_customlog_export_fsi.c -> transfer_customlog_export_fsi.c",
+            "+../transfer_customlog_export_fsi.syscfg -> transfer_customlog_export_fsi.syscfg"
+        ]
+    }
+]

@@ -1,0 +1,46 @@
+[
+	{
+		"categories": ["English"],
+		"mainCategories": [["English"]],
+		"subCategories": ["Developer Network"],
+		"name": "Developer Network",
+		"image": "development_network/devnet_image.png",
+		"icon": "node_image/DevelopmentNetwork.png",
+		"description": "Our MCU Developer Network provides valuable tools, software, and design expertise in a variety of areas. Find the best fit to reduce your development time.",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": [ ["$(misc_devnet_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Developer Network"],
+		"name": "Design Services",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "development_network/design_header.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(misc_devnet_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Developer Network"],
+		"name": "Flash Programming",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "development_network/flash_header.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(misc_devnet_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Developer Network"],
+		"name": "Software Development Tools",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "development_network/graphical_header.html",
+		"description": ""
+	}
+]

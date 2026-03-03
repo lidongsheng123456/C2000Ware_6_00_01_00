@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(sgen_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","SGEN"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(sgen_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","dsp","SGEN","文档"],
+		"name": "SGEN 用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/../archive/libraries/dsp/SGEN/c28/docs/sgen_mdl.pdf",
+		"description": ""
+	}
+]

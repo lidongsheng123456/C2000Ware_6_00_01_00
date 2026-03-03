@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../f2838x_rom_crc_revA_main.c -> f2838x_rom_crc_revA_main.c",
+            "+../../../../../../device_support/f2838x/common/targetConfigs/TMS320F28388D.ccxml -> TMS320F28388D.ccxml",
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_RAM_lnk_cpu1.cmd -> 2838x_RAM_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f2838x/common/cmd/2838x_FLASH_lnk_cpu1.cmd -> 2838x_FLASH_lnk_cpu1.cmd",
+            "+../../../../../../device_support/f2838x/common/source/f2838x_codestartbranch.asm -> f2838x_codestartbranch.asm",
+            "+../../../../../../device_support/f2838x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f2838x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f2838x/common/source/device.c -> device/device.c",
+            "+../../../../../../driverlib/f2838x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../../../dsp/VCU/c28/lib/c28x_vcrc_library_fpu64.lib -> c28x_vcrc_library_fpu64.lib",
+            "+../../../../../../driverlib/f2838x/driverlib -> device/driverlib"
+        ]
+    }
+]

@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(clamath_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","CLAmath","浏览目录","cmd"],
+		"name": "f2837x_cla_c_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/math/CLAmath/c28/cmd/f2837x_cla_c_lnk.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(clamath_category_cmd_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","数学","CLAmath","浏览目录","cmd"],
+		"name": "f2837x_cla_c_lnk.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2837xD"],
+		"location": "$(libraries_path)/math/CLAmath/c28/cmd/f2837x_cla_cfft_lnk.cmd",
+		"description": ""
+	}
+]

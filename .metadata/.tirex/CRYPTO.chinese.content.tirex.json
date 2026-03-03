@@ -1,0 +1,35 @@
+[
+	{
+		"categories": [ ["$(crypto_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","文档"],
+		"name": "Crypto AES,SHA 库用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/docs/C2000_AES_SHA_Library_User_Guide.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(crypto_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","安全","Crypto","文档"],
+		"name": "Crypto RSA 库用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/security/crypto/c28/docs/C2000_RSA_Library_User_Guide.pdf",
+		"description": ""
+	}
+]

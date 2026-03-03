@@ -1,0 +1,20 @@
+[
+    {
+        "files": [
+            "+../../../common/source/f28004x_adc.c -> f28004x_adc.c",
+            "+../../../common/source/f28004x_codestartbranch.asm -> f28004x_codestartbranch.asm",
+            "+../../../common/source/f28004x_defaultisr.c -> f28004x_defaultisr.c",
+            "+../../../common/source/f28004x_gpio.c -> f28004x_gpio.c",
+            "+../../../common/source/f28004x_piectrl.c -> f28004x_piectrl.c",
+            "+../../../common/source/f28004x_pievect.c -> f28004x_pievect.c",
+            "+../../../common/source/f28004x_sysctrl.c -> f28004x_sysctrl.c",
+            "+../../../common/source/f28004x_usdelay.asm -> f28004x_usdelay.asm",
+            "+../../../headers/cmd/f28004x_headers_nonbios.cmd -> f28004x_headers_nonbios.cmd",
+            "+../../../headers/source/f28004x_globalvariabledefs.c -> f28004x_globalvariabledefs.c",
+            "+../../../common/targetConfigs/TMS320F280049C.ccxml -> targetConfigs/TMS320F280049C.ccxml",
+            "+../../../common/cmd/28004x_generic_ram_lnk.cmd -> 28004x_generic_ram_lnk.cmd",
+            "+../../../common/cmd/28004x_generic_flash_lnk.cmd -> 28004x_generic_flash_lnk.cmd",
+            "+../adc_ex1_soc_epwm.c -> adc_ex1_soc_epwm.c"
+        ]
+    }
+]

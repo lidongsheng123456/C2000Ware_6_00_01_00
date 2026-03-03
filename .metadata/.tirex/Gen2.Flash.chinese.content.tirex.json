@@ -1,0 +1,68 @@
+[
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F2802x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2802x"],
+		"location": "$(libraries_path)/flash_api/f2802x/docs/Flash2802x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F2803x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2803x"],
+		"location": "$(libraries_path)/flash_api/f2803x/docs/Flash2803x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F2805x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2805x"],
+		"location": "$(libraries_path)/flash_api/f2805x/docs/Flash2805x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F2806x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2806x"],
+		"location": "$(libraries_path)/flash_api/f2806x/docs/Flash2806x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F2823x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2823x"],
+		"location": "$(libraries_path)/flash_api/f2823x/28235/docs/Flash2823x_API_Quickstart.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(flash_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","闪存"],
+		"name": "F2833x 闪存 API 参考指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F2833x"],
+		"location": "$(libraries_path)/flash_api/f2833x/28335/docs/Flash2833x_API_Quickstart.pdf",
+		"description": ""
+	}
+]

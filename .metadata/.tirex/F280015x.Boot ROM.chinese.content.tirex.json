@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(bootrom_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","引导 ROM","浏览目录"],
+		"name": "f280015x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F280015x"],
+		"location": "$(libraries_path)/boot_rom/f280015x",
+		"description": ""
+	}
+]

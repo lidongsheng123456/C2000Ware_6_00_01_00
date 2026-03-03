@@ -1,0 +1,9 @@
+[
+    {
+        "files": [
+            "+../../../../../../../device_support/f28p55x/common/targetConfigs -> targetConfigs/targetConfigs",
+            "+../main.c -> main.c",
+            "+../f28p55x_refgen.syscfg -> f28p55x_refgen.syscfg"
+        ]
+    }
+]

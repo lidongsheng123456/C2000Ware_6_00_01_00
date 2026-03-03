@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(third_party_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Utilities","third_party","Explore Directory"],
+		"name": "usb",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(utilities_path)/third_party/usb",
+		"description": ""
+	}
+]

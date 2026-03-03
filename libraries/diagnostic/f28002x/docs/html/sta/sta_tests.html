@@ -1,0 +1,441 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>STA_Tests Functions &mdash; F28002x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F28002x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Self-Test Application" href="index.html"/>
+        <link rel="next" title="STA_Timer Functions" href="sta_timer.html"/>
+        <link rel="prev" title="Self-Test Application" href="index.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F28002x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../library/index.html">Software Diagnostic Library</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Self-Test Application</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#getting-started">Getting Started</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#example-behavior">Example Behavior</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#sta-utility-functions">STA Utility Functions</a><ul class="current">
+<li class="toctree-l3 current"><a class="current reference internal" href="#">STA_Tests Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_timer.html">STA_Timer Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_comm.html">STA_Comm Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_util.html">STA_Util Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="sta_user.html">STA_User Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F28002x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Self-Test Application</a> &raquo;</li>
+      <li>STA_Tests Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="sta-tests-functions">
+<span id="sta-tests"></span><h1>STA_Tests Functions<a class="headerlink" href="#sta-tests-functions" title="Permalink to this headline">¶</a></h1>
+<dl class="group">
+<dt>
+<span class="target" id="group__sta__tests"></span><em>group</em> <code class="sig-name descname">sta_tests</code></dt>
+<dd><p>This module contains the core test execution function for this application. It defines the list of test cases to be executed and their implementations.</p>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">sta_tests.c</span></code>, with <code class="docutils literal notranslate"><span class="pre">sta_tests.h</span></code> containing the API declarations. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STA_TESTS_PASS">
+<span class="target" id="group__sta__tests_1gada2138b4e599ce9b068c30207501371e"></span><code class="sig-name descname">STA_TESTS_PASS</code> 0U<a class="headerlink" href="#c.STA_TESTS_PASS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STA_TESTS_FAIL">
+<span class="target" id="group__sta__tests_1ga6d89325c464ff4289b54b27cf14e3f1c"></span><code class="sig-name descname">STA_TESTS_FAIL</code> 1U<a class="headerlink" href="#c.STA_TESTS_FAIL" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Enums</p>
+<dl class="cpp enum">
+<dt id="_CPPv414STA_TestsTypes">
+<span id="_CPPv314STA_TestsTypes"></span><span id="_CPPv214STA_TestsTypes"></span><span class="target" id="group__sta__tests_1ga3de5a80d414509c99e8bfe6e6a59ffff"></span><em class="property">enum </em><code class="sig-name descname">STA_TestsTypes</code><a class="headerlink" href="#_CPPv414STA_TestsTypes" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p><em>Values:</em></p>
+<dl class="cpp enumerator">
+<dt id="_CPPv414STA_TEST_START">
+<span id="_CPPv314STA_TEST_START"></span><span id="_CPPv214STA_TEST_START"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa795602d04f553a0cf606493f3777bce8"></span><code class="sig-name descname">STA_TEST_START</code><a class="headerlink" href="#_CPPv414STA_TEST_START" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv416STA_HWBIST_MICRO">
+<span id="_CPPv316STA_HWBIST_MICRO"></span><span id="_CPPv216STA_HWBIST_MICRO"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa3174a66fe5b215fef1e309fbda25cfdb"></span><code class="sig-name descname">STA_HWBIST_MICRO</code><a class="headerlink" href="#_CPPv416STA_HWBIST_MICRO" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv415STA_HWBIST_FULL">
+<span id="_CPPv315STA_HWBIST_FULL"></span><span id="_CPPv215STA_HWBIST_FULL"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa63cde07fd556c186e30bdf50d2e013a0"></span><code class="sig-name descname">STA_HWBIST_FULL</code><a class="headerlink" href="#_CPPv415STA_HWBIST_FULL" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv416STA_TEST_PIE_RAM">
+<span id="_CPPv316STA_TEST_PIE_RAM"></span><span id="_CPPv216STA_TEST_PIE_RAM"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffac11e80619da94c7dc277cef2a1d74fe4"></span><code class="sig-name descname">STA_TEST_PIE_RAM</code><a class="headerlink" href="#_CPPv416STA_TEST_PIE_RAM" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv420STA_TEST_PIE_HANDLER">
+<span id="_CPPv320STA_TEST_PIE_HANDLER"></span><span id="_CPPv220STA_TEST_PIE_HANDLER"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa262d30a0956887f833f4181ca3298208"></span><code class="sig-name descname">STA_TEST_PIE_HANDLER</code><a class="headerlink" href="#_CPPv420STA_TEST_PIE_HANDLER" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv411STA_CPU_REG">
+<span id="_CPPv311STA_CPU_REG"></span><span id="_CPPv211STA_CPU_REG"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa2f8b5edb6825bda50fca6a21e561fc00"></span><code class="sig-name descname">STA_CPU_REG</code><a class="headerlink" href="#_CPPv411STA_CPU_REG" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv411STA_FPU_REG">
+<span id="_CPPv311STA_FPU_REG"></span><span id="_CPPv211STA_FPU_REG"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffae7a9d4e5423c944388954328b2464f52"></span><code class="sig-name descname">STA_FPU_REG</code><a class="headerlink" href="#_CPPv411STA_FPU_REG" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv412STA_VCRC_REG">
+<span id="_CPPv312STA_VCRC_REG"></span><span id="_CPPv212STA_VCRC_REG"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa11e494730956fff8b3315cb292ed85e6"></span><code class="sig-name descname">STA_VCRC_REG</code><a class="headerlink" href="#_CPPv412STA_VCRC_REG" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv49STA_MARCH">
+<span id="_CPPv39STA_MARCH"></span><span id="_CPPv29STA_MARCH"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa34c59466a8ab91f6ec7018d211dc0c0b"></span><code class="sig-name descname">STA_MARCH</code><a class="headerlink" href="#_CPPv49STA_MARCH" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv414STA_MARCH_COPY">
+<span id="_CPPv314STA_MARCH_COPY"></span><span id="_CPPv214STA_MARCH_COPY"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffac479962d847062f2819ccbc04fef54f6"></span><code class="sig-name descname">STA_MARCH_COPY</code><a class="headerlink" href="#_CPPv414STA_MARCH_COPY" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv413STA_MARCH_CAN">
+<span id="_CPPv313STA_MARCH_CAN"></span><span id="_CPPv213STA_MARCH_CAN"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffad680ecbfc6ab5f3f9db4bfd2e2e90f81"></span><code class="sig-name descname">STA_MARCH_CAN</code><a class="headerlink" href="#_CPPv413STA_MARCH_CAN" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv418STA_MARCH_CAN_COPY">
+<span id="_CPPv318STA_MARCH_CAN_COPY"></span><span id="_CPPv218STA_MARCH_CAN_COPY"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa21271f4496dd7134327397c296b7ff65"></span><code class="sig-name descname">STA_MARCH_CAN_COPY</code><a class="headerlink" href="#_CPPv418STA_MARCH_CAN_COPY" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv418STA_CAN_RAM_PARITY">
+<span id="_CPPv318STA_CAN_RAM_PARITY"></span><span id="_CPPv218STA_CAN_RAM_PARITY"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa58a7b07c68f7bbfb605a4491d96e3309"></span><code class="sig-name descname">STA_CAN_RAM_PARITY</code><a class="headerlink" href="#_CPPv418STA_CAN_RAM_PARITY" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv413STA_FLASH_CRC">
+<span id="_CPPv313STA_FLASH_CRC"></span><span id="_CPPv213STA_FLASH_CRC"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa57a29f28668c7202d5aa9ed29445bd51"></span><code class="sig-name descname">STA_FLASH_CRC</code><a class="headerlink" href="#_CPPv413STA_FLASH_CRC" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv410STA_OSC_CT">
+<span id="_CPPv310STA_OSC_CT"></span><span id="_CPPv210STA_OSC_CT"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffa74791c22b8a4e1c076579524c7cffd3c"></span><code class="sig-name descname">STA_OSC_CT</code><a class="headerlink" href="#_CPPv410STA_OSC_CT" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv410STA_OSC_HR">
+<span id="_CPPv310STA_OSC_HR"></span><span id="_CPPv210STA_OSC_HR"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffaca6d14c8830d4e81bd44181e772d6dd9"></span><code class="sig-name descname">STA_OSC_HR</code><a class="headerlink" href="#_CPPv410STA_OSC_HR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv412STA_TEST_END">
+<span id="_CPPv312STA_TEST_END"></span><span id="_CPPv212STA_TEST_END"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffaa973c164bff57598caa0ef6fdd603785"></span><code class="sig-name descname">STA_TEST_END</code><a class="headerlink" href="#_CPPv412STA_TEST_END" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv417STA_TESTS_NUMBERS">
+<span id="_CPPv317STA_TESTS_NUMBERS"></span><span id="_CPPv217STA_TESTS_NUMBERS"></span><span class="target" id="group__sta__tests_1gga3de5a80d414509c99e8bfe6e6a59ffffaddb43f402824293f64e4c5ce2909dd24"></span><code class="sig-name descname">STA_TESTS_NUMBERS</code><a class="headerlink" href="#_CPPv417STA_TESTS_NUMBERS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt id="_CPPv420STA_Tests_testDevice14STA_TestsTypes">
+<span id="_CPPv320STA_Tests_testDevice14STA_TestsTypes"></span><span id="_CPPv220STA_Tests_testDevice14STA_TestsTypes"></span><span id="STA_Tests_testDevice__STA_TestsTypes"></span><span class="target" id="group__sta__tests_1gae7228682c7e5411512a3ab05519a6d05"></span>unsigned char *<code class="sig-name descname">STA_Tests_testDevice</code><span class="sig-paren">(</span><a class="reference internal" href="#_CPPv414STA_TestsTypes" title="STA_TestsTypes">STA_TestsTypes</a> <em>testItem</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv420STA_Tests_testDevice14STA_TestsTypes" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Executes the safety library tests as an example.</p>
+<p><p>This function configures the device for each specific test. If injected errors are enabled, then this function will inject an error for the test being performed. It will then execute each STL test and return a message of characters to be printed to the terminal via SCI.</p>
+<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">testItem</span></code>: is the enumerated type STA_test_types test to perform.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>Returns a pointer to a message string indicating a pass or fail status and the test name. This string will be printed out of SCIA to the user. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv427STA_Tests_injectErrorEnablev">
+<span id="_CPPv327STA_Tests_injectErrorEnablev"></span><span id="_CPPv227STA_Tests_injectErrorEnablev"></span><span id="STA_Tests_injectErrorEnable__void"></span><span class="target" id="group__sta__tests_1gac3d9b59901112293f0710b5d3a366da5"></span>void <code class="sig-name descname">STA_Tests_injectErrorEnable</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv427STA_Tests_injectErrorEnablev" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Enables errors to be injected into the tests.</p>
+<p>This function sets the global variable <strong>STA_Tests_injectError</strong> to true.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv428STA_Tests_injectErrorDisablev">
+<span id="_CPPv328STA_Tests_injectErrorDisablev"></span><span id="_CPPv228STA_Tests_injectErrorDisablev"></span><span id="STA_Tests_injectErrorDisable__void"></span><span class="target" id="group__sta__tests_1ga0f7a21232e2133bc3b51cb5b8cf290f7"></span>void <code class="sig-name descname">STA_Tests_injectErrorDisable</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv428STA_Tests_injectErrorDisablev" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Disables errors to be injected into the tests.</p>
+<p>This function sets the global variable <strong>STA_Tests_injectError</strong> to false.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Variables</p>
+<dl class="cpp member">
+<dt id="_CPPv419STA_Tests_testArray">
+<span id="_CPPv319STA_Tests_testArray"></span><span id="_CPPv219STA_Tests_testArray"></span><span id="STA_Tests_testArray__STA_TestsTypesCA"></span><span class="target" id="group__sta__tests_1ga107e7f53fc486518325b8a93dac9ec00"></span><em class="property">const</em> <a class="reference internal" href="#_CPPv414STA_TestsTypes" title="STA_TestsTypes">STA_TestsTypes</a> <code class="sig-name descname">STA_Tests_testArray</code>[<code class="sig-name descname">STA_TESTS_NUMBERS</code>]<a class="headerlink" href="#_CPPv419STA_Tests_testArray" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp member">
+<dt id="_CPPv421STA_Tests_cycleCounts">
+<span id="_CPPv321STA_Tests_cycleCounts"></span><span id="_CPPv221STA_Tests_cycleCounts"></span><span id="STA_Tests_cycleCounts__uint32_tA"></span><span class="target" id="group__sta__tests_1ga1e4b12b050071ec5ab32b05c34b2b57d"></span>uint32_t <code class="sig-name descname">STA_Tests_cycleCounts</code>[<code class="sig-name descname">STA_TESTS_NUMBERS</code>]<a class="headerlink" href="#_CPPv421STA_Tests_cycleCounts" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="Self-Test Application" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="sta_timer.html" class="btn btn-neutral float-right" title="STA_Timer Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

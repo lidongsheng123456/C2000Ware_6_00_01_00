@@ -1,0 +1,14 @@
+[
+	{
+		"categories": [ ["$(demo_examples_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["例子"],
+		"name": "transmitter",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": [],
+		"location": "../../examples/demos/hrcap_hrpwm_data_transfer/cross_device_data_transfer/Transmitter/transmitter.projectspec",
+		"description": ""
+	}
+]

@@ -1,0 +1,36 @@
+<projectSpec>
+  <project
+        name="flash_kernel_ex4_can_flash_kernel"
+        device="TMS320F280039C"
+        cgtVersion="22.6.2.LTS"
+        launchWizard="False"
+        enableHexTool="True"
+        linkerCommandFile=""
+        outputFormat="ELF"
+		    postBuildStep="&quot;${CG_TOOL_HEX}&quot; &quot;${BuildArtifactFileName}&quot; -boot -sci8 -a -o &quot;${BuildArtifactFileBaseName}.txt&quot;"
+        >
+    <configuration name="CPU1_RAM" compilerBuildOptions="--opt_level=off -I${PROJECT_ROOT}/device -I${C2000WARE_DLIB_ROOT} -I${C2000WARE_DLIB_INC} -I${BootROM_INC_PATH} -I${FlashAPI_INCLUDE_ROOT} -v28 -ml -mt --define=CPU1 --cla_support=cla2 --float_support=fpu32 --define=CPU1 --diag_warning=225  --diag_suppress=10063" linkerBuildOptions="-I${FlashAPI_LIB_ROOT} --entry_point code_start --stack_size=0x200 --heap_size=0x100" hexBuildOptions="--boot --sci8 --ascii --outfile=${BuildArtifactFileBaseName}.txt" />
+     <pathVariable name="C2000WARE_DLIB_ROOT" path="../../../../f28003x/driverlib" scope="project"/>
+    <pathVariable name="C2000WARE_DLIB_INC" path="../../../../f28003x/driverlib/inc" scope="project"/>
+    <pathVariable name="BootROM_INC_PATH" path="../../../../../libraries/boot_rom/f28003x/rev0/rom_sources/F28003x_ROM/bootROM/include" scope="project"/>
+    <pathVariable name="FlashAPI_INCLUDE_ROOT" path="../../../../../libraries/flash_api/f28003x/include/FlashAPI" scope="project"/>
+    <pathVariable name="FlashAPI_LIB_ROOT" path="../../../../../libraries/flash_api/f28003x/lib" scope="project" />
+    <file action="copy" path="../../../../../libraries/flash_api/f28003x/lib/FAPI_F28003x_EABI_v1.58.10.lib" targetDirectory="" />
+    <file action="copy" path="../../../../../device_support/f28003x/common/include/driverlib.h" targetDirectory="device"/>
+    <file action="copy" path="../../../../../device_support/f28003x/common/include/device.h" targetDirectory="device"/>
+    <file action="copy" path="../../../../../device_support/f28003x/common/source/device.c" targetDirectory="device"/>
+    <file action="copy" path="../../../../../device_support/f28003x/common/targetConfigs/TMS320F280039C.ccxml" targetDirectory="targetConfigs" />
+    <file action="copy" path="../../../../../device_support/f28003x/common/cmd/28003x_generic_ram_lnk.cmd" targetDirectory="" />
+    <file action="link" path="../../../../../driverlib/f28003x/driverlib/ccs/Debug/driverlib.lib" targetDirectory=""/>
+    <file action="copy" path="../../../../../driverlib/f28003x/driverlib/" targetDirectory="device" excludeFromBuild="True"/>
+    <file action="copy" path="../../../../../libraries/boot_rom/f28003x/rev0/rom_sources/F28003x_ROM/bootROM/include/cpu1bootrom.h"/>
+    <file action="copy" path="../../../../../libraries/boot_rom/f28003x/rev0/rom_sources/F28003x_ROM/bootROM/include/cpu1brom_pbist.h"/>
+    <file action="copy" path="../../../../../libraries/boot_rom/f28003x/rev0/rom_sources/F28003x_ROM/bootROM/include/cpu1brom_utils.h"/>
+    <file action="copy" path = "../flash_programming_f28003x.h"/>
+    <file action="copy" path="../flash_kernel_ex3_codestartbranch.asm" targetDirectory="" />
+    <file action="copy" path="../flash_kernel_ex4_can_flash_kernel.c" targetDirectory=""/>
+    <file action="copy" path="../flash_kernel_ex4_boot.c" targetDirectory="" />
+    <file action="copy" path="../MCAN_Boot.c" targetDirectory="" />
+    <file action="copy" path="../sysctl.c" targetDirectory="" />
+      </project>
+</projectSpec>

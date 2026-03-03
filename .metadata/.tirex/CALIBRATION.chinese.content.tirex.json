@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(calibration_category_hrcap_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","Calibration","浏览目录","hrcap"],
+		"name": "common",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(libraries_path)/calibration/hrcap/common",
+		"description": ""
+	}
+]

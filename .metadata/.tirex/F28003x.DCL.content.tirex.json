@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(dcl_category_cmd)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","cmd"],
+		"name": "F280039_DCL.cmd",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/control/DCL/c28/cmd/F280039_DCL.cmd",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_category_examples_NLPID)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Explore Directory","examples","NLPID","CCS"],
+		"name": "F280039C_NLPID.projectspec",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/NLPID/CCS/F280039C_NLPID.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(dcl_examples_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Libraries","Control","DCL","Examples"],
+		"name": "F280039C_NLPID",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28003x"],
+		"location": "$(libraries_path)/control/DCL/c28/examples/NLPID/CCS/F280039C_NLPID.projectspec",
+		"description": ""
+	}
+]

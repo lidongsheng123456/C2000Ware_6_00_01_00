@@ -1,0 +1,27 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28p65x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28p65x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28p65x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28p65x/common/targetConfigs/TMS320F28P650DK9.ccxml -> targetConfigs/TMS320F28P650DK9.ccxml",
+            "+../linker_cmd/28p65x_freertos_ram_lnk_cpu1.cmd -> 28p65x_freertos_ram_lnk_cpu1.cmd",
+            "+../linker_cmd/28p65x_freertos_flash_lnk_cpu1.cmd -> 28p65x_freertos_flash_lnk_cpu1.cmd",
+            "+../../../../../driverlib/f28p65x/driverlib -> device/driverlib",
+            "+../../../../../device_support/f28p65x/common/source/f28p65x_codestartbranch.asm -> device/f28p65x_codestartbranch.asm",
+            "+../../../../../driverlib/f28p65x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../Source/include -> FreeRTOS/Source/include",
+            "+../../../Source/portable/CCS/C2000_C28x -> FreeRTOS/Source/portable/CCS/C2000_C28x",
+            "+../../../Source/portable/MemMang/heap_4.c -> FreeRTOS/Source/portable/MemMang/heap_4.c",
+            "+../../../Source/croutine.c -> FreeRTOS/Source/croutine.c",
+            "+../../../Source/event_groups.c -> FreeRTOS/Source/event_groups.c",
+            "+../../../Source/list.c -> FreeRTOS/Source/list.c",
+            "+../../../Source/queue.c -> FreeRTOS/Source/queue.c",
+            "+../../../Source/stream_buffer.c -> FreeRTOS/Source/stream_buffer.c",
+            "+../../../Source/tasks.c -> FreeRTOS/Source/tasks.c",
+            "+../../../Source/timers.c -> FreeRTOS/Source/timers.c",
+            "+../freertos_config/FreeRTOSConfig_ex2_dual_blinky.h -> FreeRTOSConfig_ex2_dual_blinky.h",
+            "+../freertos_ex2_c28x_dual_blinky_cpu1.c -> freertos_ex2_c28x_dual_blinky_cpu1.c"
+        ]
+    }
+]

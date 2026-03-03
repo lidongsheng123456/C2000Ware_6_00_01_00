@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../sci_ex1_loopback.c -> sci_ex1_loopback.c",
+            "+../sci_ex1_loopback.syscfg -> sci_ex1_loopback.syscfg"
+        ]
+    }
+]

@@ -1,0 +1,24 @@
+[
+	{
+		"categories": [ ["$(serial_flash_programmer_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","闪存编程器","串行闪存编程器"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/flash_programmers/serial_flash_programmer",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(can_flash_programmer_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","闪存编程器","CAN闪存编程器"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/flash_programmers/can_flash_programmer",
+		"description": ""
+	}
+]

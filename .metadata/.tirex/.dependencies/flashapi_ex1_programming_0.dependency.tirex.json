@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/flash_api/f280013x/lib/FAPI_F280013x_EABI_v2.00.10.lib -> FAPI_F280013x_EABI_v2.00.10.lib",
+            "+../flash_programming_f280013x.h -> flash_programming_f280013x.h",
+            "+../../../../../device_support/f280013x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f280013x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f280013x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f280013x/common/source/f280013x_codestartbranch.asm -> device/f280013x_codestartbranch.asm",
+            "+../../../../../device_support/f280013x/common/targetConfigs/TMS320F2800137.ccxml -> targetConfigs/TMS320F2800137.ccxml",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../../../../../device_support/f280013x/common/cmd/280013x_flash_api_lnk.cmd -> 280013x_flash_api_lnk.cmd",
+            "+../flashapi_ex1_programming.c -> flashapi_ex1_programming.c"
+        ]
+    }
+]

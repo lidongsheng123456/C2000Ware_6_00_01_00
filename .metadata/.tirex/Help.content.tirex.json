@@ -1,0 +1,24 @@
+[
+	{
+		"categories": ["English"],
+		"mainCategories": [["English"]],
+		"subCategories": ["Help"],
+		"name": "Help",
+		"image": "help/help_image.png",
+		"icon": "node_image/Help.png",
+		"description": "Ask questions, share knowledge, solve problems with fellow engineers.",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": [ ["$(misc_help_root_category)"] ],
+		"mainCategories": [["English"]],
+		"subCategories": ["Help"],
+		"name": "C2000 E2E Forums",
+		"resourceType": "web.page",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "https://e2e.ti.com/support/microcontrollers/c2000-microcontrollers-group/c2000/f/c2000-microcontrollers-forum",
+		"description": ""
+	}
+]

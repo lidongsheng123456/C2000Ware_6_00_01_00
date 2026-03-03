@@ -1,0 +1,14 @@
+[
+	{
+		"devices": [ "F28332","F28333","F28334","F28335" ],
+		"categories": [ ["$(device_examples_category)"] ],
+		"mainCategories":[["English","Devices"]],
+		"subCategories": ["Examples"],
+		"name": "$(f2833x_example_set.name)",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"location": "$(f2833x_example_set.location)",
+		"description": "$(f2833x_example_set.description)"
+	}
+]

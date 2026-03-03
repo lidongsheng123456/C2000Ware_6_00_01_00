@@ -1,0 +1,36 @@
+[
+	{
+		"categories": [ ["$(usb_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB"],
+		"name": "浏览 F28P65x 目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/usb/f28p65x/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB"],
+		"name": "F28P65x 库 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/usb/f28p65x/ccs/",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(usb_documents_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","USB","文档"],
+		"name": "F28P65x USB 用户指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/usb/f28p65x/docs/F28P65x_USBL_UG.pdf",
+		"description": ""
+	}
+]

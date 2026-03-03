@@ -1,0 +1,15 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28002x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28002x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28002x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28002x/common/source/f28002x_codestartbranch.asm -> device/f28002x_codestartbranch.asm",
+            "+../../../../../device_support/f28002x/common/cmd/28002x_generic_ram_lnk.cmd -> 28002x_generic_ram_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../empty_sysconfig_main.c -> empty_sysconfig_main.c",
+            "+../c2000.syscfg -> c2000.syscfg"
+        ]
+    }
+]

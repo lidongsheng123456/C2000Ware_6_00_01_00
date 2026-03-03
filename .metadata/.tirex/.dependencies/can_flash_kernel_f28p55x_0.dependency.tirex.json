@@ -1,0 +1,25 @@
+[
+    {
+        "files": [
+            "+../../../../../libraries/flash_api/f28p55x/lib/FAPI_F28P55x_EABI_v4.00.00.lib -> FAPI_F28P55x_EABI_v4.00.00.lib",
+            "+../../../../../device_support/f28p55x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28p55x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28p55x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../flash_programming_f28p55x.h -> flash_programming_f28p55x.h",
+            "+../ex_4_ram_lnk.cmd -> ex_4_ram_lnk.cmd",
+            "+../flash_kernel_ex4_codestartbranch.asm -> flash_kernel_ex4_codestartbranch.asm",
+            "+../flash_kernel_ex4_can_flash_kernel.c -> flash_kernel_ex4_can_flash_kernel.c",
+            "+../flash_kernel_ex4_boot.c -> flash_kernel_ex4_boot.c",
+            "+../MCAN_Boot.c -> MCAN_Boot.c",
+            "+../ex_4_cpu1brom_pll.c -> ex_4_cpu1brom_pll.c",
+            "+../ex_4_cpu1bootrom.h -> ex_4_cpu1bootrom.h",
+            "+../ex_4_cpu1brom_utils.h -> ex_4_cpu1brom_utils.h",
+            "+../ex_4_cpu1brom_boot_modes.h -> ex_4_cpu1brom_boot_modes.h",
+            "+../ex_4_bootloader_mcan.h -> ex_4_bootloader_mcan.h",
+            "+../flash_kernel_ex3_commands.h -> flash_kernel_ex3_commands.h"
+        ]
+    }
+]

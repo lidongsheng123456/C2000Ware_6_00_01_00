@@ -1,0 +1,17 @@
+[
+    {
+        "files": [
+            "+../f28004x_dcsm_ffi_flash_lnk.cmd -> f28004x_dcsm_ffi_flash_lnk.cmd",
+            "+../f28004x_dcsm.cmd -> f28004x_dcsm.cmd",
+            "+../../../../../../driverlib/f28004x/driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../sdl_ex_dcsm_ffi.c -> sdl_ex_dcsm_ffi.c",
+            "+../f28004x_dcsm.asm -> f28004x_dcsm.asm",
+            "+../../../../../../driverlib/f28004x/driverlib -> device/driverlib",
+            "+../../../../../../device_support/f28004x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../../device_support/f28004x/common/include/device.h -> device/device.h",
+            "+../../../../../../device_support/f28004x/common/source/device.c -> device/device.c",
+            "+../../../../../../device_support/f28004x/common/source/f28004x_codestartbranch.asm -> device/f28004x_codestartbranch.asm",
+            "+../../../../../../device_support/f28004x/common/targetConfigs/TMS320F280049C.ccxml -> TMS320F280049C.ccxml"
+        ]
+    }
+]

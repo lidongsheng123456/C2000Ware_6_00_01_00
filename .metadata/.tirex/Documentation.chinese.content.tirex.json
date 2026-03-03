@@ -1,0 +1,68 @@
+[
+	{
+		"categories": ["Chinese"],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["文档"],
+		"name": "文档",
+		"image": "documentation/documentation_image.png",
+		"icon": "node_image/Documentation.png",
+		"description": "C2000Ware 封装文档和发布说明。",
+		"resourceType": "categoryInfo",
+		"resourceClass": ["other"]
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["文档"],
+		"name": "C2000Ware 文档列表",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../docs/c2000Ware_documentation.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["文档"],
+		"name": "C2000Ware 快速入门指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../docs/c2000Ware_quickstart_guide/html/index.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["文档"],
+		"name": "controlSUITE 转换指南",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../docs/c2000Ware_reference_articles.html",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["文档"],
+		"name": "发行说明",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../C2000Ware_v6.00.01.00_Release_Notes.pdf",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(c28x_documentation_root_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["文档"],
+		"name": "显现",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "../../C2000Ware_6.00.01.00_manifest.html",
+		"description": ""
+	}
+]

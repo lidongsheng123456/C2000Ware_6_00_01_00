@@ -1,0 +1,12 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9.ccxml -> targetConfigs/TMS320F28P550SJ9.ccxml",
+            "+../../../../../device_support/f28p55x/common/targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml -> targetConfigs/TMS320F28P550SJ9_LaunchPad.ccxml",
+            "+../dsp_InvComplexAbsVec_f28p55x.c -> dsp_InvComplexAbsVec_f28p55x.c",
+            "+../dsp_InvComplexAbsVec.syscfg -> dsp_InvComplexAbsVec.syscfg",
+            "+../data/data_input_invcmplxvec.h -> data_input_invcmplxvec.h",
+            "+../data/data_output_invcmplxvec.h -> data_output_invcmplxvec.h"
+        ]
+    }
+]

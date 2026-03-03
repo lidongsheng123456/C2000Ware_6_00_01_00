@@ -1,0 +1,18 @@
+[
+    {
+        "files": [
+            "+../../../../../device_support/f28003x/common/include/driverlib.h -> device/driverlib.h",
+            "+../../../../../device_support/f28003x/common/include/device.h -> device/device.h",
+            "+../../../../../device_support/f28003x/common/source/device.c -> device/device.c",
+            "+../../../../../device_support/f28003x/common/source/f28003x_codestartbranch.asm -> device/f28003x_codestartbranch.asm",
+            "+../../../../../device_support/f28003x/common/cmd/28003x_launchxl_demo_flash_lnk.cmd -> 28003x_launchxl_demo_flash_lnk.cmd",
+            "+../../../driverlib/ccs/Debug/driverlib.lib -> driverlib.lib",
+            "+../../../driverlib -> device/driverlib",
+            "+../launchxl_ex1_f280039c_demo.c -> launchxl_ex1_f280039c_demo.c",
+            "+../launchxl_ex1_sci_io_driverlib.c -> launchxl_ex1_sci_io_driverlib.c",
+            "+../launchxl_ex1_sci_io_driverlib.h -> launchxl_ex1_sci_io_driverlib.h",
+            "+../launchxl_ex1_ti_ascii.h -> launchxl_ex1_ti_ascii.h",
+            "+../../empty_projects/c2000.syscfg -> c2000.syscfg"
+        ]
+    }
+]

@@ -1,0 +1,593 @@
+
+
+<!DOCTYPE html>
+<!--[if IE 8]><html class="no-js lt-ie9" lang="en" > <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en" > <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>March13N Test API Functions &mdash; F2838x Software Diagnostic Library Guide</title>
+  
+
+  
+  
+    <link rel="shortcut icon" href="../_static/tiicon.ico"/>
+  
+
+  
+
+  
+  
+    
+
+  
+
+  
+  
+    <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+  
+
+  
+    <link rel="stylesheet" href="../_static/theme_overrides.css" type="text/css" />
+  
+
+  
+        <link rel="index" title="Index"
+              href="../genindex.html"/>
+        <link rel="search" title="Search" href="../search.html"/>
+    <link rel="top" title="F2838x Software Diagnostic Library Guide" href="../index.html"/>
+        <link rel="up" title="Software Diagnostic Library" href="index.html"/>
+        <link rel="next" title="MCAN Message RAM API Functions" href="stl_mcan_ram.html"/>
+        <link rel="prev" title="HWBIST API Functions" href="stl_hwbist.html"/> 
+
+  
+  <script src="../_static/js/modernizr.min.js"></script>
+
+</head>
+
+<body class="wy-body-for-nav" role="document">
+  <header id="tiHeader">
+    <div class="top">
+      <ul>
+        <li id="top_logo">
+          <a href="http://www.ti.com">
+            <img src="../_static/img/ti_logo.png"/>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nav"></div>
+  </header>
+  <div class="wy-grid-for-nav">
+
+    
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search">
+          
+
+          
+            <a href="../index.html" class="icon icon-home"> F2838x Software Diagnostic Library Guide
+          
+
+          
+          </a>
+
+          
+            
+            
+              <div class="version">
+                v5.00.02
+              </div>
+            
+          
+
+          
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+
+          
+        </div>
+
+        <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="main navigation">
+          
+            
+            
+                <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../intro.html">Introduction</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Software Diagnostic Library</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#overview-of-the-library">Overview of the Library</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#using-the-library">Using the Library</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#library-modules">Library Modules</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="stl_can_ram.html">CAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_cpu_reg.html">CPU Registers Test API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_crc.html">CRC API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_hwbist.html">HWBIST API Functions</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">March13N Test API Functions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#error-injection">Error Injection</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#module-details">Module Details</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#pseudocode">Pseudocode</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="stl_mcan_ram.html">MCAN Message RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_ct.html">Oscillator CPU Timer API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_osc_hr.html">Oscillator HRPWM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_pie_ram.html">PIE RAM API Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="stl_util.html">Utilities API Functions</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../sta/index.html">Self-Test Application</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../examples/index.html">Safety Feature and Diagnostic Examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../profiling.html">Integration Notes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../notice.html">Important Notice</a></li>
+</ul>
+
+            
+          
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+
+      
+      <nav class="wy-nav-top" role="navigation" aria-label="top navigation">
+        <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+        <a href="../index.html">F2838x Software Diagnostic Library Guide</a>
+      </nav>
+
+
+      
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
+          <li><a href="index.html">Software Diagnostic Library</a> &raquo;</li>
+      <li>March13N Test API Functions</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+            
+  <div class="section" id="march13n-test-api-functions">
+<span id="stl-march"></span><h1>March13N Test API Functions<a class="headerlink" href="#march13n-test-api-functions" title="Permalink to this headline">¶</a></h1>
+<p>The code for this module is contained in <code class="docutils literal notranslate"><span class="pre">source/stl_march.c</span></code> and
+<code class="docutils literal notranslate"><span class="pre">source/stl_march_s.asm</span></code>, with <code class="docutils literal notranslate"><span class="pre">include/stl_march.h</span></code>
+containing the API declarations for use by applications.</p>
+<div class="section" id="error-injection">
+<h2>Error Injection<a class="headerlink" href="#error-injection" title="Permalink to this headline">¶</a></h2>
+<p>To inject errors to be detected with the <strong>STL_March_testRAMCopy()</strong> and
+<strong>STL_March_checkErrorStatus()</strong> functions, call <strong>STL_March_injectError()</strong> to set
+up an error in a RAM location. See your device’s Technical Reference Manual
+for details on parity/ECC bit placement while the RAM is in test mode to select
+an appropriate <em>xorMask</em> value. Note that when running <strong>STL_March_testRAM()</strong>, any
+injected errors will be overwritten by the first pattern written to the
+RAM location since this triggers a recalculation of the parity/ECC.</p>
+<p>Take care not to inject an error into the region of memory being used to
+contain the stack. The <strong>STL_March_injectError()</strong> needs to be able to use the
+stack, but will not be able to read and write to it as expected after the RAM
+is put into test mode.</p>
+</div>
+<div class="section" id="module-details">
+<h2>Module Details<a class="headerlink" href="#module-details" title="Permalink to this headline">¶</a></h2>
+<dl class="group">
+<dt>
+<span class="target" id="group__stl__march"></span><em>group</em> <code class="sig-name descname">stl_march</code></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Defines</p>
+<dl class="cpp macro">
+<dt id="c.STL_MARCH_PASS">
+<span class="target" id="group__stl__march_1ga589d8ac266fc79d2ba7fb6b045dfb55e"></span><code class="sig-name descname">STL_MARCH_PASS</code> 0U<a class="headerlink" href="#c.STL_MARCH_PASS" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_MARCH_CORR_ERROR">
+<span class="target" id="group__stl__march_1gae1ca4cd4e600c814c88b61b7feed2668"></span><code class="sig-name descname">STL_MARCH_CORR_ERROR</code> 1U<a class="headerlink" href="#c.STL_MARCH_CORR_ERROR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_MARCH_UNC_ERROR">
+<span class="target" id="group__stl__march_1gafe477d5d804c0cad19bd99c1a39f480d"></span><code class="sig-name descname">STL_MARCH_UNC_ERROR</code> 2U<a class="headerlink" href="#c.STL_MARCH_UNC_ERROR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp macro">
+<dt id="c.STL_MARCH_BOTH_ERROR">
+<span class="target" id="group__stl__march_1ga25c7353040d6c56f25317d7cf3309a92"></span><code class="sig-name descname">STL_MARCH_BOTH_ERROR</code> 3U<a class="headerlink" href="#c.STL_MARCH_BOTH_ERROR" title="Permalink to this definition">¶</a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Typedefs</p>
+<dl class="cpp type">
+<dt id="_CPPv427STL_March_InjectErrorHandle">
+<span id="_CPPv327STL_March_InjectErrorHandle"></span><span id="_CPPv227STL_March_InjectErrorHandle"></span><span id="STL_March_InjectErrorHandle"></span><span class="target" id="group__stl__march_1ga50d83c02f4fb073d2bf9975251336910"></span><em class="property">typedef </em><a class="reference internal" href="#_CPPv424STL_March_InjectErrorObj" title="STL_March_InjectErrorObj">STL_March_InjectErrorObj</a> *<code class="sig-name descname">STL_March_InjectErrorHandle</code><a class="headerlink" href="#_CPPv427STL_March_InjectErrorHandle" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Defines the RAM error logic test handle </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Enums</p>
+<dl class="cpp enum">
+<dt id="_CPPv417STL_March_Pattern">
+<span id="_CPPv317STL_March_Pattern"></span><span id="_CPPv217STL_March_Pattern"></span><span class="target" id="group__stl__march_1ga70899b03ea106698038cd5335b88a91a"></span><em class="property">enum </em><code class="sig-name descname">STL_March_Pattern</code><a class="headerlink" href="#_CPPv417STL_March_Pattern" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Values that must be used to pass to determine the test pattern for <a class="reference internal" href="#group__stl__march_1ga35601eb00989fd5bbb1bdb16d0359cc7"><span class="std std-ref">STL_March_testRAMCopy()</span></a> and <a class="reference internal" href="#group__stl__march_1ga996b54ec54eb27feb20eda8d1b2808c1"><span class="std std-ref">STL_March_testRAM()</span></a> </p>
+<p><em>Values:</em></p>
+<dl class="cpp enumerator">
+<dt id="_CPPv421STL_MARCH_PATTERN_ONE">
+<span id="_CPPv321STL_MARCH_PATTERN_ONE"></span><span id="_CPPv221STL_MARCH_PATTERN_ONE"></span><span class="target" id="group__stl__march_1gga70899b03ea106698038cd5335b88a91aa50911f1722cf57c8f0579dc9c990b701"></span><code class="sig-name descname">STL_MARCH_PATTERN_ONE</code> = 0x96966969U<a class="headerlink" href="#_CPPv421STL_MARCH_PATTERN_ONE" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Test Pattern One. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv421STL_MARCH_PATTERN_TWO">
+<span id="_CPPv321STL_MARCH_PATTERN_TWO"></span><span id="_CPPv221STL_MARCH_PATTERN_TWO"></span><span class="target" id="group__stl__march_1gga70899b03ea106698038cd5335b88a91aa663fa4893e826d199263ae480d515a25"></span><code class="sig-name descname">STL_MARCH_PATTERN_TWO</code> = 0x0000FFFEU<a class="headerlink" href="#_CPPv421STL_MARCH_PATTERN_TWO" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Test Pattern Two. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv423STL_MARCH_PATTERN_THREE">
+<span id="_CPPv323STL_MARCH_PATTERN_THREE"></span><span id="_CPPv223STL_MARCH_PATTERN_THREE"></span><span class="target" id="group__stl__march_1gga70899b03ea106698038cd5335b88a91aa97482a30ecd2410d3904a74277224cc4"></span><code class="sig-name descname">STL_MARCH_PATTERN_THREE</code> = 0x2AAA5555U<a class="headerlink" href="#_CPPv423STL_MARCH_PATTERN_THREE" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Test Pattern Three. </p>
+</dd></dl>
+
+<dl class="cpp enumerator">
+<dt id="_CPPv422STL_MARCH_PATTERN_FOUR">
+<span id="_CPPv322STL_MARCH_PATTERN_FOUR"></span><span id="_CPPv222STL_MARCH_PATTERN_FOUR"></span><span class="target" id="group__stl__march_1gga70899b03ea106698038cd5335b88a91aaad1ac96ac1a0c175b7ca11211f03db7f"></span><code class="sig-name descname">STL_MARCH_PATTERN_FOUR</code> = 0xCC3723CCU<a class="headerlink" href="#_CPPv422STL_MARCH_PATTERN_FOUR" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Test Pattern Four. </p>
+</dd></dl>
+
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric">Functions</p>
+<dl class="cpp function">
+<dt id="_CPPv421STL_March_testRAMCopyK17STL_March_PatternK8uint32_tK8uint32_tK8uint32_t">
+<span id="_CPPv321STL_March_testRAMCopyK17STL_March_PatternK8uint32_tK8uint32_tK8uint32_t"></span><span id="_CPPv221STL_March_testRAMCopyK17STL_March_PatternK8uint32_tK8uint32_tK8uint32_t"></span><span id="STL_March_testRAMCopy__STL_March_PatternC.uint32_tC.uint32_tC.uint32_tC"></span><span class="target" id="group__stl__march_1ga35601eb00989fd5bbb1bdb16d0359cc7"></span>void <code class="sig-name descname">STL_March_testRAMCopy</code><span class="sig-paren">(</span><em class="property">const</em> <a class="reference internal" href="#_CPPv417STL_March_Pattern" title="STL_March_Pattern">STL_March_Pattern</a> <em>pattern</em>, <em class="property">const</em> uint32_t <em>startAddress</em>, <em class="property">const</em> uint32_t <em>length</em>, <em class="property">const</em> uint32_t <em>copyAddress</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv421STL_March_testRAMCopyK17STL_March_PatternK8uint32_tK8uint32_tK8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Performs a March13N non-destructive memory test on the specified RAM memory. </p>
+<p><p>This function performs a March13N memory test on RAM specified by </p>
+<strong>startAddress</strong> and <strong>length</strong>. This function performs a non-destructive memory test. This means that it will begin by copying the original contents of the memory to <strong>copyAddress</strong>, perform the memory test, and then copy the original contents back to the memory under test. The test patterns along with the March13N memory test algorithm provided, test memory for stuck-at-faults as well as boundary cases including worst case timings tailored for the C2000 RAM bank architecture.<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">pattern</span></code>: is the test pattern to use. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">startAddress</span></code>: is the address to start the memory test. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">length</span></code>: is the number of 32-bit words of the memory test minus 1. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">copyAddress</span></code>: is the address to copy the original contents of the memory under test. It will be used to restore the original memory at the end of the March13N memory test.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p>This test is implemented to be able to perform a memory test on any section of RAM including the stack.</p>
+<p><dl>
+<dt><strong>Note</strong></dt><dd><p>If this code is running from RAM, be careful not to perform this memory test on itself, meaning do not perform the March13N memory test on the March13N program code in RAM. This will likely lead to an ITRAP. In order to test the program code for this March13N algorithm, the user can create a copy of this function in RAM or flash and run the memory test code from the copy.</p>
+<p>This function disables global CPU interrupts (DINT) and then re-enables them after the test has completed.</p>
+<p><strong>length</strong> is the number of 32-bits words to test minus 1. For example, in order to test 8 32-bit words, length is 7.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv417STL_March_testRAMK17STL_March_PatternK8uint32_tK8uint32_t">
+<span id="_CPPv317STL_March_testRAMK17STL_March_PatternK8uint32_tK8uint32_t"></span><span id="_CPPv217STL_March_testRAMK17STL_March_PatternK8uint32_tK8uint32_t"></span><span id="STL_March_testRAM__STL_March_PatternC.uint32_tC.uint32_tC"></span><span class="target" id="group__stl__march_1ga996b54ec54eb27feb20eda8d1b2808c1"></span>void <code class="sig-name descname">STL_March_testRAM</code><span class="sig-paren">(</span><em class="property">const</em> <a class="reference internal" href="#_CPPv417STL_March_Pattern" title="STL_March_Pattern">STL_March_Pattern</a> <em>pattern</em>, <em class="property">const</em> uint32_t <em>startAddress</em>, <em class="property">const</em> uint32_t <em>length</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv417STL_March_testRAMK17STL_March_PatternK8uint32_tK8uint32_t" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Performs a March13N destructive memory test on the specified RAM memory. </p>
+<p><p>This function performs a March13N memory test on RAM specified by </p>
+<strong>startAddress</strong> and <strong>length</strong>. This test performs a destructive memory test, meaning the original contents will be lost by this test. The test patterns along with the March13N memory test algorithm provided, test memory for stuck-at-faults as well as boundary cases including worst case timings tailored for the C2000 RAM bank architecture.<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">pattern</span></code>: is the test pattern to use. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">startAddress</span></code>: is the address to start the memory test. </p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">length</span></code>: is the number of 32-bit words of the memory test minus 1.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl>
+<dt><strong>Note</strong></dt><dd><p>If this code is running from RAM, be careful not to perform this memory test on itself, meaning do not perform the March13N memory test on the March13N program code in RAM. This will likely lead to an ITRAP. In order to test the program code for this March13N algorithm, the user can create a copy of this function in RAM or flash and run the memory test code from the copy.</p>
+<p>This function disables global CPU interrupts (DINT) and then re-enables them after the test has completed.</p>
+<p><strong>length</strong> is the number of 32-bits words to test minus 1. For example, in order to test 8 32-bit words, length is 7.</p>
+</dd>
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv421STL_March_injectErrorK27STL_March_InjectErrorHandle">
+<span id="_CPPv321STL_March_injectErrorK27STL_March_InjectErrorHandle"></span><span id="_CPPv221STL_March_injectErrorK27STL_March_InjectErrorHandle"></span><span id="STL_March_injectError__STL_March_InjectErrorHandleC"></span><span class="target" id="group__stl__march_1ga4bd25a429d8a5902a2b7542aa68ce99e"></span>void <code class="sig-name descname">STL_March_injectError</code><span class="sig-paren">(</span><em class="property">const</em> <a class="reference internal" href="#_CPPv427STL_March_InjectErrorHandle" title="STL_March_InjectErrorHandle">STL_March_InjectErrorHandle</a> <em>errorHandle</em><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv421STL_March_injectErrorK27STL_March_InjectErrorHandle" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Injects an error into a RAM memory address. </p>
+<p><p>This function injects an error at a specific memory </p>
+<strong>address</strong> in a specific <strong>ramSection</strong>. <strong>testMode</strong> specifies whether the error will be injected in the data or ECC/parity bits. <strong>xorMask</strong> specifies which bit or bits to flip in order to corrupt either the data or ECC/parity bits.<dl class="simple">
+<dt><strong>Parameters</strong></dt><dd><ul class="breatheparameterlist simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">errorHandle</span></code>: the inject error handle specifying where and what type of error to inject into RAM.</p></li>
+</ul>
+</dd>
+</dl>
+</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>None. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt id="_CPPv426STL_March_checkErrorStatusv">
+<span id="_CPPv326STL_March_checkErrorStatusv"></span><span id="_CPPv226STL_March_checkErrorStatusv"></span><span id="STL_March_checkErrorStatus__void"></span><span class="target" id="group__stl__march_1ga49504225c2dedba1ea22de8ba2fac554"></span>uint16_t <code class="sig-name descname">STL_March_checkErrorStatus</code><span class="sig-paren">(</span>void<span class="sig-paren">)</span><a class="headerlink" href="#_CPPv426STL_March_checkErrorStatusv" title="Permalink to this definition">¶</a><br /></dt>
+<dd><p>Returns the status of the Memory Error Registers for RAM. </p>
+<p>This function checks if there are any correctable or uncorrectable errors indicated by the Memory Error Registers and returns the status.</p>
+<p><dl class="simple">
+<dt><strong>Return</strong></dt><dd><p>If the Memory Error Registers indicate a correctable error and/or an uncorrectable error in RAM, then the function returns <strong>STL_MARCH_CORR_ERROR</strong>, <strong>STL_MARCH_UNC_ERROR</strong>, or <strong>STL_MARCH_BOTH_ERROR</strong>. Otherwise, the function returns <strong>STL_MARCH_PASS</strong>. </p>
+</dd>
+</dl>
+</p>
+</dd></dl>
+
+</div>
+<dl class="cpp struct">
+<dt id="_CPPv424STL_March_InjectErrorObj">
+<span id="_CPPv324STL_March_InjectErrorObj"></span><span id="_CPPv224STL_March_InjectErrorObj"></span><span id="STL_March_InjectErrorObj"></span><span class="target" id="struct_s_t_l___march___inject_error_obj"></span><em class="property">struct </em><code class="sig-name descname">STL_March_InjectErrorObj</code><a class="headerlink" href="#_CPPv424STL_March_InjectErrorObj" title="Permalink to this definition">¶</a><br /></dt>
+<dd><em>#include &lt;stl_march.h&gt;</em><p>Defines the March memory test inject error object. </p>
+</dd></dl>
+
+</dd></dl>
+
+</div>
+<div class="section" id="pseudocode">
+<h2>Pseudocode<a class="headerlink" href="#pseudocode" title="Permalink to this headline">¶</a></h2>
+<p>Since the core functions in this module are written in assembly, it may be hard to
+follow for users who are not will versed in the C28x instruction set. Some
+pseudo-C code versions of the module functions are provided below to make them
+easier to understand. Some knowledge of the C28x core registers may still be
+helpful however. See the <a class="reference external" href="https://www.ti.com/lit/pdf/spru430">C28x CPU and Instruction Set Guide</a>
+for more details.</p>
+<p>Pseudocode for <strong>STL_March_testRAMCopy()</strong> is shown below. <strong>STL_March_testRAM()</strong>
+is simply a subset of this code without the save and restore of the RAM contents.</p>
+<dl>
+<dt>::</dt><dd><p>//
+// startAddress and copyAddress aren’t pointer types in the prototype
+// in stl_march.h, but we’ll treat them like pointers for simplicity of
+// the pseudocode. Increments/decrements to currentPointer and copyPointer
+// should be assumed to behave like pointer arithmetic, moving from one
+// 32-bit word to the next.
+//
+void STL_March_testRAMCopy(const STL_March_Pattern pattern,</p>
+<blockquote>
+<div><p>const uint32_t startAddress,
+const uint32_t length,
+const uint32_t copyAddress)</p>
+</div></blockquote>
+<dl>
+<dt>{</dt><dd><p>iterations = 1
+wordCount = length
+currentPointer = startAddress
+copyPointer = copyAddress</p>
+<p>DINT   // Disable interrupts since we’ll be corrupting memory</p>
+<p>//
+// Save the contents of the RAM we’ll be testing
+//
+// aSave
+while(wordCount != 0)
+{</p>
+<blockquote>
+<div><p><a href="#id1"><span class="problematic" id="id2">*</span></a>copyPointer = <a href="#id3"><span class="problematic" id="id4">*</span></a>currentPointer</p>
+<p>copyPointer++
+currentPointer++
+wordCount–</p>
+</div></blockquote>
+<p>}</p>
+<p>wordCount = length
+currentPointer = startAddress</p>
+<p>//
+// Fill the memory range with the pattern
+//
+// aFill
+while(wordCount != 0)
+{</p>
+<blockquote>
+<div><p><a href="#id5"><span class="problematic" id="id6">*</span></a>currentPointer = pattern</p>
+<p>currentPointer++
+wordCount–</p>
+</div></blockquote>
+<p>}</p>
+<p>//
+// Perform pattern reads and writes, working in an ascending address
+// direction. Note that it’s just reading the memory location, but not
+// checking the value. The ECC/parity check that happens in hardware
+// is what will catch any errors.
+//
+// This loop runs twice–once with ~pattern, then with pattern
+//
+// aAscend
+while(iterations &gt;= 0)
+{</p>
+<blockquote>
+<div><p>pattern = ~pattern
+wordCount = length
+currentPointer = startAddress</p>
+<p>// aAscendInner
+while(wordCount != 0)
+{</p>
+<blockquote>
+<div><p>temp = <a href="#id7"><span class="problematic" id="id8">*</span></a>currentPointer      // read location
+<a href="#id9"><span class="problematic" id="id10">*</span></a>currentPointer = pattern   // write pattern
+temp = <a href="#id11"><span class="problematic" id="id12">*</span></a>currentPointer      // read location</p>
+<p>currentPointer++
+wordCount–</p>
+</div></blockquote>
+<p>}</p>
+<p>iterations–</p>
+</div></blockquote>
+<p>}</p>
+<p>iterations = 1
+endPointer = currentPointer   // Save the end address+1 for future use</p>
+<p>//
+// Perform pattern reads and writes, this time working in a descending
+// address direction.
+//
+// This loop runs twice–once with ~pattern, then with pattern
+//
+// aDescend
+while(iterations &gt;= 0)
+{</p>
+<blockquote>
+<div><p>pattern = ~pattern
+wordCount = length</p>
+<p>// aDescendInner
+while(wordCount != 0)
+{</p>
+<blockquote>
+<div><p>currentPointer–</p>
+<p>temp = <a href="#id13"><span class="problematic" id="id14">*</span></a>currentPointer      // read location
+<a href="#id15"><span class="problematic" id="id16">*</span></a>currentPointer = pattern   // write pattern
+temp = <a href="#id17"><span class="problematic" id="id18">*</span></a>currentPointer      // read location</p>
+<p>wordCount–</p>
+</div></blockquote>
+<p>}</p>
+<p>currentPointer = endPointer
+iterations–</p>
+</div></blockquote>
+<p>}</p>
+<p>wordCount = length</p>
+<p>//
+// Restore RAM contents, working from end to start
+//
+// aRestore
+while(wordCount != 0)
+{</p>
+<blockquote>
+<div><p>copyPointer–
+currentPointer–</p>
+<p><a href="#id19"><span class="problematic" id="id20">*</span></a>currentPointer = <a href="#id21"><span class="problematic" id="id22">*</span></a>copyPointer</p>
+<p>wordCount–</p>
+</div></blockquote>
+<p>}</p>
+<p>EINT</p>
+<p>return</p>
+</dd>
+</dl>
+<p>}</p>
+</dd>
+</dl>
+</div>
+</div>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="stl_hwbist.html" class="btn btn-neutral float-left" title="HWBIST API Functions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="stl_mcan_ram.html" class="btn btn-neutral float-right" title="MCAN Message RAM API Functions" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      <a href="https://www.ti.com/corp/docs/legal/copyright.shtml">2022, Texas Instruments Incorporated</a>, Texas Instruments Incorporated. All rights reserved. <br/>
+      <a href="https://www.ti.com/corp/docs/legal/trademark/trademrk.htm">Trademarks</a> | <a href="https://www.ti.com/corp/docs/legal/privacy.shtml">Privacy policy</a> | <a href="https://www.ti.com/corp/docs/legal/termsofuse.shtml">Terms of use</a> | <a href="https://www.ti.com/lsds/ti/legal/termsofsale.page">Terms of sale</a>
+      <span class="lastupdated">Last updated on Oct 25, 2025.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+  
+
+  
+
+    <script type="text/javascript">
+        var DOCUMENTATION_OPTIONS = {
+            URL_ROOT:'../',
+            VERSION:'v5.00.02',
+            COLLAPSE_INDEX:false,
+            FILE_SUFFIX:'.html',
+            HAS_SOURCE:  false,
+            SOURCELINK_SUFFIX: '.txt'
+        };
+    </script>
+      <script type="text/javascript" src="../_static/jquery.js"></script>
+      <script type="text/javascript" src="../_static/underscore.js"></script>
+      <script type="text/javascript" src="../_static/doctools.js"></script>
+      <script type="text/javascript" src="../_static/language_data.js"></script>
+
+    <script type="text/javascript" src="_static/searchtools.js"></script>
+    <script src="http://www.ti.com/assets/js/headerfooter/analytics.js" type="text/javascript" charset="utf-8"></script>
+
+  
+
+  
+  
+    <script type="text/javascript" src="../_static/js/theme.js"></script>
+  
+
+  
+  
+  <script type="text/javascript">
+      jQuery(function () {
+          SphinxRtdTheme.StickyNav.enable();
+        });
+
+      var menuHeight = window.innerHeight;
+
+      var contentOffset = $(".wy-nav-content-wrap").offset();
+      var contentHeight = $(".wy-nav-content-wrap").height();
+      var contentBottom = contentOffset.top + contentHeight;
+
+      function setNavbarTop() {
+          var scrollTop = $(window).scrollTop();
+          var maxTop = scrollTop + menuHeight;
+
+          // If past the header
+          if (scrollTop > contentOffset.top && maxTop < contentBottom) {
+            stickyTop = scrollTop - contentOffset.top;
+          } else if (maxTop > contentBottom) {
+            stickyTop = scrollTop - contentOffset.top - (maxTop - contentBottom);
+          } else {
+            stickyTop = 0;
+          }
+
+          $(".wy-nav-side").css("top", stickyTop);
+      }
+
+      $(document).ready(function() {
+        setNavbarTop();
+        $(window).scroll(function () {
+          setNavbarTop();
+        });
+
+        $('body').on("mousewheel", function () {
+            // Remove default behavior
+            event.preventDefault();
+            // Scroll without smoothing
+            var wheelDelta = event.wheelDelta;
+            var currentScrollPosition = window.pageYOffset;
+            window.scrollTo(0, currentScrollPosition - wheelDelta);
+        });
+      });
+  </script>
+   
+
+</body>
+</html>

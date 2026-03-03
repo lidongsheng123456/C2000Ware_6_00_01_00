@@ -1,0 +1,127 @@
+[
+	{
+		"categories": [ ["$(pmbus_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","浏览目录","examples"],
+		"name": "28p65x_pmbus_controller",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p65x_pmbus_controller",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","浏览目录","examples"],
+		"name": "28p65x_pmbus_over_i2c_controller",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p65x_pmbus_over_i2c_controller",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","浏览目录","examples"],
+		"name": "28p65x_pmbus_over_i2c_target",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p65x_pmbus_over_i2c_target",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","浏览目录","examples"],
+		"name": "28p65x_pmbus_target",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p65x_pmbus_target",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_examples_common_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","浏览目录","examples","common"],
+		"name": "f28p65x",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/common/f28p65x",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_lib_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","浏览目录","lib"],
+		"name": "F28P65x_PMBus_Communications_Stack.lib",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/lib/F28P65x_PMBus_Communications_Stack.lib",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_category_lib_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","浏览目录","lib"],
+		"name": "F28P65x_PMBus_Communications_Stack_Over_I2C.lib",
+		"resourceType": "file",
+		"resourceClass": ["other"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/lib/F28P65x_PMBus_Communications_Stack_Over_I2C.lib",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","示例"],
+		"name": "F28P65x PMBus 主 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p65x_pmbus_controller/f28p65x_pmbus_controller_example.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","示例"],
+		"name": "F28P65x PMBus 从属 CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p65x_pmbus_target/f28p65x_pmbus_target_example.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","示例"],
+		"name": "F28P65x PMBus Over I2C Controller CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p65x_pmbus_over_i2c_controller/f28p65x_pmbus_over_i2c_controller_example.projectspec",
+		"description": ""
+	},
+	{
+		"categories": [ ["$(pmbus_examples_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["库","通讯","PMBus","示例"],
+		"name": "F28P65x PMBus Over I2C Target CCS 项目",
+		"resourceType": "project.ccs",
+		"resourceClass": ["example"],
+		"resourceSubClass": ["example.general"],
+		"devices": ["F28P65x"],
+		"location": "$(libraries_path)/communications/PMBus/c28/examples/28p65x_pmbus_over_i2c_target/f28p65x_pmbus_over_i2c_target_example.projectspec",
+		"description": ""
+	}
+]

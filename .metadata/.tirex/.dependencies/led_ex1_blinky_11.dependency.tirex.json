@@ -1,0 +1,8 @@
+[
+    {
+        "files": [
+            "+../led_ex1_blinky.c -> led_ex1_blinky.c",
+            "+../led_ex1_blinky.syscfg -> led_ex1_blinky.syscfg"
+        ]
+    }
+]

@@ -1,0 +1,13 @@
+[
+	{
+		"categories": [ ["$(dcsm_tool_category_cn)"] ],
+		"mainCategories": [["Chinese"]],
+		"subCategories": ["公用事业","dcsm_tool"],
+		"name": "浏览目录",
+		"resourceType": "folder",
+		"resourceClass": ["other"],
+		"devices": [],
+		"location": "$(utilities_path)/dcsm_tool/dcsm_syscfg",
+		"description": ""
+	}
+]
